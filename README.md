@@ -1,4 +1,4 @@
-# Owen Research — owen-yc.github.io
+# Owen Research. owen-yc.github.io
 
 글로벌 매크로 · AI 반도체 공급망 · 자산관리 리서치 아카이브.
 GitHub Pages(정적 HTML)로 서빙됩니다.
@@ -6,7 +6,7 @@ GitHub Pages(정적 HTML)로 서빙됩니다.
 ## 구조
 - `/` 사이트 루트 (index.html, posts/, category/, about/)
 - `/assets/` CSS · JS · 이미지
-- `/sitemap.xml`, `/robots.txt`, `/feed.xml` — SEO · RSS
+- `/sitemap.xml`, `/robots.txt`, `/feed.xml`: SEO · RSS
 - `/_src/` 빌드 소스: `build.py`, `content/*.html`, `static/`
 
 ## 새 글 추가

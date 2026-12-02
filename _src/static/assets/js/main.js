@@ -1,4 +1,4 @@
-/* Owen Research — 인터랙션 */
+/* Owen Research. 인터랙션 */
 (function () {
   'use strict';
 

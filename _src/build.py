@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Owen Research — 정적 사이트 빌더
+Owen Research. 정적 사이트 빌더
 사용법: python3 build.py
 결과물: output/ 폴더 (그대로 GitHub Pages 루트로 배포)
 """
@@ -17,36 +17,36 @@ AUTHOR_ROLE = "Global Macro · AI/Semicon Supply Chain · Wealth"
 KST = timezone(timedelta(hours=9))
 
 CATEGORIES = [
-    ("global-macro", "GLOBAL MACRO", "미국증시·금리·유가·수급을 숫자로", "글로벌 매크로와 미국증시를 금리·유가·CDS·수급으로 매일 정리합니다."),
-    ("ai-semicon", "AI·SEMICON", "HBM·파운드리·AI 서버 공급망", "AI 반도체 공급망과 실적, 그리고 그 뒤의 자금 흐름."),
-    ("analyst", "애널리스트 종목분석", "한 종목 5개년 딥다이브", "재무제표부터 밸류에이션까지, 결론은 한 줄로."),
-    ("real-estate", "REAL ESTATE", "청약·줍줍·최소 필요 현금", "생애최초 청약 실전 기록과 자금 계산."),
-    ("money-life", "MONEY·LIFE", "절세·연말정산·생활 금융", "돈이 실제로 오가는 계산만 다룹니다."),
+    ("global-macro", "GLOBAL MACRO", "금리·유가·수급으로 미장을 읽는다", "금리와 유가, CDS, 선물 수급으로 미국증시를 매일 아침 정리한다. 예측보다 순서를 남긴다."),
+    ("ai-semicon", "AI·SEMICON", "HBM·파운드리·AI 서버 공급망", "HBM과 파운드리, AI 서버 발주. 공급망 병목과 실적을 숫자로 따라간다."),
+    ("analyst", "애널리스트 종목분석", "한 종목 5개년 딥다이브", "재무제표부터 밸류에이션까지 뜯고 결론은 한 줄로 줄인다."),
+    ("real-estate", "REAL ESTATE", "청약·줍줍·최소 필요 현금", "생애최초 청약 실전 기록과 최소 필요 현금 계산."),
+    ("money-life", "MONEY·LIFE", "절세·연말정산·생활 금융", "통장에서 실제로 오가는 계산만 다룬다."),
 ]
 CAT_MAP = {k: (name, desc, long) for k, name, desc, long in CATEGORIES}
 
 POSTS = [
     dict(
         slug="notice-2026",
-        title="[필독] 30대 직장인 오웬의 이중생활 — 애널리스트 종목분석 · 미국증시 · 청약 아카이브",
+        title="[필독] 30대 직장인 오웬의 이중생활, 돈 되는 네 갈래만 골라 읽는 법",
         nav_title="[필독] 30대 직장인 오웬의 이중생활",
-        dek="낮에는 K-직장인, 밤에는 Owenny와 데이터로 시장을 뜯어보는 이중생활. 처음 오신 분이 3분 안에 길을 찾도록 만든 안내판입니다.",
+        dek="12월에 환급금 계산기만 돌리는 사이 계좌는 조용히 갈린다. 숫자로 돈을 버는 사람이 매일 여는 네 갈래와 읽는 순서를 3분으로 압축했다.",
         category="global-macro",
         date="2026-12-02T23:40:00+09:00",
         hero="hero-notice.jpg",
-        hero_alt="NOTICE · SERIES HUB — 오웬 리서치 시리즈 안내 썸네일",
+        hero_alt="NOTICE · SERIES HUB. 오웬 리서치 시리즈 안내 썸네일",
         og="og-notice.jpg",
         body="notice.html",
         tags=["공지", "블로그 안내", "시리즈 허브", "미국증시", "청약"],
         pinned=True,
         notice=True,
-        summary="블로그 소개 · 네 갈래 시리즈 안내 · 카테고리 지도 · 이웃추가 안내.",
+        summary="블로그 소개, 네 갈래 시리즈 지도, 읽는 순서, 이웃추가 안내.",
     ),
     dict(
         slug="year-end-tax-2026",
-        title="12월 연말정산 148만 원 환급! 30대 직장인이 31일 전 꼭 챙겨야 할 절세 4계명",
-        nav_title="12월 연말정산 148만 원 환급, 절세 4계명",
-        dek="연금저축 600 + IRP 300 = 900만 원. 카드·월세·ISA까지, 12월 31일에 갈리는 숫자만 골라 4계명으로 정리했습니다.",
+        title="연말정산 148만 원, 12월 31일에 다 갈린다. 30대 직장인이 놓치는 절세 4계명",
+        nav_title="연말정산 148만 원, 12월 31일에 다 갈린다",
+        dek="연금저축 600 + IRP 300 = 900만 원. 31일 밤에 이체하면 다음 해로 넘어간다. 환급액이 실제로 갈리는 네 지점과 계산식을 그대로 붙였다.",
         category="money-life",
         date="2026-12-02T23:05:00+09:00",
         hero="hero-tax.jpg",
@@ -54,13 +54,13 @@ POSTS = [
         og="og-tax.jpg",
         body="tax.html",
         tags=["연말정산", "연금저축", "IRP", "세액공제", "월세세액공제", "절세"],
-        summary="연금저축·IRP 900만 원, 카드 25% 문턱, 월세 세액공제, ISA 만기 300만 원.",
+        summary="연금저축·IRP 900만 원, 카드 25% 문턱, 월세 세액공제, ISA 60일 전환.",
     ),
     dict(
         slug="us-treasury-5pct-semiconductor",
-        title="미 국채 5% 뚫고 반도체가 뛴 진짜 이유? 12월 계좌 지키는 3가지 기준",
-        nav_title="미 국채 5% 뚫고 반도체가 뛴 진짜 이유",
-        dek="금리 5.05%, WTI +4.87%, 필라델피아 반도체 +4.71%. 모순처럼 보인 하루를 숫자로 풀고, 12월 계좌를 지키는 기준 셋을 남깁니다.",
+        title="미 국채 5% 뚫고 반도체가 뛴 진짜 이유. 프리마켓이 먼저 경고했다",
+        nav_title="미 국채 5% 뚫고 반도체가 뛴 이유",
+        dek="10년물 5.05%, WTI +4.87%, 필라델피아 반도체 +4.71%. 같은 날 나온 세 숫자. 모순처럼 보인 하루의 연결고리는 텀 프리미엄 하나였다.",
         category="global-macro",
         date="2026-12-02T21:20:00+09:00",
         hero="hero-semicon.jpg",
@@ -68,7 +68,7 @@ POSTS = [
         og="og-macro.jpg",
         body="macro.html",
         tags=["미국증시", "매크로", "반도체", "금리", "호르무즈", "FOMC"],
-        summary="금리·유가 급등 속 반도체 급반등, 프리마켓 눌림의 이유와 12월 3가지 기준.",
+        summary="금리·유가 급등 속 반도체 급반등. 프리마켓 눌림의 이유와 12월 계좌를 지키는 세 가지 기준.",
     ),
 ]
 POST_MAP = {p["slug"]: p for p in POSTS}
@@ -171,7 +171,7 @@ FOOTER = """<footer class="site-footer">
           <span class="brand__mark">O</span>
           <span class="brand__text"><span class="brand__name">Owen <em>Research</em></span></span>
         </a>
-        <p>글로벌 매크로 · AI 반도체 공급망 · 자산관리를 숫자로 남기는 개인 리서치 아카이브. 매일 아침 시장을 읽고, 결론은 한 줄로 정리합니다.</p>
+        <p>글로벌 매크로 · AI 반도체 공급망 · 자산관리를 숫자로 남기는 개인 리서치 아카이브. 매일 아침 시장을 읽고 결론은 한 줄로 정리한다.</p>
       </div>
       <div class="footer-col">
         <h4>Research</h4>
@@ -200,7 +200,7 @@ FOOTER = """<footer class="site-footer">
     </div>
     <div class="footer-bottom">
       <p>© 2026 Owen Research. All rights reserved.</p>
-      <p>owen-yc.github.io · Seoul, Korea</p>
+      <p>owen-yc.github.io · Korea</p>
     </div>
     <p class="footer-disclaimer">본 사이트의 모든 글은 개인의 학습·리서치 기록이며 투자 권유가 아닙니다. 언급된 종목·수치는 작성 시점 기준이고 이후 달라질 수 있습니다. 투자 판단과 그 결과는 투자자 본인에게 있습니다.</p>
   </div>
@@ -293,8 +293,8 @@ def build_home():
   <div class="wrap hero__inner">
     <div>
       <span class="eyebrow">Research Archive · 2026</span>
-      <h1>숫자로 남기는<br><span class="gold">시장 기록</span></h1>
-      <p class="hero__sub">글로벌 매크로와 AI 반도체 공급망, 그리고 월급쟁이의 자산관리. 매일 아침 시장을 읽고, 판단에 필요한 재료만 깔끔하게 남깁니다.</p>
+      <h1>시장은 뉴스로 흔들리고<br><span class="gold">계좌는 숫자로 갈린다</span></h1>
+      <p class="hero__sub">금리와 유가, AI 반도체 공급망, 그리고 월급쟁이의 자산관리. 매일 아침 시장을 읽고 판단에 필요한 재료만 남긴다. 예측 대신 순서를 쓴다.</p>
       <div class="hero__meta">
         <span>Global Macro</span><span>AI / Semicon SCM</span><span>Asset &amp; Tax</span>
       </div>
@@ -326,7 +326,7 @@ def build_home():
     <div class="section__head">
       <div>
         <span class="section__kicker">Pinned · Start Here</span>
-        <h2 class="section__title">처음 오셨다면 이 글부터</h2>
+        <h2 class="section__title">3분이면 이 블로그가 뭘 하는 곳인지</h2>
       </div>
     </div>
     <a class="featured" href="/posts/{featured['slug']}/">
@@ -346,7 +346,7 @@ def build_home():
     <div class="section__head">
       <div>
         <span class="section__kicker">Latest Notes</span>
-        <h2 class="section__title">모든 리서치</h2>
+        <h2 class="section__title">최근 리서치</h2>
       </div>
       <a class="section__link" href="/feed.xml">RSS로 구독</a>
     </div>
@@ -365,7 +365,7 @@ def build_home():
     <div class="section__head">
       <div>
         <span class="section__kicker">Sections</span>
-        <h2 class="section__title">다섯 개의 갈래</h2>
+        <h2 class="section__title">다섯 갈래. 어디부터 볼지</h2>
       </div>
     </div>
     <div class="cats">
@@ -379,9 +379,9 @@ def build_home():
     <div class="grid grid--2" style="align-items:center;gap:48px">
       <div>
         <span class="section__kicker">About the author</span>
-        <h2 class="section__title" style="margin-bottom:16px">낮에는 구매 담당, 밤에는 리서처</h2>
-        <p style="font-size:15.5px;line-height:1.9;color:#64748b;margin:0 0 14px">카메라 모듈 양산·신제품 공급망을 다루는 30대 직장인입니다. 회사에서 쓰는 숫자와 시장에서 쓰는 숫자가 결국 같은 언어라는 걸 알게 된 뒤로, 매일 한 편씩 기록을 남기고 있습니다.</p>
-        <p style="font-size:15.5px;line-height:1.9;color:#64748b;margin:0 0 24px">화려한 예측 대신, 어떤 지표를 어떤 순서로 확인하면 덜 흔들리는지에 집중합니다.</p>
+        <h2 class="section__title" style="margin-bottom:16px">낮엔 공급망, 밤엔 차트</h2>
+        <p style="font-size:15.5px;line-height:1.9;color:#64748b;margin:0 0 14px">수출입과 공급망을 다루는 30대 SCM 실무자다. 회사에서 쓰는 숫자와 시장에서 쓰는 숫자가 결국 같은 언어라는 걸 알게 된 뒤로 매일 한 편씩 기록을 남긴다.</p>
+        <p style="font-size:15.5px;line-height:1.9;color:#64748b;margin:0 0 24px">화려한 예측 대신 어떤 지표를 어떤 순서로 확인하면 덜 흔들리는지에 집중한다. 판단은 읽는 사람 몫이고, 내 일은 재료를 깔끔하게 놓는 것까지다.</p>
         <a class="btn btn--ghost" href="/about/">소개 더 보기</a>
       </div>
       <div style="text-align:center">
@@ -401,8 +401,8 @@ def build_home():
                        "datePublished": p["date"]} for p in POSTS]},
     ]
     return page(
-        "Owen Research — 글로벌 매크로 · AI 반도체 · 자산관리 리서치",
-        "글로벌 매크로와 AI 반도체 공급망, 연말정산·청약까지. 30대 직장인이 매일 숫자로 정리하는 리서치 아카이브.",
+        "Owen Research | 글로벌 매크로 · AI 반도체 · 자산관리",
+        "금리와 유가, AI 반도체 공급망, 연말정산과 청약까지. 30대 직장인이 매일 숫자로 정리하는 리서치 아카이브.",
         "/", body, active="home", jsonld=jsonld,
     )
 
@@ -513,7 +513,7 @@ def build_post(p):
             <div>
               <div class="author-box__name">Owen</div>
               <div class="author-box__role">GLOBAL MACRO · AI/SEMICON SCM · WEALTH</div>
-              <p>카메라 모듈 공급망을 다루는 30대 직장인. 낮의 숫자와 밤의 숫자를 같은 언어로 읽으며 매일 한 편의 리서치 노트를 남깁니다.</p>
+              <p>수출입과 공급망을 다루는 30대 SCM 실무자. 회사의 숫자와 시장의 숫자를 같은 언어로 읽으며 매일 한 편씩 남긴다.</p>
             </div>
           </div>
           <p class="article-foot__note"><strong>투자 유의</strong> · 이 글은 개인의 리서치 기록이며 특정 종목의 매수·매도 권유가 아닙니다. 수치는 작성 시점 기준으로 이후 달라질 수 있고, 투자 판단과 결과는 투자자 본인에게 있습니다.</p>
@@ -539,7 +539,7 @@ def build_post(p):
           <div class="side__profile">
             <img src="/assets/images/owen-profile.jpg" alt="오웬" width="600" height="600">
             <strong>Owen</strong>
-            <p class="side__note">글로벌 매크로와 AI 반도체 공급망, 그리고 월급쟁이의 자산관리를 숫자로 정리합니다.</p>
+            <p class="side__note">글로벌 매크로와 AI 반도체 공급망, 월급쟁이의 자산관리를 숫자로 정리한다.</p>
             <div class="side__links">
               <a href="/posts/notice-2026/">블로그 안내 · 시리즈 지도 →</a>
               <a href="/category/global-macro/">GLOBAL MACRO 전체 →</a>
@@ -549,7 +549,7 @@ def build_post(p):
         </div>
         <div class="side__box" style="background:#f8fafc">
           <div class="side__title">Research Note</div>
-          <p class="side__note">모든 수치는 발행 시점 기준입니다. 시장 상황이 바뀌면 결론도 바뀝니다.</p>
+          <p class="side__note">모든 수치는 발행 시점 기준이다. 시장 상황이 바뀌면 결론도 바뀐다.</p>
         </div>
       </aside>
     </div>
@@ -580,7 +580,7 @@ def build_category(key):
     else:
         inner = """<div class="empty">
       <h2 class="empty__title">첫 노트를 준비하고 있습니다</h2>
-      <p>이 섹션은 매일 발행됩니다. 그동안 <a href="/">홈에서 전체 리서치</a>를 보시거나, <a href="/feed.xml">RSS</a>로 구독해 두시면 첫 글이 올라올 때 바로 받아보실 수 있습니다.</p>
+      <p>이 섹션은 매일 채워진다. 그동안 <a href="/">홈에서 전체 리서치</a>를 보거나 <a href="/feed.xml">RSS</a>로 구독해 두면 첫 글이 올라올 때 바로 받는다.</p>
       <a class="btn btn--primary" href="/">전체 리서치 보기</a>
     </div>"""
     body = f"""<section class="section">
@@ -609,28 +609,28 @@ def build_about():
       <img src="/assets/images/owen-profile.jpg" alt="오웬 프로필 캐릭터" width="600" height="600" style="border-radius:20px;border:1px solid #e6eaf0">
       <div>
         <span class="article-cat">About</span>
-        <h1 class="article-title" style="font-size:clamp(28px,3.4vw,38px);margin-top:12px">낮에는 구매 담당,<br>밤에는 리서처</h1>
-        <p class="article-dek" style="margin-top:16px">카메라 모듈 양산과 신제품 공급망을 다루는 30대 직장인입니다. 회사에서 쓰는 숫자와 시장에서 쓰는 숫자가 결국 같은 언어라는 걸 알게 된 뒤로 매일 한 편씩 기록을 남깁니다.</p>
+        <h1 class="article-title" style="font-size:clamp(28px,3.4vw,38px);margin-top:12px">낮엔 공급망,<br>밤엔 차트</h1>
+        <p class="article-dek" style="margin-top:16px">수출입과 공급망을 다루는 30대 SCM 실무자다. 회사에서 쓰는 숫자와 시장에서 쓰는 숫자가 결국 같은 언어라는 걸 알게 된 뒤로 매일 한 편씩 남긴다.</p>
       </div>
     </div>
     <div class="article-body" style="margin-top:44px;max-width:none">
       <h2>무엇을 쓰나</h2>
-      <p>글로벌 매크로(금리·유가·수급), AI 반도체 공급망(HBM·파운드리·AI 서버 발주), 그리고 월급쟁이의 자산관리(청약·절세·현금흐름)입니다. 세 주제는 따로 떨어져 있지 않습니다. 금리가 오르면 할인율이 바뀌고, 할인율이 바뀌면 반도체 밸류에이션이 흔들리고, 그 흔들림이 제 월급 통장의 적립식 매수 단가를 바꿉니다.</p>
+      <p>금리와 유가, 수급. HBM과 파운드리, AI 서버 발주. 청약과 절세, 현금흐름. 세 주제는 따로 떨어져 있지 않다. 금리가 오르면 할인율이 바뀌고, 할인율이 바뀌면 반도체 밸류에이션이 흔들리고, 그 흔들림이 월급 통장의 적립식 매수 단가를 바꾼다. 회사에서 보는 공급망 숫자도 결국 같은 시장의 다른 얼굴이다.</p>
 
       <h2>어떻게 쓰나</h2>
-      <p>예측을 자랑하지 않습니다. 대신 <strong>어떤 숫자를 어떤 순서로 확인하면 덜 흔들리는지</strong>를 남깁니다. 모든 글에는 ① 근거가 된 지표, ② 반대 시나리오, ③ 그래서 무엇을 하지 않을지가 들어갑니다. 결론은 길게 쓰지 않습니다.</p>
+      <p>예측을 자랑하지 않는다. 대신 <strong>어떤 숫자를 어떤 순서로 확인하면 덜 흔들리는지</strong>를 남긴다. 모든 글에는 ① 근거가 된 지표, ② 반대 시나리오, ③ 그래서 무엇을 하지 않을지가 들어간다. 결론은 길게 쓰지 않는다. 맞히는 글보다 틀렸을 때 덜 다치는 글이 오래 간다.</p>
 
-      <blockquote><p>숫자는 차트에 있고, 사람은 뉴스와 수급에 있습니다.<br>이 기록은 그 두 개를 매일 한 번씩 맞춰보는 작업입니다.</p></blockquote>
+      <blockquote><p>숫자는 차트에 있고 사람은 뉴스와 수급에 있다.<br>이 기록은 그 둘을 매일 한 번씩 맞춰보는 작업이다.</p></blockquote>
 
       <h2>어디에 있나</h2>
       <ul>
-        <li>이 사이트 — 검색과 아카이브용 미러. 모든 글이 카테고리별로 정리됩니다.</li>
-        <li><a href="https://blog.naver.com/cjfdl41" target="_blank" rel="noopener">네이버 블로그</a> — 같은 글을 연재하는 원본 채널.</li>
-        <li><a href="https://github.com/Owen-YC" target="_blank" rel="noopener">GitHub</a> — 이 사이트의 소스와 사이드 프로젝트.</li>
+        <li>이 사이트는 검색과 아카이브용 미러다. 모든 글이 카테고리별로 정리된다.</li>
+        <li><a href="https://blog.naver.com/cjfdl41" target="_blank" rel="noopener">네이버 블로그</a>는 같은 글을 연재하는 원본 채널이다.</li>
+        <li><a href="https://github.com/Owen-YC" target="_blank" rel="noopener">GitHub</a>에는 이 사이트 소스와 사이드 프로젝트가 있다.</li>
       </ul>
 
       <h2>연락</h2>
-      <p>오탈자, 데이터 오류, 혹은 다뤄줬으면 하는 종목이 있다면 네이버 블로그 댓글로 남겨 주세요. 확인하는 대로 글에 반영하고 정정 이력을 남깁니다.</p>
+      <p>오탈자나 데이터 오류, 다뤄줬으면 하는 종목이 있으면 네이버 블로그 댓글로 남겨 달라. 확인하는 대로 글에 반영하고 정정 이력을 남긴다. 숫자가 틀린 걸 찾아주면 그게 제일 반갑다.</p>
 
       <p style="margin-top:2em"><a class="btn btn--primary" href="/posts/notice-2026/">블로그 안내 · 시리즈 지도 보기</a></p>
     </div>
