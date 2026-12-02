@@ -121,7 +121,7 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 0; }
   background: radial-gradient(circle, rgba(15, 23, 42, .07) 0%, rgba(15, 23, 42, 0) 65%);
   pointer-events: none;
 }
-.hero__inner { position: relative; padding: 96px 0 84px; display: grid; grid-template-columns: 1.08fr .92fr; gap: 72px; align-items: center; }
+.hero__inner { position: relative; padding-top: 96px; padding-bottom: 84px; display: grid; grid-template-columns: 1.08fr .92fr; gap: 72px; align-items: center; }
 .eyebrow {
   display: inline-flex; align-items: center; gap: 9px; font-size: 11px; font-weight: 700;
   letter-spacing: .14em; text-transform: uppercase; color: var(--gold-deep);
@@ -401,7 +401,7 @@ body.has-ads .ad-slot { display: block; }
   .nav { display: none; }
   .header-cta { display: none; }
   .nav-toggle { display: flex; }
-  .hero__inner { grid-template-columns: 1fr; gap: 40px; padding: 64px 0 56px; }
+  .hero__inner { grid-template-columns: 1fr; gap: 40px; padding-top: 64px; padding-bottom: 56px; }
   .hero__panel { max-width: 540px; }
   .article-layout { grid-template-columns: 1fr; gap: 40px; }
   .side { position: static; }
