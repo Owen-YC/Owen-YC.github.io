@@ -10,6 +10,7 @@ from datetime import datetime, timezone, timedelta
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "output")
 BASE = "https://owen-yc.github.io"
+ASSET_V = "20261203a"
 SITE = "Owen Research"
 AUTHOR = "Owen"
 AUTHOR_ROLE = "Global Macro · AI/Semicon Supply Chain · Wealth"
@@ -204,7 +205,7 @@ FOOTER = """<footer class="site-footer">
     <p class="footer-disclaimer">본 사이트의 모든 글은 개인의 학습·리서치 기록이며 투자 권유가 아닙니다. 언급된 종목·수치는 작성 시점 기준이고 이후 달라질 수 있습니다. 투자 판단과 그 결과는 투자자 본인에게 있습니다.</p>
   </div>
 </footer>
-<script src="/assets/js/main.js" defer></script>"""
+<script src="/assets/js/main.js?v={ASSET_V}" defer></script>"""
 
 
 def page(title, description, path, body, active="", og="og-default.jpg", og_type="website", extra_head="", jsonld=None):
@@ -240,7 +241,7 @@ def page(title, description, path, body, active="", og="og-default.jpg", og_type
 <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="Owen Research" href="/feed.xml">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="/assets/css/style.css">
+<link rel="stylesheet" href="/assets/css/style.css?v={ASSET_V}">
 {extra_head}
 <!-- AdSense Ready : 승인 후 아래 주석을 해제하고 ca-pub-XXXX / data-ad-slot 값을 채우세요.
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
