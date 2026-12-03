@@ -394,6 +394,7 @@ def page(title, description, path, body, active="", og="og-default.jpg", og_type
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="/assets/css/style.css?v={ASSET_V}">
 <meta name="google-site-verification" content="2Pl3ad7CPvpgrVinwBqh-pzr6mOvsdpL43MWLqXJ1Eo" />
+<meta name="naver-site-verification" content="57b816941fe70c7ab2275f8553a9a2671ac0565d" />
 {extra_head}
 <!-- AdSense Ready : 승인 후 아래 주석을 해제하고 ca-pub-XXXX / data-ad-slot 값을 채우세요.
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
