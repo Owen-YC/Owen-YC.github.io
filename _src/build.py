@@ -1,20 +1,39 @@
 #!/usr/bin/env python3
 """
-Owen Research. 정적 사이트 빌더
+Owen Research. 정적 사이트 빌더 v3
 사용법: python3 build.py
 결과물: output/ 폴더 (그대로 GitHub Pages 루트로 배포)
+
+v3 (2026-12-03) 추가
+ - robots.txt: 검색봇 + AI 크롤러(GEO) 전면 허용
+ - sitemap.xml: lastmod/changefreq/priority + 이미지 사이트맵
+ - rss.xml: RSS 2.0 전체 피드(content:encoded) · feed.xml(Atom) 병행
+ - 전 페이지 head: canonical·keywords·hreflang·OG article 메타
+ - 글마다 JSON-LD Article + FAQPage + BreadcrumbList
+ - 상단 TOC·읽는 시간 배지·FAQ 박스·함께 읽을 글 카드
+ - 트레이딩뷰 제휴 CTA + 표시광고법 고지
+ - IndexNow 키 파일 발행
 """
 import os, re, html, json, shutil
 from datetime import datetime, timezone, timedelta
+from email.utils import format_datetime
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "output")
 BASE = "https://owen-yc.github.io"
-ASSET_V = "20261203a"
+ASSET_V = "20261203b"
 SITE = "Owen Research"
 AUTHOR = "Owen"
 AUTHOR_ROLE = "Global Macro · AI/Semicon Supply Chain · Wealth"
 KST = timezone(timedelta(hours=9))
+
+# IndexNow: 파일명 = 키, 내용 = 키 (Bing·Yandex·Naver 등 참여 엔진 즉시 색인)
+INDEXNOW_KEY = "owenyc20261203c4f19a7d8b2e6"
+
+# 트레이딩뷰 파트너 (표시광고법 고지 문구와 함께 노출)
+TV_AFF = "https://www.tradingview.com/?aff_id=1176684"
+NAVER_BLOG = "https://blog.naver.com/cjfdl41"
+GITHUB_URL = "https://github.com/Owen-YC"
 
 CATEGORIES = [
     ("global-macro", "GLOBAL MACRO", "금리·유가·수급으로 미장을 읽는다", "금리와 유가, CDS, 선물 수급으로 미국증시를 매일 아침 정리한다. 예측보다 순서를 남긴다."),
@@ -33,14 +52,27 @@ POSTS = [
         dek="12월에 환급금 계산기만 돌리는 사이 계좌는 조용히 갈린다. 숫자로 돈을 버는 사람이 매일 여는 네 갈래와 읽는 순서를 3분으로 압축했다.",
         category="global-macro",
         date="2026-12-02T23:40:00+09:00",
+        updated="2026-12-03T09:00:00+09:00",
         hero="hero-notice.jpg",
         hero_alt="NOTICE · SERIES HUB. 오웬 리서치 시리즈 안내 썸네일",
         og="og-notice.jpg",
         body="notice.html",
-        tags=["공지", "블로그 안내", "시리즈 허브", "미국증시", "청약"],
+        tags=["공지", "블로그 안내", "시리즈 허브", "미국증시", "청약", "연말정산"],
         pinned=True,
         notice=True,
         summary="블로그 소개, 네 갈래 시리즈 지도, 읽는 순서, 이웃추가 안내.",
+        faq=[
+            ("이 블로그는 어떤 글을 올리나요?",
+             "네 갈래다. 한 종목을 5년으로 뜯는 종목분석, 금리·유가·수급으로 미장을 읽는 GLOBAL MACRO와 AI·SEMICON, 생애최초 청약과 최소 필요 현금을 계산하는 REAL ESTATE, 연말정산과 절세·카드·생활 금융을 다루는 MONEY·LIFE. 예측보다 어떤 숫자를 어떤 순서로 확인하면 덜 흔들리는지를 남긴다."),
+            ("처음 왔다면 어떤 글부터 읽어야 하나요?",
+             "공지 다음에 미 국채 5%와 반도체 급등을 다룬 미장 리서치 노트, 그다음 12월 연말정산 4계명 순서다. 세 편이면 이 블로그가 무엇을 하는 곳인지 감이 온다. 그 뒤에는 관심 카테고리 하나만 골라 매일 아침 열어 보면 된다."),
+            ("새 글은 어떻게 받나요?",
+             "RSS 리더에서 owen-yc.github.io/feed.xml 을 구독하면 새 글이 올라올 때 바로 받는다. 네이버 블로그(blog.naver.com/cjfdl41)에서도 같은 글을 연재하며, 이웃추가를 해두면 알림으로 온다."),
+            ("광고나 제휴 링크가 들어 있나요?",
+             "일부 글에는 트레이딩뷰 제휴 링크가 포함된다. 링크를 통한 유료 가입 시 수수료를 받지만 이용 가격은 달라지지 않는다. 어떤 글에도 특정 종목의 매수·매도 권유는 쓰지 않는다."),
+        ],
+        related=[("year-end-tax-2026", "12월 31일 전에 넣어야 하는 돈의 계산"),
+                 ("us-treasury-5pct-semiconductor", "금리와 반도체를 같은 날 숫자로 읽는 법")],
     ),
     dict(
         slug="year-end-tax-2026",
@@ -49,12 +81,27 @@ POSTS = [
         dek="연금저축 600 + IRP 300 = 900만 원. 31일 밤에 이체하면 다음 해로 넘어간다. 환급액이 실제로 갈리는 네 지점과 계산식을 그대로 붙였다.",
         category="money-life",
         date="2026-12-02T23:05:00+09:00",
+        updated="2026-12-02T23:05:00+09:00",
         hero="hero-tax.jpg",
         hero_alt="12월 연말정산 148만 원 환급 절세 4계명 썸네일",
         og="og-tax.jpg",
         body="tax.html",
-        tags=["연말정산", "연금저축", "IRP", "세액공제", "월세세액공제", "절세"],
+        tags=["연말정산", "연금저축", "IRP", "세액공제", "월세세액공제", "ISA", "절세"],
         summary="연금저축·IRP 900만 원, 카드 25% 문턱, 월세 세액공제, ISA 60일 전환.",
+        faq=[
+            ("연금저축과 IRP 중 무엇을 먼저 채워야 하나요?",
+             "연금저축부터다. 위험자산에 100% 넣을 수 있고 중도 인출도 상대적으로 자유롭다. 600만 원을 채운 뒤 남은 300만 원만 IRP로 넣으면 900만 원 한도가 딱 맞는다. IRP에 900만 원을 몰아넣어도 공제는 되지만 위험자산은 70%까지만 담을 수 있다."),
+            ("총급여 5,500만 원을 넘으면 넣을 가치가 없나요?",
+             "공제율이 16.5%에서 13.2%로 떨어질 뿐 넣을 가치는 있다. 900만 원 기준 환급액이 148만 5천 원에서 118만 8천 원이 된다. 다만 결정세액이 0원에 가까우면 돌려받을 세금이 없으니, 회사에 예상 결정세액을 먼저 확인하고 세금이 남아 있을 때만 채운다."),
+            ("월세 세액공제는 어떻게 받나요?",
+             "무주택 세대주이고 총급여 8,000만 원 이하면 월세의 17%(5,500만 원 초과는 15%)를 세액공제 받는다. 한도는 연 1,000만 원이다. 계약서 주소와 주민등록 주소가 같아야 하고 주민등록등본, 임대차계약서 사본, 계좌이체 내역을 회사에 내야 한다. 간소화 서비스에 자동으로 뜨지 않는 경우가 많다."),
+            ("ISA 만기 자금은 어떻게 해야 하나요?",
+             "만기 후 60일 안에 연금계좌로 옮기면 전환금액의 10%, 최대 300만 원까지 세액공제 대상이 추가된다. 300만 원이면 16.5% 구간에서 49만 5천 원이 더 돌아온다. 단순 이체가 아니라 금융사에 ISA 만기 전환으로 신청해야 인정된다."),
+            ("IRP 입금 마감은 언제인가요?",
+             "금융사 영업 마감 때문에 보통 12월 30일 오후 4시에 끊긴다. 31일 밤에 이체하면 다음 해 납입으로 넘어가 900만 원 한도가 사라진다. 29~30일에 넣고 입금 알림까지 확인하는 게 안전하다."),
+        ],
+        related=[("us-treasury-5pct-semiconductor", "금리가 오르면 내 계좌가 어떻게 흔들리는지"),
+                 ("notice-2026", "이 블로그 네 갈래 시리즈 지도")],
     ),
     dict(
         slug="us-treasury-5pct-semiconductor",
@@ -63,12 +110,25 @@ POSTS = [
         dek="10년물 5.05%, WTI +4.87%, 필라델피아 반도체 +4.71%. 같은 날 나온 세 숫자. 모순처럼 보인 하루의 연결고리는 텀 프리미엄 하나였다.",
         category="global-macro",
         date="2026-12-02T21:20:00+09:00",
+        updated="2026-12-02T21:20:00+09:00",
         hero="hero-semicon.jpg",
         hero_alt="미 국채 5%와 반도체 급등을 다룬 리서치 노트 썸네일",
         og="og-macro.jpg",
         body="macro.html",
-        tags=["미국증시", "매크로", "반도체", "금리", "호르무즈", "FOMC"],
+        tags=["미국증시", "매크로", "반도체", "금리", "호르무즈", "FOMC", "HBM"],
         summary="금리·유가 급등 속 반도체 급반등. 프리마켓 눌림의 이유와 12월 계좌를 지키는 세 가지 기준.",
+        faq=[
+            ("금리가 5%를 뚫었는데 반도체가 오른 이유는 무엇인가요?",
+             "이날 금리 상승은 물가형이 아니라 성장형이었다. 10년물 5.05%는 텀 프리미엄이 먼저 반응한 결과이고, ISM 제조업 55.4와 JOLTS 구인 773만 건이 경기 버팀을 확인시켰다. HBM 수율 개선과 D램 고정가 인상이 12월 분기 협상에 힘을 실어 이익 증가율이 할인율 상승을 이겼다."),
+            ("프리마켓에서 반도체가 다시 밀린 이유는 무엇인가요?",
+             "두 가지다. AI 반도체 수출 규제를 다루는 하원 청문회가 매파 신호로 읽히면 밸류에이션 멀티플이 아니라 성장률 자체가 깎인다. 다른 하나는 실적 재료 소화다. 마벨과 크레도가 좋은 실적을 냈는데도 차익실현이 먼저 나왔다. 좋은 뉴스에 안 오르면 기대가 이미 가격에 들어갔다는 신호다."),
+            ("12월 계좌를 지키는 기준은 무엇인가요?",
+             "세 가지다. 10년물 5.1% 위에서는 3배 레버리지를 담지 않고, 12월 4일 고용과 8~9일 FOMC 앞에서는 현금 20~30%를 남기고, 좋은 뉴스에도 안 오르면 비중부터 줄인다. 수익률 1%p보다 계좌가 살아 있는 게 먼저다."),
+            ("이번 주에 무엇을 확인해야 하나요?",
+             "12월 2일 ADP 민간고용, 3일 젠슨 황 CEO 상원 청문회, 4일 비농업 고용, 8~9일 FOMC다. 시장 기본값은 25bp 인하이고 50bp 확률은 10%다. 점도표가 매파로 기울면 금리가 5% 위에 고착되고 레버리지와 성장주 변동성이 같이 커진다."),
+        ],
+        related=[("year-end-tax-2026", "12월에 실제로 환급받는 금액 계산"),
+                 ("notice-2026", "처음이라면 읽는 순서")],
     ),
 ]
 POST_MAP = {p["slug"]: p for p in POSTS}
@@ -93,6 +153,10 @@ def reading_time(body_html):
     return max(2, round(chars / 480))
 
 
+def word_count(body_html):
+    return len(re.findall(r"[0-9A-Za-z가-힣]+", strip_tags(body_html)))
+
+
 def fmt_date(iso, with_time=False):
     dt = datetime.fromisoformat(iso)
     if with_time:
@@ -103,6 +167,10 @@ def fmt_date(iso, with_time=False):
 def fmt_date_short(iso):
     dt = datetime.fromisoformat(iso)
     return dt.strftime("%Y.%m.%d")
+
+
+def rfc822(iso):
+    return format_datetime(datetime.fromisoformat(iso))
 
 
 # ---------------------------------------------------------------- body helpers
@@ -121,11 +189,77 @@ def add_heading_ids(body):
     return new, items
 
 
-def build_toc(items):
+def build_toc(items, cls="side__toc", ordered=False):
     if not items:
         return ""
     lis = "\n".join(f'<li><a href="#{hid}">{html.escape(t)}</a></li>' for hid, t in items)
-    return f'<ul class="side__toc">\n{lis}\n</ul>'
+    tag = "ol" if ordered else "ul"
+    return f'<{tag} class="{cls}">\n{lis}\n</{tag}>'
+
+
+def insert_cta(body_html):
+    """첫 섹션 뒤에 트레이딩뷰 제휴 CTA 삽입 (표시광고법 고지 동봉)"""
+    cta = f'''<aside class="cta-tv" aria-label="트레이딩뷰 제휴 안내">
+  <span class="cta-tv__label">Chart Tool · 제휴</span>
+  <p class="cta-tv__title">글에서 쓴 지표, 차트로 직접 띄워보기</p>
+  <p class="cta-tv__text">10년물 금리와 반도체 지수, 유가와 변동성까지 한 화면에 놓고 보면 기사보다 판단이 빨라진다. 무료 플랜으로 시작할 수 있고, 매물대와 지표는 직접 그려야 내 것이 된다.</p>
+  <a class="cta-tv__btn" href="{TV_AFF}" target="_blank" rel="sponsored nofollow noopener">트레이딩뷰에서 차트 열기 →</a>
+  <p class="cta-tv__disc">이 글에는 트레이딩뷰(TradingView) 제휴 링크가 포함되어 있습니다. 링크를 통해 유료 서비스를 이용하면 일정 수수료를 받을 수 있으며, 이용 가격은 달라지지 않습니다.</p>
+</aside>'''
+    parts = re.split(r'(?=<h2 id="sec-)', body_html)
+    if len(parts) >= 3:
+        return "".join(parts[:2]) + cta + "".join(parts[2:])
+    return body_html + cta
+
+
+def insert_mid_ad(body_html):
+    """본문 중단(절반 지점 h2 앞)에 광고 슬롯 삽입"""
+    parts = re.split(r'(?=<h2 id="sec-)', body_html)
+    if len(parts) < 3:
+        return body_html
+    cut = max(1, len(parts) // 2)
+    return "".join(parts[:cut]) + AD_MID + "".join(parts[cut:])
+
+
+def build_faq_box(p):
+    if not p.get("faq"):
+        return ""
+    items = "".join(
+        f'''<details class="faq__item">
+    <summary>{html.escape(q)}</summary>
+    <div class="faq__a"><p>{html.escape(a)}</p></div>
+  </details>''' for q, a in p["faq"])
+    return f'''<section class="faq" aria-labelledby="faq">
+  <h2 class="faq__title" id="faq">자주 묻는 질문</h2>
+  <p class="faq__lead">이 글을 읽고 가장 많이 나온 질문만 모았다. 접으면 답이 열린다.</p>
+  {items}
+</section>'''
+
+
+def build_related(p):
+    others = p.get("related") or [(q["slug"], q["summary"]) for q in POSTS if q["slug"] != p["slug"]]
+    cards = ""
+    for slug, why in others[:2]:
+        q = POST_MAP[slug]
+        rt = reading_time(read(os.path.join("content", q["body"])))
+        cards += f'''<a class="rel__card" href="/posts/{q['slug']}/">
+    <span class="rel__cat">{CAT_MAP[q['category']][0]}</span>
+    <span class="rel__title">{html.escape(q['nav_title'])}</span>
+    <span class="rel__why">{html.escape(why)}</span>
+    <span class="rel__meta">{fmt_date_short(q['date'])} · {rt}분 읽기</span>
+  </a>'''
+    cat_key = p["category"]
+    cat_name, cat_desc, _ = CAT_MAP[cat_key]
+    cards += f'''<a class="rel__card rel__card--hub" href="/category/{cat_key}/">
+    <span class="rel__cat">SECTION</span>
+    <span class="rel__title">{cat_name} 전체 글</span>
+    <span class="rel__why">{html.escape(cat_desc)}</span>
+    <span class="rel__meta">카테고리로 모아 보기 →</span>
+  </a>'''
+    return f'''<section class="rel" aria-labelledby="rel-title">
+  <h2 class="rel__title" id="rel-title">함께 읽으면 좋은 글</h2>
+  <div class="rel__grid">{cards}</div>
+</section>'''
 
 
 # -------------------------------------------------------------------- templates
@@ -163,7 +297,7 @@ def header(active=""):
 </header>"""
 
 
-FOOTER = """<footer class="site-footer">
+FOOTER = f"""<footer class="site-footer">
   <div class="wrap">
     <div class="footer-top">
       <div class="footer-brand">
@@ -192,9 +326,11 @@ FOOTER = """<footer class="site-footer">
       <div class="footer-col">
         <h4>Elsewhere</h4>
         <ul>
-          <li><a href="https://blog.naver.com/cjfdl41" target="_blank" rel="noopener">네이버 블로그</a></li>
-          <li><a href="https://github.com/Owen-YC" target="_blank" rel="noopener">GitHub</a></li>
-          <li><a href="/feed.xml">RSS</a></li>
+          <li><a href="{NAVER_BLOG}" target="_blank" rel="noopener">네이버 블로그</a></li>
+          <li><a href="{GITHUB_URL}" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="{TV_AFF}" target="_blank" rel="sponsored nofollow noopener">트레이딩뷰 (제휴)</a></li>
+          <li><a href="/feed.xml">RSS (Atom)</a></li>
+          <li><a href="/rss.xml">RSS 2.0</a></li>
         </ul>
       </div>
     </div>
@@ -203,27 +339,36 @@ FOOTER = """<footer class="site-footer">
       <p>owen-yc.github.io · Korea</p>
     </div>
     <p class="footer-disclaimer">본 사이트의 모든 글은 개인의 학습·리서치 기록이며 투자 권유가 아닙니다. 언급된 종목·수치는 작성 시점 기준이고 이후 달라질 수 있습니다. 투자 판단과 그 결과는 투자자 본인에게 있습니다.</p>
+    <p class="footer-disclaimer">제휴 고지: 이 사이트는 트레이딩뷰(TradingView) 파트너 프로그램에 참여하고 있으며, 제휴 링크를 통한 유료 가입 시 일정 수수료를 지급받습니다. 링크를 통한 이용 가격은 달라지지 않습니다.</p>
   </div>
 </footer>
 <script src="/assets/js/main.js?v={ASSET_V}" defer></script>"""
 
 
-def page(title, description, path, body, active="", og="og-default.jpg", og_type="website", extra_head="", jsonld=None):
+def page(title, description, path, body, active="", og="og-default.jpg", og_type="website",
+         extra_head="", jsonld=None, keywords="", article_meta=""):
     canonical = BASE + path
     og_url = f"{BASE}/assets/images/{og}"
     ld = ""
     if jsonld:
-        ld = '<script type="application/ld+json">' + json.dumps(jsonld, ensure_ascii=False, separators=(",", ":")) + "</script>"
+        data = jsonld if isinstance(jsonld, list) else [jsonld]
+        ld = "\n".join('<script type="application/ld+json">' +
+                       json.dumps(node, ensure_ascii=False, separators=(",", ":")) + "</script>"
+                       for node in data)
+    kw = f'\n<meta name="keywords" content="{html.escape(keywords)}">' if keywords else ""
     return f"""<!DOCTYPE html>
 <html lang="ko">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{html.escape(title)}</title>
-<meta name="description" content="{html.escape(description)}">
+<meta name="description" content="{html.escape(description)}">{kw}
 <link rel="canonical" href="{canonical}">
+<link rel="alternate" hreflang="ko-KR" href="{canonical}">
+<link rel="alternate" hreflang="x-default" href="{canonical}">
 <meta name="author" content="Owen">
-<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="theme-color" content="#0f172a">
 <meta property="og:type" content="{og_type}">
 <meta property="og:site_name" content="{SITE}">
@@ -232,14 +377,20 @@ def page(title, description, path, body, active="", og="og-default.jpg", og_type
 <meta property="og:description" content="{html.escape(description)}">
 <meta property="og:url" content="{canonical}">
 <meta property="og:image" content="{og_url}">
+<meta property="og:image:secure_url" content="{og_url}">
+<meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{html.escape(title)}">{article_meta}
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{html.escape(title)}">
 <meta name="twitter:description" content="{html.escape(description)}">
 <meta name="twitter:image" content="{og_url}">
+<meta name="twitter:image:alt" content="{html.escape(title)}">
 <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
-<link rel="alternate" type="application/rss+xml" title="Owen Research" href="/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="Owen Research (Atom)" href="/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="Owen Research (RSS 2.0)" href="/rss.xml">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="/assets/css/style.css?v={ASSET_V}">
 {extra_head}
@@ -360,6 +511,24 @@ def build_home():
   </div>
 </section>
 
+<section class="section section--surface">
+  <div class="wrap">
+    <div class="sub-strip">
+      <div>
+        <span class="section__kicker">Never miss a note</span>
+        <p class="sub-strip__title">새 글은 RSS와 네이버 블로그로 동시에 올라간다</p>
+        <p class="sub-strip__text">검색으로 다시 찾아오는 대신 구독해 두면 아침에 한 번에 받는다. 차트는 트레이딩뷰에서 직접 띄워 보면 판단이 빨라진다.</p>
+      </div>
+      <div class="sub-strip__actions">
+        <a class="btn btn--primary" href="/feed.xml">RSS 구독</a>
+        <a class="btn btn--ghost" href="/rss.xml">RSS 2.0</a>
+        <a class="btn btn--ghost" href="{TV_AFF}" target="_blank" rel="sponsored nofollow noopener">트레이딩뷰</a>
+      </div>
+    </div>
+    <p class="sub-strip__disc">트레이딩뷰 링크는 제휴 링크이며, 유료 가입 시 일정 수수료를 받습니다. 이용 가격은 달라지지 않습니다.</p>
+  </div>
+</section>
+
 <section class="section">
   <div class="wrap">
     <div class="section__head">
@@ -393,17 +562,25 @@ def build_home():
 
     jsonld = [
         {"@context": "https://schema.org", "@type": "WebSite", "name": SITE, "url": BASE,
+         "alternateName": ["오웬 리서치", "Owen Research Blog"],
          "description": "글로벌 매크로 · AI 반도체 공급망 · 자산관리 리서치 아카이브",
          "inLanguage": "ko-KR",
-         "publisher": {"@type": "Person", "name": AUTHOR, "url": BASE + "/about/"}},
+         "publisher": {"@type": "Person", "name": AUTHOR, "url": BASE + "/about/",
+                       "sameAs": [GITHUB_URL, NAVER_BLOG]}},
         {"@context": "https://schema.org", "@type": "Blog", "name": SITE, "url": BASE,
+         "description": "매일 아침 미국증시와 공급망, 절세와 청약을 숫자로 정리하는 리서치 아카이브.",
+         "inLanguage": "ko-KR",
          "blogPost": [{"@type": "BlogPosting", "headline": p["title"], "url": f"{BASE}/posts/{p['slug']}/",
                        "datePublished": p["date"]} for p in POSTS]},
+        {"@context": "https://schema.org", "@type": "ItemList",
+         "itemListElement": [{"@type": "ListItem", "position": i, "url": f"{BASE}/posts/{p['slug']}/",
+                              "name": p["title"]} for i, p in enumerate(POSTS, 1)]},
     ]
     return page(
-        "Owen Research | 글로벌 매크로 · AI 반도체 · 자산관리",
-        "금리와 유가, AI 반도체 공급망, 연말정산과 청약까지. 30대 직장인이 매일 숫자로 정리하는 리서치 아카이브.",
+        "Owen Research | 글로벌 매크로 · AI 반도체 · 자산관리 리서치",
+        "금리와 유가, AI 반도체 공급망, 연말정산과 청약까지. 30대 직장인이 매일 숫자로 정리하는 리서치 아카이브. 매일 아침 한 편.",
         "/", body, active="home", jsonld=jsonld,
+        keywords="미국증시, 매크로, 금리, 반도체, HBM, 공급망, 연말정산, 절세, 청약, 자산관리, 리서치",
     )
 
 
@@ -422,55 +599,77 @@ AD_BOTTOM = '''<div class="ad-slot ad-slot--article" data-ad-slot="article-botto
         </div>'''
 
 
-def insert_mid_ad(body_html):
-    """본문 중단(절반 지점 h2 앞)에 광고 슬롯 삽입"""
-    parts = re.split(r'(?=<h2 id="sec-)', body_html)
-    if len(parts) < 3:
-        return body_html
-    cut = max(1, len(parts) // 2)
-    return "".join(parts[:cut]) + AD_MID + "".join(parts[cut:])
-
-
 def build_post(p):
     raw = read(os.path.join("content", p["body"]))
     body_html, toc = add_heading_ids(raw)
+    if p.get("faq"):
+        toc = toc + [("faq", "자주 묻는 질문")]
+    body_html = insert_cta(body_html)
     body_html = insert_mid_ad(body_html)
     rt = reading_time(raw)
+    wc = word_count(raw)
     cat_key = p["category"]
     cat_name = CAT_MAP[cat_key][0]
     tags = "".join(f'<span class="tag">#{html.escape(t)}</span>' for t in p["tags"])
     others = [q for q in POSTS if q["slug"] != p["slug"]][:2]
-    related = "\n".join(post_card(q) for q in others)
+    prev_next = "".join(
+        f'<a class="pn__item" href="/posts/{q["slug"]}/"><span class="pn__label">{"다음 글" if i == 0 else "이전 글"}</span><span class="pn__title">{html.escape(q["nav_title"])}</span></a>'
+        for i, q in enumerate(others))
 
+    url = f"{BASE}/posts/{p['slug']}/"
+    updated = p.get("updated", p["date"])
     jsonld = [
-        {"@context": "https://schema.org", "@type": "BlogPosting",
-         "headline": p["title"], "description": p["dek"],
-         "datePublished": p["date"], "dateModified": p["date"],
+        {"@context": "https://schema.org", "@type": ["Article", "BlogPosting"],
+         "headline": p["title"][:110], "description": p["dek"],
+         "datePublished": p["date"], "dateModified": updated,
          "inLanguage": "ko-KR",
-         "image": [f"{BASE}/assets/images/{p['og']}"],
-         "author": {"@type": "Person", "name": AUTHOR, "url": f"{BASE}/about/"},
-         "publisher": {"@type": "Organization", "name": SITE, "logo": {"@type": "ImageObject", "url": f"{BASE}/assets/icon.svg"}},
-         "mainEntityOfPage": {"@type": "WebPage", "@id": f"{BASE}/posts/{p['slug']}/"},
-         "keywords": ", ".join(p["tags"]),
-         "articleSection": cat_name},
+         "image": {"@type": "ImageObject", "url": f"{BASE}/assets/images/{p['og']}",
+                   "width": 1200, "height": 630},
+         "author": {"@type": "Person", "name": AUTHOR, "url": f"{BASE}/about/",
+                    "sameAs": [GITHUB_URL, NAVER_BLOG]},
+         "publisher": {"@type": "Organization", "name": SITE, "url": BASE,
+                       "logo": {"@type": "ImageObject", "url": f"{BASE}/assets/icon.svg",
+                                "width": 512, "height": 512}},
+         "mainEntityOfPage": {"@type": "WebPage", "@id": url},
+         "keywords": ", ".join(p["tags"] + [cat_name, "Owen Research"]),
+         "articleSection": cat_name,
+         "wordCount": wc,
+         "timeRequired": f"PT{rt}M",
+         "isAccessibleForFree": True,
+         "copyrightHolder": {"@type": "Person", "name": AUTHOR},
+         "speakable": {"@type": "SpeakableSpecification",
+                       "cssSelector": [".article-dek", ".article-body > p"]}},
         {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Home", "item": BASE + "/"},
             {"@type": "ListItem", "position": 2, "name": cat_name, "item": f"{BASE}/category/{cat_key}/"},
-            {"@type": "ListItem", "position": 3, "name": p["title"], "item": f"{BASE}/posts/{p['slug']}/"},
+            {"@type": "ListItem", "position": 3, "name": p["nav_title"], "item": url},
         ]},
     ]
+    if p.get("faq"):
+        jsonld.append({"@context": "https://schema.org", "@type": "FAQPage", "@id": url + "#faq",
+                       "mainEntity": [{"@type": "Question", "name": q,
+                                       "acceptedAnswer": {"@type": "Answer", "text": a}}
+                                      for q, a in p["faq"]]})
+
+    toc_top = f"""<nav class="toc-top" aria-label="이 글의 목차">
+        <div class="toc-top__head">
+          <span class="toc-top__label">이 글의 목차</span>
+          <span class="toc-top__meta">{len(toc)}개 섹션 · 약 {rt}분</span>
+        </div>
+        {build_toc(toc, cls="toc-top__list", ordered=True)}
+      </nav>"""
 
     toc_box = f"""<div class="side__box side__box--toc">
         <div class="side__title">In this note</div>
         {build_toc(toc)}
       </div>""" if toc else ""
-    mobile_toc = f"""<details class="toc-mobile" open>
-          <summary>이 글의 목차 <span>{len(toc)}개 섹션</span></summary>
-          {build_toc(toc)}
-        </details>""" if toc else ""
-    prev_next = "".join(
-        f'<a class="pn__item" href="/posts/{q["slug"]}/"><span class="pn__label">{"다음 글" if i == 0 else "이전 글"}</span><span class="pn__title">{html.escape(q["nav_title"])}</span></a>'
-        for i, q in enumerate(others))
+
+    article_meta = f"""
+<meta property="article:published_time" content="{p['date']}">
+<meta property="article:modified_time" content="{updated}">
+<meta property="article:section" content="{html.escape(cat_name)}">
+<meta property="article:author" content="Owen">
+""" + "".join(f'<meta property="article:tag" content="{html.escape(t)}">\n' for t in p["tags"])
 
     body = f"""<div class="progress" aria-hidden="true"></div>
 <div class="wrap">
@@ -484,6 +683,12 @@ def build_post(p):
       <span class="article-cat">{cat_name}</span>
       <h1 class="article-title">{html.escape(p['title'])}</h1>
       <p class="article-dek">{html.escape(p['dek'])}</p>
+      <div class="read-badge">
+        <span class="read-badge__item">약 {rt}분 분량</span>
+        <span class="read-badge__item">{wc:,}단어</span>
+        <span class="read-badge__item">{fmt_date_short(p['date'])} 발행</span>
+        <span class="read-badge__item">FAQ {len(p.get('faq', []))}문항</span>
+      </div>
       <div class="article-meta">
         <div class="article-meta__author">
           <img class="article-meta__avatar" src="/assets/images/owen-profile.jpg" alt="오웬" width="600" height="600">
@@ -497,9 +702,11 @@ def build_post(p):
     </header>
     <div class="article-layout">
       <div class="article-body">
-        {mobile_toc}
+        {toc_top}
         {body_html}
         {AD_BOTTOM}
+        {build_faq_box(p)}
+        {build_related(p)}
         <footer class="article-foot">
           <div class="tag-list">{tags}</div>
           <div class="share">
@@ -517,6 +724,7 @@ def build_post(p):
             </div>
           </div>
           <p class="article-foot__note"><strong>투자 유의</strong> · 이 글은 개인의 리서치 기록이며 특정 종목의 매수·매도 권유가 아닙니다. 수치는 작성 시점 기준으로 이후 달라질 수 있고, 투자 판단과 결과는 투자자 본인에게 있습니다.</p>
+          <p class="article-foot__note"><strong>제휴 고지</strong> · 이 글에는 트레이딩뷰(TradingView) 제휴 링크가 포함되어 있으며, 링크를 통한 유료 가입 시 일정 수수료를 지급받습니다. 이용 가격은 달라지지 않습니다.</p>
           <div class="article-tools">
             <div class="fontsize" role="group" aria-label="글자 크기">
               <span>글자 크기</span>
@@ -555,19 +763,12 @@ def build_post(p):
     </div>
   </article>
   <nav class="pn" aria-label="이전·다음 글">{prev_next}</nav>
-</div>
-
-<section class="section section--surface">
-  <div class="wrap">
-    <div class="section__head">
-      <div><span class="section__kicker">Keep reading</span><h2 class="section__title">이어서 읽기</h2></div>
-    </div>
-    <div class="grid grid--2">{related}</div>
-  </div>
-</section>"""
+</div>"""
 
     return page(f"{p['nav_title']} | {SITE}", p["dek"], path=f"/posts/{p['slug']}/",
-                body=body, active=cat_key, og=p["og"], og_type="article", jsonld=jsonld)
+                body=body, active=cat_key, og=p["og"], og_type="article",
+                jsonld=jsonld, keywords=", ".join(p["tags"] + [cat_name]),
+                article_meta=article_meta)
 
 
 # --------------------------------------------------------------- category page
@@ -595,9 +796,18 @@ def build_category(key):
     <div class="ad-slot" data-ad-slot="category-bottom"><span class="ad-slot__label">Advertisement</span><!-- AdSense Ready : 카테고리 하단 --></div>
   </div>
 </section>"""
-    jsonld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": f"{name} | {SITE}",
-              "url": f"{BASE}/category/{key}/", "description": long}
-    return page(f"{name} | {SITE}", long, path=f"/category/{key}/", body=body, active=key, jsonld=jsonld)
+    jsonld = [
+        {"@context": "https://schema.org", "@type": "CollectionPage", "name": f"{name} | {SITE}",
+         "url": f"{BASE}/category/{key}/", "description": long, "inLanguage": "ko-KR"},
+        {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Home", "item": BASE + "/"},
+            {"@type": "ListItem", "position": 2, "name": name, "item": f"{BASE}/category/{key}/"}]},
+        {"@context": "https://schema.org", "@type": "ItemList",
+         "itemListElement": [{"@type": "ListItem", "position": i, "url": f"{BASE}/posts/{p['slug']}/",
+                              "name": p["title"]} for i, p in enumerate(items, 1)]},
+    ]
+    return page(f"{name} | {SITE}", long, path=f"/category/{key}/", body=body, active=key,
+                jsonld=jsonld, keywords=f"{name}, {desc}, Owen Research")
 
 
 # ------------------------------------------------------------------ about page
@@ -625,21 +835,35 @@ def build_about():
       <h2>어디에 있나</h2>
       <ul>
         <li>이 사이트는 검색과 아카이브용 미러다. 모든 글이 카테고리별로 정리된다.</li>
-        <li><a href="https://blog.naver.com/cjfdl41" target="_blank" rel="noopener">네이버 블로그</a>는 같은 글을 연재하는 원본 채널이다.</li>
-        <li><a href="https://github.com/Owen-YC" target="_blank" rel="noopener">GitHub</a>에는 이 사이트 소스와 사이드 프로젝트가 있다.</li>
+        <li><a href="{NAVER_BLOG}" target="_blank" rel="noopener">네이버 블로그</a>는 같은 글을 연재하는 원본 채널이다.</li>
+        <li><a href="{GITHUB_URL}" target="_blank" rel="noopener">GitHub</a>에는 이 사이트 소스와 사이드 프로젝트가 있다.</li>
       </ul>
 
       <h2>연락</h2>
       <p>오탈자나 데이터 오류, 다뤄줬으면 하는 종목이 있으면 네이버 블로그 댓글로 남겨 달라. 확인하는 대로 글에 반영하고 정정 이력을 남긴다. 숫자가 틀린 걸 찾아주면 그게 제일 반갑다.</p>
 
       <p style="margin-top:2em"><a class="btn btn--primary" href="/posts/notice-2026/">블로그 안내 · 시리즈 지도 보기</a></p>
+
+      <h2>제휴 고지</h2>
+      <p>이 사이트는 트레이딩뷰(TradingView) 파트너 프로그램에 참여하고 있다. 제휴 링크를 통해 유료 서비스를 이용하면 일정 수수료를 받지만, 이용 가격은 달라지지 않는다. 어떤 글에도 특정 종목의 매수·매도 권유는 쓰지 않는다.</p>
     </div>
   </div>
 </section>
 <style>@media(max-width:700px){{.about-grid{{grid-template-columns:1fr !important}}.about-grid img{{max-width:180px}}}}</style>"""
-    jsonld = {"@context": "https://schema.org", "@type": "AboutPage", "name": f"About | {SITE}",
-              "url": BASE + "/about/", "mainEntity": {"@type": "Person", "name": AUTHOR, "jobTitle": "Supply Chain Specialist"}}
-    return page(f"About | {SITE}", "Owen Research를 쓰는 사람과 글쓰기 원칙.", "/about/", body, active="about", jsonld=jsonld)
+    jsonld = [
+        {"@context": "https://schema.org", "@type": "AboutPage", "name": f"About | {SITE}",
+         "url": BASE + "/about/", "inLanguage": "ko-KR",
+         "mainEntity": {"@type": "Person", "name": AUTHOR, "url": BASE + "/about/",
+                        "jobTitle": "Supply Chain Specialist",
+                        "description": "글로벌 매크로와 AI 반도체 공급망, 직장인 자산관리를 숫자로 기록한다.",
+                        "sameAs": [GITHUB_URL, NAVER_BLOG]}},
+        {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Home", "item": BASE + "/"},
+            {"@type": "ListItem", "position": 2, "name": "About", "item": BASE + "/about/"}]},
+    ]
+    return page(f"About | {SITE}", "Owen Research를 쓰는 사람과 글쓰기 원칙. 글로벌 매크로와 AI 반도체 공급망, 직장인 자산관리를 숫자로 기록한다.",
+                "/about/", body, active="about", jsonld=jsonld,
+                keywords="Owen Research 소개, 리서치 블로그, 매크로, 공급망")
 
 
 def build_404():
@@ -656,26 +880,86 @@ def build_404():
 
 # ------------------------------------------------------------------ sitemap etc
 def build_sitemap():
-    urls = [("/", "2026-12-03", "1.0")]
+    today = datetime.now(KST).strftime("%Y-%m-%d")
+    rows = [("/", POSTS[0]["updated"][:10], "daily", "1.0", None)]
     for key, *_ in CATEGORIES:
-        urls.append((f"/category/{key}/", "2026-12-03", "0.7"))
-    urls.append(("/about/", "2026-12-03", "0.5"))
+        rows.append((f"/category/{key}/", today, "weekly", "0.7", None))
+    rows.append(("/about/", today, "monthly", "0.5", None))
     for p in POSTS:
-        urls.append((f"/posts/{p['slug']}/", p["date"][:10], "0.9"))
-    items = "\n".join(
-        f"  <url><loc>{BASE}{u}</loc><lastmod>{m}</lastmod><priority>{pr}</priority></url>" for u, m, pr in urls)
+        rows.append((f"/posts/{p['slug']}/", p.get("updated", p["date"])[:10], "weekly", "0.9",
+                     f"{BASE}/assets/images/{p['og']}"))
+    items = ""
+    for u, m, cf, pr, img in rows:
+        image = f"\n    <image:image><image:loc>{img}</image:loc></image:image>" if img else ""
+        items += (f"  <url>\n    <loc>{BASE}{u}</loc>\n    <lastmod>{m}</lastmod>\n"
+                  f"    <changefreq>{cf}</changefreq>\n    <priority>{pr}</priority>{image}\n  </url>\n")
     return f"""<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-{items}
-</urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+{items}</urlset>
 """
 
 
 def build_robots():
-    return f"""User-agent: *
-Allow: /
+    bots = [
+        ("Googlebot", "검색"), ("Googlebot-Image", "이미지 검색"), ("Bingbot", "빙·야후"),
+        ("Yeti", "네이버"), ("Daumoa", "다음"), ("YandexBot", "얀덱스"),
+        ("GPTBot", "OpenAI 학습·검색"), ("OAI-SearchBot", "ChatGPT 검색"),
+        ("ChatGPT-User", "ChatGPT 방문"), ("ClaudeBot", "Anthropic"),
+        ("Claude-SearchBot", "Claude 검색"), ("PerplexityBot", "퍼플렉시티"),
+        ("Perplexity-User", "퍼플렉시티 방문"), ("Google-Extended", "Gemini"),
+        ("Applebot", "Apple 검색"), ("Applebot-Extended", "Apple Intelligence"),
+        ("CCBot", "Common Crawl"), ("cohere-ai", "Cohere"),
+    ]
+    lines = ["# Owen Research · owen-yc.github.io", "# 검색엔진과 AI 검색 모두 허용 (SEO + GEO)", "",
+             "User-agent: *", "Allow: /", "Disallow: /_src/", ""]
+    for agent, why in bots:
+        lines += [f"# {why}", f"User-agent: {agent}", "Allow: /", ""]
+    lines += [f"Sitemap: {BASE}/sitemap.xml", f"Host: owen-yc.github.io", ""]
+    return "\n".join(lines)
 
-Sitemap: {BASE}/sitemap.xml
+
+def build_rss():
+    """RSS 2.0 · 네이버 서치어드바이저·RSS 리더·자동 배포 연동용 전체 피드"""
+    items = []
+    for p in POSTS:
+        raw = read(os.path.join("content", p["body"]))
+        body_html, _ = add_heading_ids(raw)
+        body_html = body_html.replace('src="/assets/', f'src="{BASE}/assets/')
+        body_html = body_html.replace('href="/', f'href="{BASE}/')
+        url = f"{BASE}/posts/{p['slug']}/"
+        cats = "".join(f"\n      <category>{html.escape(c)}</category>"
+                       for c in [CAT_MAP[p["category"]][0]] + p["tags"])
+        items.append(f"""    <item>
+      <title>{html.escape(p['title'])}</title>
+      <link>{url}</link>
+      <guid isPermaLink="true">{url}</guid>
+      <pubDate>{rfc822(p['date'])}</pubDate>
+      <dc:creator>Owen</dc:creator>{cats}
+      <description>{html.escape(p['dek'])}</description>
+      <content:encoded><![CDATA[{body_html}]]></content:encoded>
+    </item>""")
+    joined = "\n".join(items)
+    return f"""<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>{SITE}</title>
+    <link>{BASE}/</link>
+    <description>글로벌 매크로 · AI 반도체 공급망 · 자산관리 리서치. 매일 아침 숫자로 정리한다.</description>
+    <language>ko</language>
+    <copyright>© 2026 Owen Research</copyright>
+    <managingEditor>owen@owen-yc.github.io (Owen)</managingEditor>
+    <webMaster>owen@owen-yc.github.io (Owen)</webMaster>
+    <lastBuildDate>{rfc822(POSTS[0]['updated'])}</lastBuildDate>
+    <generator>Owen Research build.py</generator>
+    <ttl>120</ttl>
+    <atom:link href="{BASE}/rss.xml" rel="self" type="application/rss+xml"/>
+{joined}
+  </channel>
+</rss>
 """
 
 
@@ -686,7 +970,8 @@ def build_feed():
     <title>{html.escape(p['title'])}</title>
     <link href="{BASE}/posts/{p['slug']}/"/>
     <id>{BASE}/posts/{p['slug']}/</id>
-    <updated>{p['date']}</updated>
+    <updated>{p.get('updated', p['date'])}</updated>
+    <published>{p['date']}</published>
     <summary>{html.escape(p['dek'])}</summary>
     <category term="{CAT_MAP[p['category']][0]}"/>
   </entry>""")
@@ -698,8 +983,8 @@ def build_feed():
   <link href="{BASE}/feed.xml" rel="self"/>
   <link href="{BASE}/"/>
   <id>{BASE}/</id>
-  <updated>{POSTS[0]['date']}</updated>
-  <author><name>Owen</name></author>
+  <updated>{POSTS[0].get('updated', POSTS[0]['date'])}</updated>
+  <author><name>Owen</name><uri>{BASE}/about/</uri></author>
 {joined}
 </feed>
 """
@@ -713,10 +998,12 @@ def main():
     # static
     shutil.copytree(os.path.join(ROOT, "static", "assets"), os.path.join(OUT, "assets"))
 
-    # pages
-    files = {"/": "index.html", "/about/": "about/index.html", "/404.html": "404.html"}
-    write = lambda rel, content: (os.makedirs(os.path.dirname(os.path.join(OUT, rel)) or OUT, exist_ok=True),
-                                  open(os.path.join(OUT, rel), "w", encoding="utf-8").write(content))
+    def write(rel, content):
+        path = os.path.join(OUT, rel)
+        os.makedirs(os.path.dirname(path) or OUT, exist_ok=True)
+        with open(path, "w", encoding="utf-8") as f:
+            f.write(content)
+
     write("index.html", build_home())
     write("about/index.html", build_about())
     write("404.html", build_404())
@@ -727,10 +1014,11 @@ def main():
     write("sitemap.xml", build_sitemap())
     write("robots.txt", build_robots())
     write("feed.xml", build_feed())
+    write("rss.xml", build_rss())
+    write(f"{INDEXNOW_KEY}.txt", INDEXNOW_KEY)
     write(".nojekyll", "")
 
-    print("built:",
-          len([f for _, _, fs in os.walk(OUT) for f in fs]), "files")
+    print("built:", len([f for _, _, fs in os.walk(OUT) for f in fs]), "files")
 
 
 if __name__ == "__main__":

@@ -5,13 +5,14 @@
   <link href="https://owen-yc.github.io/feed.xml" rel="self"/>
   <link href="https://owen-yc.github.io/"/>
   <id>https://owen-yc.github.io/</id>
-  <updated>2026-12-02T23:40:00+09:00</updated>
-  <author><name>Owen</name></author>
+  <updated>2026-12-03T09:00:00+09:00</updated>
+  <author><name>Owen</name><uri>https://owen-yc.github.io/about/</uri></author>
   <entry>
     <title>[필독] 30대 직장인 오웬의 이중생활, 돈 되는 네 갈래만 골라 읽는 법</title>
     <link href="https://owen-yc.github.io/posts/notice-2026/"/>
     <id>https://owen-yc.github.io/posts/notice-2026/</id>
-    <updated>2026-12-02T23:40:00+09:00</updated>
+    <updated>2026-12-03T09:00:00+09:00</updated>
+    <published>2026-12-02T23:40:00+09:00</published>
     <summary>12월에 환급금 계산기만 돌리는 사이 계좌는 조용히 갈린다. 숫자로 돈을 버는 사람이 매일 여는 네 갈래와 읽는 순서를 3분으로 압축했다.</summary>
     <category term="GLOBAL MACRO"/>
   </entry>
@@ -20,6 +21,7 @@
     <link href="https://owen-yc.github.io/posts/year-end-tax-2026/"/>
     <id>https://owen-yc.github.io/posts/year-end-tax-2026/</id>
     <updated>2026-12-02T23:05:00+09:00</updated>
+    <published>2026-12-02T23:05:00+09:00</published>
     <summary>연금저축 600 + IRP 300 = 900만 원. 31일 밤에 이체하면 다음 해로 넘어간다. 환급액이 실제로 갈리는 네 지점과 계산식을 그대로 붙였다.</summary>
     <category term="MONEY·LIFE"/>
   </entry>
@@ -28,6 +30,7 @@
     <link href="https://owen-yc.github.io/posts/us-treasury-5pct-semiconductor/"/>
     <id>https://owen-yc.github.io/posts/us-treasury-5pct-semiconductor/</id>
     <updated>2026-12-02T21:20:00+09:00</updated>
+    <published>2026-12-02T21:20:00+09:00</published>
     <summary>10년물 5.05%, WTI +4.87%, 필라델피아 반도체 +4.71%. 같은 날 나온 세 숫자. 모순처럼 보인 하루의 연결고리는 텀 프리미엄 하나였다.</summary>
     <category term="GLOBAL MACRO"/>
   </entry>

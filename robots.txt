@@ -1,4 +1,81 @@
+# Owen Research · owen-yc.github.io
+# 검색엔진과 AI 검색 모두 허용 (SEO + GEO)
+
 User-agent: *
+Allow: /
+Disallow: /_src/
+
+# 검색
+User-agent: Googlebot
+Allow: /
+
+# 이미지 검색
+User-agent: Googlebot-Image
+Allow: /
+
+# 빙·야후
+User-agent: Bingbot
+Allow: /
+
+# 네이버
+User-agent: Yeti
+Allow: /
+
+# 다음
+User-agent: Daumoa
+Allow: /
+
+# 얀덱스
+User-agent: YandexBot
+Allow: /
+
+# OpenAI 학습·검색
+User-agent: GPTBot
+Allow: /
+
+# ChatGPT 검색
+User-agent: OAI-SearchBot
+Allow: /
+
+# ChatGPT 방문
+User-agent: ChatGPT-User
+Allow: /
+
+# Anthropic
+User-agent: ClaudeBot
+Allow: /
+
+# Claude 검색
+User-agent: Claude-SearchBot
+Allow: /
+
+# 퍼플렉시티
+User-agent: PerplexityBot
+Allow: /
+
+# 퍼플렉시티 방문
+User-agent: Perplexity-User
+Allow: /
+
+# Gemini
+User-agent: Google-Extended
+Allow: /
+
+# Apple 검색
+User-agent: Applebot
+Allow: /
+
+# Apple Intelligence
+User-agent: Applebot-Extended
+Allow: /
+
+# Common Crawl
+User-agent: CCBot
+Allow: /
+
+# Cohere
+User-agent: cohere-ai
 Allow: /
 
 Sitemap: https://owen-yc.github.io/sitemap.xml
+Host: owen-yc.github.io

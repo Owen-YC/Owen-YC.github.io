@@ -1,0 +1,417 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Owen Research</title>
+    <link>https://owen-yc.github.io/</link>
+    <description>글로벌 매크로 · AI 반도체 공급망 · 자산관리 리서치. 매일 아침 숫자로 정리한다.</description>
+    <language>ko</language>
+    <copyright>© 2026 Owen Research</copyright>
+    <managingEditor>owen@owen-yc.github.io (Owen)</managingEditor>
+    <webMaster>owen@owen-yc.github.io (Owen)</webMaster>
+    <lastBuildDate>Thu, 03 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <generator>Owen Research build.py</generator>
+    <ttl>120</ttl>
+    <atom:link href="https://owen-yc.github.io/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[필독] 30대 직장인 오웬의 이중생활, 돈 되는 네 갈래만 골라 읽는 법</title>
+      <link>https://owen-yc.github.io/posts/notice-2026/</link>
+      <guid isPermaLink="true">https://owen-yc.github.io/posts/notice-2026/</guid>
+      <pubDate>Wed, 02 Dec 2026 23:40:00 +0900</pubDate>
+      <dc:creator>Owen</dc:creator>
+      <category>GLOBAL MACRO</category>
+      <category>공지</category>
+      <category>블로그 안내</category>
+      <category>시리즈 허브</category>
+      <category>미국증시</category>
+      <category>청약</category>
+      <category>연말정산</category>
+      <description>12월에 환급금 계산기만 돌리는 사이 계좌는 조용히 갈린다. 숫자로 돈을 버는 사람이 매일 여는 네 갈래와 읽는 순서를 3분으로 압축했다.</description>
+      <content:encoded><![CDATA[<p class="lede">여기 오는 사람은 두 부류다. 헤드라인만 훑고 하루를 시작하는 사람. 숫자 네 개를 먼저 여는 사람. 1년 뒤 계좌가 갈리는 쪽은 후자다.</p>
+
+<p>평일 낮엔 수출입과 공급망을 다루는 SCM 실무를 한다. 밤이 되면 어깨 위 문어 오웨니와 차트를 뜯는다. 이 블로그는 그 두 얼굴이 매일 남기는 기록이다. 주식이든 청약이든 질문은 하나로 모인다. <strong>이 가격에 이걸 사도 되는가.</strong></p>
+
+<p>그 질문에 답하려면 재료가 필요하다. 금리와 유가, 수급, 실적. 네 개를 어떤 순서로 확인하느냐가 판단의 질을 바꾼다. 아래 네 갈래 중 지금 필요한 것부터 열면 된다.</p>
+
+<h2 id="sec-1">네 갈래. 지금 필요한 것부터</h2>
+
+<h3>① 종목 분석. 한 종목을 5년으로 뜯는다</h3>
+<p>재무제표 세 장과 밸류에이션, 공급망 안에서의 위치까지 본다. 증권사 리포트처럼 깊게 쓰고 결론은 한 줄로 줄인다. 40장짜리 리포트를 5분으로 압축하는 게 목표다. 최근 딥다이브는 <a href="https://owen-yc.github.io/category/analyst/">애널리스트 종목분석</a>에 모아 뒀다.</p>
+
+<h3>② 미국증시와 매크로, 퀀트 시그널</h3>
+<p>금리와 유가, CDS, 선물 수급으로 오늘 밤 미장의 시나리오를 미리 세운다. 계량 모델이 짚는 과매도 변곡점도 이 갈래에서 올라온다. 12월 첫 거래일에 10년물 5.05%와 반도체 +4.71%가 같은 날 찍힌 이유는 <a href="https://owen-yc.github.io/posts/us-treasury-5pct-semiconductor/">미 국채 5% 뚫고 반도체가 뛴 진짜 이유</a>에 정리했다.</p>
+
+<h3>③ 로또 청약과 연말정산 절세</h3>
+<p>생애최초 청약의 최소 필요 현금. 연말정산에서 실제로 돌아오는 금액. 통장에서 진짜 오가는 계산만 다룬다. 900만 원을 넣어 148만 5천 원을 돌려받는 구조는 <a href="https://owen-yc.github.io/posts/year-end-tax-2026/">12월 연말정산 148만 원</a>에 있다.</p>
+
+<h3>④ 미식노트</h3>
+<p>퇴근 후 한 끼. 다시 찾은 집만 남긴다. 광고비 받고 쓰는 리뷰는 없다.</p>
+
+<div class="table-wrap">
+<table>
+  <thead>
+    <tr><th>카테고리</th><th>무엇이 올라오나</th><th>발행 주기</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><a href="https://owen-yc.github.io/category/global-macro/">GLOBAL MACRO</a></td><td>미국증시·금리·유가·수급·매크로 리서치</td><td>매일 아침</td></tr>
+    <tr><td><a href="https://owen-yc.github.io/category/ai-semicon/">AI·SEMICON</a></td><td>HBM·파운드리·AI 서버 공급망과 실적</td><td>주 2~3회</td></tr>
+    <tr><td><a href="https://owen-yc.github.io/category/analyst/">애널리스트 종목분석</a></td><td>한 종목 5개년 딥다이브</td><td>매일 1편</td></tr>
+    <tr><td><a href="https://owen-yc.github.io/category/real-estate/">REAL ESTATE</a></td><td>청약·줍줍·최소 필요 현금 계산</td><td>청약 일정 따라</td></tr>
+    <tr><td><a href="https://owen-yc.github.io/category/money-life/">MONEY·LIFE</a></td><td>절세·연말정산·카드·생활 금융</td><td>주 2회</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2 id="sec-2">네 갈래가 한 줄로 이어지는 이유</h2>
+
+<p>금리가 오르면 할인율이 오른다. 할인율이 오르면 먼 미래의 이익을 먹고 사는 성장주 밸류에이션이 먼저 깎인다. 10년물이 40bp 오르면 25년짜리 현금흐름의 이론값은 9% 넘게 빠진다. 그런데도 주가가 버티는 날이 있다. 이익 증가율이 할인율을 이겼을 때다. 같은 금리 상승도 이유가 물가면 멀티플이 눌리고, 성장이면 실적이 이긴다. 이 차이를 읽는 게 이 블로그의 절반이다.</p>
+
+<p>나머지 절반은 내 통장이다. 청약은 금리와 대출 한도가 당락을 가른다. 연말정산은 12월 31일까지 넣은 돈이 환급액을 정한다. 시장에서 번 돈이 생활에서 새는 걸 막는 계산이 여기 있다.</p>
+
+<blockquote>
+  <p>숫자는 차트에 있고 사람은 뉴스와 수급에 있다.<br>이 블로그는 그 둘을 매일 한 번씩 맞춰보는 작업이다.</p>
+</blockquote>
+
+<p>시장을 맞히는 글은 쓰지 않는다. 대신 <strong>어떤 숫자를 어떤 순서로 확인하면 덜 흔들리는지</strong>를 남긴다. 판단은 읽는 사람 몫이다. 내 일은 판단에 필요한 재료를 깔끔하게 놓는 것까지다.</p>
+
+<h2 id="sec-3">이웃추가 안내</h2>
+
+<p>매일 아침 브리핑과 종목 분석이 올라온다. 이웃추가를 해두면 새 글이 올 때 알림으로 받는다. 네이버 블로그(<a href="https://blog.naver.com/cjfdl41" rel="noopener">blog.naver.com/cjfdl41</a>)에서도 같은 글을 연재한다. 이 사이트는 검색과 아카이브에 강한 미러다.</p>
+
+<div class="callout">
+  <span class="callout__label">처음이라면 이 순서로</span>
+  <p>① 이 공지 → ② <a href="https://owen-yc.github.io/posts/us-treasury-5pct-semiconductor/">미장 리서치 노트</a> → ③ <a href="https://owen-yc.github.io/posts/year-end-tax-2026/">연말정산 4계명</a>. 세 편이면 이 블로그가 뭘 하는 곳인지 감이 온다. 그다음엔 관심 카테고리 하나만 골라서 매일 아침 열어 보면 된다.</p>
+</div>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>연말정산 148만 원, 12월 31일에 다 갈린다. 30대 직장인이 놓치는 절세 4계명</title>
+      <link>https://owen-yc.github.io/posts/year-end-tax-2026/</link>
+      <guid isPermaLink="true">https://owen-yc.github.io/posts/year-end-tax-2026/</guid>
+      <pubDate>Wed, 02 Dec 2026 23:05:00 +0900</pubDate>
+      <dc:creator>Owen</dc:creator>
+      <category>MONEY·LIFE</category>
+      <category>연말정산</category>
+      <category>연금저축</category>
+      <category>IRP</category>
+      <category>세액공제</category>
+      <category>월세세액공제</category>
+      <category>ISA</category>
+      <category>절세</category>
+      <description>연금저축 600 + IRP 300 = 900만 원. 31일 밤에 이체하면 다음 해로 넘어간다. 환급액이 실제로 갈리는 네 지점과 계산식을 그대로 붙였다.</description>
+      <content:encoded><![CDATA[<p class="lede">13월의 월급은 1월에 들어온다. 그런데 그 금액은 이미 12월 31일 밤에 정해져 있다. 오늘 넣지 않으면 내년에 채울 방법이 없다.</p>
+
+<p>연말정산은 1월에 한다. 환급액을 만드는 건 12월 31일까지 쓴 돈과 넣은 돈이다. 세액공제는 그해 납입분만 인정되고 한도는 해마다 새로 생긴다. 작년에 못 넣은 금액을 올해 더 채우는 건 없다. 1월에 후회하는 사람은 대부분 이 마감 시각에서 갈렸다. 그래서 남은 한 달에 바꿀 수 있는 것만 골라 네 개로 줄였다.</p>
+
+<div class="callout callout--navy">
+  <span class="callout__label">3초 판정</span>
+  <ul>
+    <li><strong>연금저축 600 + IRP 300 = 900만 원</strong>. 환급은 148만 5천 원(16.5%) 또는 118만 8천 원(13.2%)</li>
+    <li><strong>카드 문턱(총급여 25%)을 넘겼으면</strong> 남은 결제는 체크카드와 현금영수증으로. 공제율이 15%에서 30%로 뛴다</li>
+    <li><strong>IRP는 29~30일 입금</strong>. 영업 마감이 오후 4시다. ISA 만기면 60일 안에 연금계좌로</li>
+  </ul>
+</div>
+
+<h2 id="sec-1">1계명. 연금저축 600 + IRP 300, 148만 5천 원</h2>
+
+<p>연금저축은 연 600만 원까지, IRP를 더하면 합산 900만 원까지 세액공제 대상이다. 공제율은 총급여 5,500만 원 이하 15%, 넘으면 12%다. 여기에 지방소득세 10%가 붙어 체감 환급률은 16.5%와 13.2%가 된다. 세액공제는 과세표준을 줄이는 소득공제와 다르다. 내야 할 세금에서 직접 뺀다. 900만 원을 채우면 148만 5천 원이 산출세액에서 그대로 빠진다.</p>
+
+<div class="table-wrap">
+<table>
+  <thead>
+    <tr><th>총급여</th><th>납입</th><th>공제율</th><th>돌려받는 돈</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>5,500만 원 이하</td><td>연금저축 600</td><td class="num">16.5%</td><td class="num">99만 원</td></tr>
+    <tr><td>5,500만 원 이하</td><td>IRP 300</td><td class="num">16.5%</td><td class="num">49만 5천 원</td></tr>
+    <tr><td>5,500만 원 이하</td><td>합계 900</td><td class="num">16.5%</td><td class="num">148만 5천 원</td></tr>
+    <tr><td>5,500만 원 초과</td><td>연금저축 600</td><td class="num">13.2%</td><td class="num">79만 2천 원</td></tr>
+    <tr><td>5,500만 원 초과</td><td>IRP 300</td><td class="num">13.2%</td><td class="num">39만 6천 원</td></tr>
+    <tr><td>5,500만 원 초과</td><td>합계 900</td><td class="num">13.2%</td><td class="num">118만 8천 원</td></tr>
+  </tbody>
+</table>
+</div>
+
+<p>같은 900만 원인데 소득 구간에서 <strong>29만 7천 원</strong>이 갈린다. 5,500만 원 경계에 걸쳐 있다면 회사에 올해 총급여를 먼저 확인해라. 성과급이나 상여로 넘어가는 해가 종종 있다. 넘었다면 공제율이 3.3%p 떨어진다는 뜻이고, 900만 원 기준 29만 7천 원이 사라진다는 뜻이다.</p>
+
+<figure>
+  <img src="https://owen-yc.github.io/assets/images/chart-tax-1.png" alt="연금저축과 IRP 세액공제 한도 및 환급액 비교 차트" loading="lazy" width="1200" height="720">
+  <figcaption>연금저축 600만 원과 IRP 300만 원. 합산 900만 원 한도에서 환급액이 갈린다.</figcaption>
+</figure>
+
+<p>사람들이 거의 다 놓치는 건 마감이다. IRP 입금은 금융사 영업 마감 때문에 보통 오후 4시에 끊긴다. 31일 밤에 이체하면 다음 해 납입으로 넘어간다. 29~30일에 넣고 입금 알림까지 확인해라. 연말에는 이체가 몰려서 처리도 느려진다. 31일 오후에 앱이 멈춰 있는 걸 보고 나서야 아는 사람이 매년 나온다.</p>
+
+<h2 id="sec-2">왜 연금저축부터 채우나</h2>
+
+<p>순서는 연금저축이 먼저다. 연금저축은 위험자산에 100% 넣을 수 있고 IRP는 70%까지다. 중도 인출도 연금저축이 덜 답답하다. IRP는 무주택자 주택 구입이나 6개월 이상 요양 같은 법정 사유가 아니면 못 꺼낸다. 600만 원을 연금저축에 채우고 남은 300만 원만 IRP로 넣으면 한도가 딱 맞는다.</p>
+
+<p>단, 세액공제 받은 돈을 중간에 꺼내면 공제받은 세금을 다시 토해낸다. 연금저축을 중도 해지하면 그동안 받은 공제액과 운용수익에 16.5% 기타소득세가 붙는다. 3년 안에 쓸 돈은 넣지 않는 게 맞다. 절세는 세금이 있을 때만 의미가 있고, 그 세금을 돌려받으려면 55세까지 묶여 있어야 한다.</p>
+
+<h2 id="sec-3">2계명. 카드 25% 문턱을 넘겼으면 결제수단부터 바꿔라</h2>
+
+<p>카드 공제는 총급여의 25%를 넘게 쓴 금액부터 시작한다. 이 25%가 최저사용금액이다. 총급여 5,000만 원이면 1,250만 원까지는 공제가 0원이다. 그 위부터 신용카드 15%, 체크카드와 현금영수증 30%, 전통시장과 대중교통 40%가 붙는다.</p>
+
+<p>중요한 건 문턱을 채우는 순서다. 최저사용금액은 공제율이 낮은 신용카드 사용분부터 먼저 채워진다. 그래서 25%까지는 혜택 좋은 신용카드로 쓰는 게 맞다. 문턱을 넘긴 뒤에 카드를 바꿔야 효과가 난다. 순서를 반대로 하면 체크카드로 쓴 돈이 문턱을 채우는 데 먼저 소진되고 공제율 30%는 사라진다.</p>
+
+<div class="callout">
+  <span class="callout__label">같은 100만 원, 공제액은 두 배</span>
+  <p>문턱을 넘겼다면 남은 결제는 체크카드나 현금영수증으로 바꿔라. 공제 대상 금액이 <strong>15만 원에서 30만 원</strong>으로 두 배가 된다. 다만 이건 소득공제액이다. 실제로 줄어드는 세금은 내 한계세율만큼이라 15% 구간이면 2만 2,500원과 4만 5,000원 차이다. 지방소득세까지 넣으면 2만 4,750원과 4만 9,500원. 두 배 차이는 맞지만 금액은 생각보다 작다.</p>
+</div>
+
+<p>한도도 있다. 기본한도는 총급여 7,000만 원 이하 300만 원, 초과 250만 원이다. 2026년 사용분부터는 자녀가 있으면 한 번 더 올라간다. 자녀 1명 350만 원, 2명 이상 400만 원이다. 총급여 7,000만 원을 넘으면 각각 275만 원과 300만 원. 한도가 올라도 계산된 공제액이 그 아래면 늘어난 한도는 아무 일도 하지 않는다. 카드값이 이미 많은 집에서만 효과가 난다.</p>
+
+<figure>
+  <img src="https://owen-yc.github.io/assets/images/chart-tax-2.png" alt="신용카드와 체크카드, 현금영수증, 전통시장, 대중교통 공제율 비교 차트" loading="lazy" width="1200" height="675">
+  <figcaption>총급여 25% 초과분부터 적용되는 결제수단별 공제율.</figcaption>
+</figure>
+
+<p>대중교통은 40%에 별도 한도까지 붙는다. 전통시장과 대중교통, 문화체육 사용분은 기본한도와 따로 총급여 7,000만 원 이하 300만 원, 초과 200만 원까지 더 받는다. 출퇴근 버스와 지하철을 신용카드로 긁고 있었다면 이번 달부터 체크카드로 바꿔라. 12월 한 달만 바꿔도 차이가 난다.</p>
+
+<p>주의할 것 하나. 카드 공제를 포함해 주택자금과 청약, 노란우산 같은 소득공제를 다 합쳐 2,500만 원을 넘으면 초과분은 공제되지 않는다. 조세특례제한법 제132조의2의 종합한도다. 집을 사려고 대출 원리금 상환액을 넣은 해라면 카드 공제가 잘려 나갈 수 있다. 공제는 많은 것보다 남는 게 중요하다.</p>
+
+<h2 id="sec-4">3계명. 월세 세액공제, 계약서 주소부터 맞춰라</h2>
+
+<p>무주택 세대주이고 총급여 8,000만 원 이하면 월세의 15~17%를 세액공제 받는다. 5,500만 원 이하 17%, 그 위 15%다. 한도는 연 1,000만 원. 월세 50만 원이면 1년 600만 원, 17%로 <strong>102만 원</strong>이 산출세액에서 빠진다. 1,000만 원을 다 채우면 170만 원이다. 월세 사는 사람에게 이만한 환급 항목이 없다.</p>
+
+<div class="callout">
+  <span class="callout__label">서류가 없으면 공제도 없다</span>
+  <p>계약서 주소와 주민등록 주소가 같아야 한다. 전입신고가 안 돼 있으면 12월 안에 정리해라. 주민등록등본과 임대차계약서 사본, 계좌이체 내역을 회사에 내야 한다. 월세 공제는 간소화 서비스에 자동으로 안 뜨는 경우가 많다. 내가 챙기지 않으면 아무도 안 챙겨준다.</p>
+</div>
+
+<p>2026년 개정으로 세대주와 주소가 다른 배우자도 요건을 갖추면 각자 공제받는다. 부부 합산 1,000만 원 한도는 그대로다. 맞벌이라면 회사 담당자에게 본인 몫이 반영됐는지 한 번만 물어봐라. 이 한 번의 질문이 100만 원을 만들기도 한다.</p>
+
+<p>대상 주택도 확인해야 한다. 국민주택규모 85㎡ 이하이거나 기준시가 4억 원 이하 주택이어야 한다. 주거용 오피스텔과 고시원도 포함된다. 연말정산에서 놓쳤다면 5월 종합소득세 신고나 경정청구로 되돌릴 수 있다. 국세기본법상 5년까지 가능하니 작년 것도 한 번 뒤져봐라.</p>
+
+<h2 id="sec-5">4계명. ISA 만기 300만 원, 60일 안에 옮겨라</h2>
+
+<p>ISA가 만기됐다면 60일 안에 연금계좌로 옮겨라. 옮긴 금액의 10%, 최대 300만 원까지 세액공제 대상이 추가된다. 기본 900만 원에 300만 원이 얹혀 1,200만 원이 되는 구조다. 기본 한도와 별도로 계산되는 게 핵심이다.</p>
+
+<p>계산은 이렇다. 300만 원 × 16.5% = <strong>49만 5천 원</strong>. 900만 원분 148만 5천 원과 합치면 <strong>198만 원</strong>이다. 13.2% 구간이면 39만 6천 원이 붙어 158만 4천 원이 된다. 전환금액이 3,000만 원을 넘어도 추가 대상은 300만 원에서 멈춘다. 2,000만 원을 옮기면 대상은 200만 원, 환급은 33만 원이다.</p>
+
+<p>주의할 건 두 가지다. 60일을 넘기면 일반 해지 자금으로 처리돼 추가 공제가 사라진다. 그리고 단순 이체가 아니라 금융사에 ISA 만기 전환으로 처리해 달라고 신청해야 한다. 그냥 이체하면 그냥 입금이다. 만기가 코앞이라면 이번 달이 마지막 기회일 수 있다. 다만 당장 쓸 돈이라면 옮기지 마라. 연금계좌에 넣은 돈은 55세까지 묶인다.</p>
+
+<h2 id="sec-6">미리보기는 12월 18일에 닫힌다</h2>
+
+<p>국세청 연말정산 미리보기는 12월 18일에 끝난다. 1~9월 카드 사용액에 10~12월 예상 지출을 더해 예상 환급액을 보여준다. 이 숫자로 남은 한 달의 순서를 정해라. 확정 세액이 아니고 10~12월 지출은 내가 넣은 추정치다. 실제 정산은 내년 1월에 이뤄진다.</p>
+
+<figure>
+  <img src="https://owen-yc.github.io/assets/images/hometax-preview.png" alt="국세청 홈택스 연말정산 미리보기 화면" loading="lazy" width="900" height="560">
+  <figcaption>국세청 연말정산 미리보기. 총급여 5,000만 원에 900만 원을 채우면 148만 5천 원이 나온다. 예상 환급액은 12월 18일까지 확인할 수 있다.</figcaption>
+</figure>
+
+<h2 id="sec-7">질문 두 개</h2>
+
+<div class="qa">
+  <div class="qa__q">Q. 연금저축과 IRP 중 뭘 먼저 채워야 하나요?</div>
+  <div class="qa__a"><strong>A.</strong> 연금저축부터다. 위험자산에 100% 넣을 수 있고 중도 인출도 상대적으로 자유롭다. 600만 원을 채운 뒤 남은 300만 원만 IRP로 넣으면 한도가 딱 맞는다. 반대로 IRP에 900만 원을 다 넣어도 공제는 되지만 위험자산은 70%까지만 담을 수 있어 성장 자산 비중이 줄어든다.</div>
+</div>
+
+<div class="qa">
+  <div class="qa__q">Q. 총급여 5,500만 원을 넘으면 넣을 가치가 없나요?</div>
+  <div class="qa__a"><strong>A.</strong> 공제율이 13.2%로 떨어질 뿐 넣을 가치는 있다. 900만 원에 118만 8천 원이다. 다만 결정세액이 0원에 가까우면 넣어도 돌려받을 게 없다. 회사에 예상 결정세액을 먼저 물어보고 세금이 남아 있을 때만 채워라. 5,500만 원 경계는 성과급 때문에 매년 흔들린다.</div>
+</div>
+
+<p>솔직히 아쉬운 점도 있다. 세액공제는 이미 낸 세금에서 깎는 구조라 <strong>결정세액이 0원이면</strong> 900만 원을 넣어도 돌려받을 게 없다. 부양가족 공제가 커서 결정세액이 바닥인 사람은 연금계좌보다 현금 유동성을 먼저 봐야 한다. 절세 상품은 세금이 있는 사람에게만 상품이다.</p>
+
+<h2 id="sec-8">12월 31일 전 체크리스트</h2>
+
+<div class="table-wrap">
+<table>
+  <thead>
+    <tr><th>할 일</th><th>마감</th><th>놓치면</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>연금저축 600 + IRP 300 입금</td><td>12월 30일 권장</td><td>900만 원 한도 소멸</td></tr>
+    <tr><td>결제수단 체크카드로 전환</td><td>12월 31일 결제분</td><td>남은 결제가 15%로만 공제</td></tr>
+    <tr><td>전입신고와 월세 서류 제출</td><td>회사 정산 전</td><td>월세 102만 원 사라짐</td></tr>
+    <tr><td>ISA 만기 연금계좌 전환</td><td>만기 후 60일</td><td>추가 49만 5천 원 소멸</td></tr>
+    <tr><td>홈택스 미리보기 확인</td><td>12월 18일</td><td>남은 달 순서를 못 정함</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2 id="sec-9">원문으로 확인할 팩트 링크</h2>
+
+<p>숫자가 어디서 나왔는지가 중요하다. 오늘 나온 기사 두 개를 그대로 붙여둔다.</p>
+
+<ul>
+  <li><a href="https://www.yna.co.kr/view/AKR20261202059500008" target="_blank" rel="noopener nofollow">연합뉴스 · 2026.12.02 「IRP 신규 개설 98%↑, 12월 입금 32% 집중」</a></li>
+  <li><a href="https://www.chosun.com/economy/economy_general/2026/12/02/22GX4FEIUJCODJPTX3TK6CIH7E/" target="_blank" rel="noopener nofollow">조선일보 · 2026.12.02 「연금저축 납입, 세액공제 챙기고 인출은 따져봐야」</a></li>
+</ul>
+
+<p>12월 계좌 관리가 목적이라면 <a href="https://owen-yc.github.io/posts/us-treasury-5pct-semiconductor/">미 국채 5% 뚫고 반도체가 뛴 진짜 이유</a>도 같이 보면 좋다. 금리와 반도체 흐름을 숫자로 정리해 뒀다. 순서만 봐도 12월에 할 일이 달라진다.</p>
+
+<p>여러분은 연금저축과 IRP 900만 원을 꽉 채우는 쪽인가, 현금 유동성을 남기는 쪽인가. 다음 글에서 내가 고른 답과 이유를 계산과 함께 정리해 올린다.</p>
+
+<div class="callout">
+  <span class="callout__label">면책</span>
+  <p>이 글은 개인의 경험과 공개 자료를 정리한 기록이며, 세법 해석은 소득과 가구 상황에 따라 달라집니다. 실제 신고 전에는 국세청 홈택스와 회사 정산 담당자의 안내를 확인하세요.</p>
+</div>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>미 국채 5% 뚫고 반도체가 뛴 진짜 이유. 프리마켓이 먼저 경고했다</title>
+      <link>https://owen-yc.github.io/posts/us-treasury-5pct-semiconductor/</link>
+      <guid isPermaLink="true">https://owen-yc.github.io/posts/us-treasury-5pct-semiconductor/</guid>
+      <pubDate>Wed, 02 Dec 2026 21:20:00 +0900</pubDate>
+      <dc:creator>Owen</dc:creator>
+      <category>GLOBAL MACRO</category>
+      <category>미국증시</category>
+      <category>매크로</category>
+      <category>반도체</category>
+      <category>금리</category>
+      <category>호르무즈</category>
+      <category>FOMC</category>
+      <category>HBM</category>
+      <description>10년물 5.05%, WTI +4.87%, 필라델피아 반도체 +4.71%. 같은 날 나온 세 숫자. 모순처럼 보인 하루의 연결고리는 텀 프리미엄 하나였다.</description>
+      <content:encoded><![CDATA[<blockquote>
+  <p>금리가 5%를 뚫었는데 반도체가 4.7% 뛰었다.<br>이걸 모순이라고 넘기면 12월 계좌가 먼저 다친다.</p>
+</blockquote>
+
+<p class="lede">12월 첫 거래일, 시장은 두 방향으로 갈렸다. 10년물은 5.05%, 반도체는 +4.71%. 같은 날 찍힌 두 숫자를 잇는 선은 하나다.</p>
+
+<p>결론부터 말하면 이날 금리 상승은 물가형이 아니라 성장형이었다. 같은 금리도 이유가 다르면 주식의 반응은 반대로 간다. 이 글은 그 차이를 숫자로 따라간다. 어렵게 쓰지 않는다. 지표와 계산만 놓고 간다.</p>
+
+<figure>
+  <img src="https://owen-yc.github.io/assets/images/chart-macro-1.png" alt="12월 첫 거래일 글로벌 핵심 지표 등락률. WTI +4.87%, 필라델피아 반도체 +4.71%, 나스닥 +1.31%, 코스피 +1.22%" loading="lazy" width="1360" height="768">
+  <figcaption>12월 첫 거래일 글로벌 핵심 지표 등락률. 유가와 반도체가 같은 방향으로 튀었다.</figcaption>
+</figure>
+
+<h2 id="sec-1">5.05%와 +4.87%가 같은 날 움직인 이유</h2>
+
+<p>간밤 미 10년물 금리는 <strong>5.05%</strong>를 찍었다. 한 달 전 4.6%대에서 40bp 넘게 튄 수준이다. 같이 움직인 건 유가였다. WTI는 하루 만에 <strong>+4.87%</strong> 뛰었다. 배럴당 100달러면 하루 5달러, 60달러면 3달러가 오른 셈이다. 퍼센트 하나가 실물 비용으로 바뀌는 크기다.</p>
+
+<p>방아쇠는 호르무즈 해협이었다. 이 좁은 목은 가장 좁은 지점의 폭이 30km 남짓이고, 하루 2,000만 배럴 안팎의 원유와 석유제품이 지나간다. 세계 해상 원유 교역의 4분의 1, LNG 교역의 5분의 1이 여기를 통과한다. 우리나라가 중동에서 들여오는 원유도 대부분 이 길을 쓴다. 유조선 피격 하나로 공급 불안이 붙으면 원유 리스크 프리미엄이 가장 먼저 튄다. 유가가 반응하는 속도가 주가보다 빠른 이유다.</p>
+
+<figure>
+  <img src="https://owen-yc.github.io/assets/images/hormuz.jpg" alt="호르무즈 해협 위치와 원유 물동 경로 지도" loading="lazy" width="1200" height="993">
+  <figcaption>호르무즈 해협 위치와 원유 물동 경로 (그래픽=오웬, 지도 데이터 © OpenStreetMap contributors)</figcaption>
+</figure>
+
+<p>금리와 유가가 같이 오르면 보통은 물가가 먼저 온다. 채권 시장은 이걸 두 조각으로 나눠 본다. 기대인플레이션과 텀 프리미엄이다. 명목금리는 실질금리와 기대인플레이션의 합이라는 피셔 방정식이 출발점이다. 여기에 장기물을 들고 있는 위험값을 더한 게 텀 프리미엄이다. 10년물 5.05%에서 기대인플레이션이 2.4%라면 실질금리는 2.65%다. 이 조합이 물가 때문인지 재정 때문인지 성장 때문인지가 주식의 방향을 가른다.</p>
+
+<p>이날은 텀 프리미엄이 먼저 반응했다. 장기물을 더 들고 있으려면 보상이 필요하다는 신호다. 브레이크이븐 인플레이션도 슬금슬금 올라왔다. 문제는 그다음이다. 텀 프리미엄이 오르면 할인율이 오르고, 할인율이 오르면 먼 미래 이익을 먹고 사는 자산부터 깎인다.</p>
+
+<h2 id="sec-2">그런데 주식은 안 밀렸다. 침체가 아니라 버팀이었다</h2>
+
+<p>같은 날 지수는 반대로 갔다. 나스닥 <strong>+1.31%</strong>, S&amp;P500 <strong>+0.82%</strong>, 필라델피아 반도체 <strong>+4.71%</strong>. 코스피는 5,348로 회복했고 VIX는 19.8에 머물렀다. 공포지수가 20 아래라는 건 시장이 이 금리를 견딜 재료를 같이 봤다는 뜻이다.</p>
+
+<p>재료는 경기 지표였다. 11월 ISM 제조업은 55.4로 확장 구간을 지켰다. 50을 넘으면 확장이다. JOLTS 구인은 773만 건으로 오히려 늘었다. 일자리가 줄지 않고 있다는 뜻이다. 금리가 오른 이유가 침체가 아니라 버팀이었다는 해석이 여기서 나온다.</p>
+
+<div class="table-wrap">
+<table>
+  <thead>
+    <tr><th>지표</th><th>값</th><th>읽는 법</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>미 10년물</td><td class="num">5.05%</td><td>한 달 새 40bp 상승. 텀 프리미엄 확대</td></tr>
+    <tr><td>WTI</td><td class="num">+4.87%</td><td>호르무즈 리스크 프리미엄</td></tr>
+    <tr><td>ISM 제조업</td><td class="num">55.4</td><td>50 위. 확장 유지</td></tr>
+    <tr><td>JOLTS 구인</td><td class="num">773만</td><td>노동 수요가 안 꺾였다</td></tr>
+    <tr><td>나스닥</td><td class="num">+1.31%</td><td>할인율보다 이익이 셌다</td></tr>
+    <tr><td>필라델피아 반도체</td><td class="num">+4.71%</td><td>실적 모멘텀</td></tr>
+    <tr><td>VIX</td><td class="num">19.8</td><td>공포지수 20 아래</td></tr>
+  </tbody>
+</table>
+</div>
+
+<p>감각으로 확인해 보자. 10년물이 40bp 오르면 할인율이 0.4%p 오른다. 25년짜리 현금흐름을 0.4%p 더 높은 할인율로 당기면 이론값은 9% 넘게 빠진다. 실제로는 이익이 같이 자라서 그 하락을 상쇄한다. 이날 반도체는 상쇄가 아니라 역전을 했다. 이익 증가율이 할인율을 이겼다는 뜻이고, 그래서 금리 상승이 악재로만 읽히지 않았다.</p>
+
+<h2 id="sec-3">반도체 +4.71%의 정체. 금리가 아니라 실적이 이겼다</h2>
+
+<p>반도체가 4.7% 뛴 건 금리 때문이 아니다. HBM 수율 개선과 D램 고정가 인상이 12월 분기 협상에 힘을 실었다. AI 서버 발주도 연말까지 끊기지 않았다. 메모리는 분기마다 고정가를 다시 정하는 구조다. 협상 테이블에 앉는 순간 다음 분기 이익이 정해진다. 여기서 5% 인상이 붙으면 영업이익은 그보다 크게 움직인다. 웨이퍼와 장비 같은 고정비가 이미 깔려 있기 때문이다.</p>
+
+<figure>
+  <img src="https://owen-yc.github.io/assets/images/chart-macro-2.png" alt="반도체 업종 급등 요인 분해 차트" loading="lazy" width="1360" height="768">
+  <figcaption>반도체 급등은 금리 민감도보다 실적 모멘텀이 앞선 결과였다.</figcaption>
+</figure>
+
+<p>공급망 쪽 병목도 봐야 한다. HBM은 D램 다이를 수직으로 쌓고 TSV로 관통 배선을 넣는다. 그다음 베이스다이 위에 GPU와 함께 패키징한다. 수율이 1%p 흔들리면 같은 웨이퍼에서 나오는 정상품 수량이 바로 바뀐다. 수율 개선은 원가 절감이면서 동시에 공급량 증가다. 공급사 입장에선 마진이 늘고, 고객사 입장에선 단가 협상 카드가 줄어든다. 12월 협상에서 이 숫자가 그대로 힘을 발휘했다.</p>
+
+<h2 id="sec-4">프리마켓이 눌린 진짜 이유. 좋은 뉴스에 안 오르면 신호다</h2>
+
+<p>여기서 그림이 한 번 뒤집힌다. 정규장에서 4.7% 오른 반도체가 프리마켓에서 다시 밀렸다. 엔비디아는 +2.70%로 마감한 뒤 <strong>-2.40%</strong>로 돌아섰고, 마이크론은 +5.96%에서 <strong>-3.06%</strong>까지 빠졌다.</p>
+
+<figure>
+  <img src="https://owen-yc.github.io/assets/images/jensen-hearing.jpg" alt="젠슨 황 엔비디아 CEO의 12월 1일 하원 청문회 출석 모습" loading="lazy" width="1200" height="800">
+  <figcaption>젠슨 황 엔비디아 CEO, 12월 1일 하원 청문회 출석 (사진=AP·로이터)</figcaption>
+</figure>
+
+<p>배경은 두 가지다. 하나는 하원 청문회 후폭풍이다. AI 반도체 수출 질의가 매파 신호로 읽히면 밸류에이션 멀티플이 먼저 눌린다. 규제 리스크는 할인율이 아니라 성장률을 건드리기 때문에 더 아프다. 금리로 깎이는 건 몇 퍼센트지만, 시장이 잘릴 수 있는 건 몇 년치 성장이다.</p>
+
+<p>다른 하나는 실적 재료 소화다. 마벨과 크레도가 좋은 실적을 냈는데도 차익실현이 먼저 나왔다. <strong>좋은 뉴스에 안 오르면 그게 신호다.</strong> 기대가 이미 가격에 들어가 있다는 뜻이고, 단기 고점 부담이 남았다는 뜻이다. 하루 사이 4%가 뒤집히는 구간에서는 가격을 한 번 더 확인하는 게 낫다.</p>
+
+<div class="callout">
+  <span class="callout__label">한 줄 정리</span>
+  <p>금리와 유가가 같이 올랐지만 이날의 상승은 <strong>물가형</strong>이 아니라 <strong>성장형</strong>이었다. 같은 5%라도 이유가 다르면 주식은 반대로 간다. 다만 프리마켓은 그 성장형 해석에도 가격이 이미 붙었다고 말했다.</p>
+</div>
+
+<h2 id="sec-5">이번 주 빅이벤트. 숫자 셋과 말 한 마디</h2>
+
+<p>이번 주는 숫자 셋과 말 한 마디로 간다. 12월 2일 밤 10시 15분 ADP 민간고용, 12월 3일 밤 젠슨 황 CEO의 상원 공개 청문회, 12월 4일 밤 10시 30분 비농업 고용. 12월 8~9일 FOMC가 이번 달 방향을 정한다.</p>
+
+<figure>
+  <img src="https://owen-yc.github.io/assets/images/chart-macro-3.png" alt="12월 첫째와 둘째 주 글로벌 증시 4대 빅이벤트 체크포인트" loading="lazy" width="1360" height="640">
+  <figcaption>12월 첫째와 둘째 주 글로벌 증시 4대 빅이벤트 체크포인트.</figcaption>
+</figure>
+
+<div class="table-wrap">
+<table>
+  <thead>
+    <tr><th>일시 (한국시간)</th><th>이벤트</th><th>무엇을 보나</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>12/2 22:15</td><td>ADP 민간고용</td><td>증가폭과 전월 수정치</td></tr>
+    <tr><td>12/3 밤</td><td>상원 청문회</td><td>수출 규제 관련 발언 한 줄</td></tr>
+    <tr><td>12/4 22:30</td><td>비농업 고용</td><td>실업률과 시간당 임금</td></tr>
+    <tr><td>12/8~9</td><td>FOMC</td><td>점도표와 25bp·50bp 확률</td></tr>
+  </tbody>
+</table>
+</div>
+
+<p>내가 보는 건 하나다. 고용이 세게 나오면 금리는 더 간다. 그러면 4일 밤 반도체가 한 번 더 눌릴 수 있다. 그 자리가 오히려 분할 매수 자리가 된다. 지표가 약하게 나오면 반대로 갈 수 있다. 시나리오는 양쪽 다 준비해 두고 가격이 어느 쪽으로 반응하는지 확인한 뒤 움직이면 된다.</p>
+
+<p>시장 기본값은 25bp 인하, 50bp를 보는 확률은 10%다. 이 10%가 함정이다. 점도표가 매파로 기울면 금리가 5% 위에 고착되고 레버리지와 성장주 변동성이 같이 커진다. 커브는 이미 장단기 역전 상태다. 역전이 풀리는 방식이 연착륙인지 침체인지도 함께 봐야 한다.</p>
+
+<h2 id="sec-6">12월 계좌를 지키는 세 가지 기준</h2>
+
+<div class="callout callout--navy">
+  <span class="callout__label">12월 계좌를 지키는 3가지 기준</span>
+  <ul>
+    <li><strong>① 10년물 5.1% 위에서는 3배 레버리지를 담지 않는다</strong><br>금리 고점 구간에서 변동성이 가장 먼저 커지는 자산이다. 할인율이 흔들리면 레버리지 ETF는 하루에 두 자릿수로 움직인다.</li>
+    <li><strong>② 이벤트 전에는 현금 20~30%</strong><br>4일 고용과 8~9일 FOMC 앞에서는 총알을 남긴다. 눌림에서 살 사람만 눌림이 기회다.</li>
+    <li><strong>③ 좋은 뉴스에도 안 오르면 비중부터 줄인다</strong><br>가격이 재료를 못 삼키면 그게 가장 빠른 경고다. 원인을 찾는 사이에 더 빠진다.</li>
+  </ul>
+</div>
+
+<p>솔직히 아쉬운 점도 있다. 이 기준은 상승장 초입에서 수익을 조금 놓친다. 그래도 12월은 이벤트가 몰린 달이라 계좌를 지키는 쪽을 먼저 본다. 수익률 1%p보다 계좌가 살아 있는 게 먼저다.</p>
+
+<p>적립식으로 사는 사람은 이번 주 자동 매수를 그대로 둬도 된다. 시점 고르기는 이벤트가 끝난 뒤에도 된다. 환율이 오르면 해외 ETF 손익이 원화로 달라지는 것만 보면 된다.</p>
+
+<h2 id="sec-7">함께 읽을 원문</h2>
+
+<p>숫자가 어디서 나왔는지가 중요하다. 제목만 보면 원인을 놓치기 쉽다. 원문을 그대로 붙여둔다.</p>
+
+<figure>
+  <img src="https://owen-yc.github.io/assets/images/news-headline.jpg" alt="12월 2일 뉴욕증시 관련 기사 헤드라인 캡처" loading="lazy" width="900" height="480">
+  <figcaption>미 10년물 5% 돌파와 유가 급등을 뚫고 반도체가 지수 상승을 이끈 날.</figcaption>
+</figure>
+
+<p>“뉴욕증시가 미국 10년물 국채금리 5% 돌파와 국제유가 4% 이상 급등이라는 겹악재를 뚫고 반도체 업종의 폭발적인 강세에 힘입어 일제히 상승 마감했다. 한 달 전만 해도 악재에 민감하게 반응하던 시장 수급이 호재에 반응하는 국면으로 돌아서면서 국내 증시 역시 반도체 대형주를 중심으로 강세를 보였다.”</p>
+
+<p>원문: <a href="https://www.globale.co.kr/news/articleView.html?idxno=41977" target="_blank" rel="noopener nofollow">글로벌경제신문 · 12월 2일 뉴욕증시 기사</a></p>
+
+<div class="callout">
+  <span class="callout__label">3초 요약</span>
+  <p><strong>핵심 지표</strong> 미 10년물 5.05%, 코스피 5,348, VIX 19.8<br>
+  <strong>단기 변수</strong> ADP 고용과 젠슨 황 청문회<br>
+  <strong>대응 원칙</strong> 추격 매수보다 분할 접근. 현금 비중으로 변동성 대비</p>
+</div>
+
+<p>ADP가 나오면 프리마켓 반응부터 봐라. 10년물이 5.1%를 넘으면 반도체 비중부터 줄여라. 청문회는 한 줄에 하루가 갈린다. 계좌를 지키는 건 예측이 아니라 순서다. 다음 글엔 12월 FOMC 결과와 반도체 실적 시즌을 숫자로 정리해 올린다.</p>
+]]></content:encoded>
+    </item>
+  </channel>
+</rss>
