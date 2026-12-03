@@ -5,8 +5,17 @@
   <link href="https://owen-yc.github.io/feed.xml" rel="self"/>
   <link href="https://owen-yc.github.io/"/>
   <id>https://owen-yc.github.io/</id>
-  <updated>2026-12-03T15:55:00+09:00</updated>
+  <updated>2026-12-03T20:10:00+09:00</updated>
   <author><name>Owen</name><uri>https://owen-yc.github.io/about/</uri></author>
+  <entry>
+    <title>밤 12시 젠슨 황 청문회, 엔비디아 마진 71% vs 메모리 87%</title>
+    <link href="https://owen-yc.github.io/posts/ai-margin-memory-20261203/"/>
+    <id>https://owen-yc.github.io/posts/ai-margin-memory-20261203/</id>
+    <updated>2026-12-03T20:10:00+09:00</updated>
+    <published>2026-12-03T20:10:00+09:00</published>
+    <summary>상원 청문회를 앞둔 밤, 뉴욕은 이미 다른 숫자를 봤습니다. 엔비디아 4분기 마진 71~72%, 마이크론 87%, 세일즈포스 -10.9%. AI 이익이 어디로 옮겨가는지 공시와 가이던스로 계산했습니다.</summary>
+    <category term="AI·SEMICON"/>
+  </entry>
   <entry>
     <title>HD현대일렉트릭 20% 급등: 수주잔고 88억 달러에 가린 북미 -40.9%</title>
     <link href="https://owen-yc.github.io/posts/hdelectric-267260-3q26/"/>

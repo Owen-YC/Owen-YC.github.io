@@ -44,6 +44,13 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://owen-yc.github.io/posts/ai-margin-memory-20261203/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image><image:loc>https://owen-yc.github.io/assets/images/og-ai-margin.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://owen-yc.github.io/posts/hdelectric-267260-3q26/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
