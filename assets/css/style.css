@@ -572,3 +572,10 @@ body.has-ads .ad-slot { display: block; }
 @media print {
   .toc-top, .read-badge, .faq, .rel, .cta-tv, .sub-strip { display: none !important; }
 }
+
+/* 본문 링크 밑줄이 카드형 컴포넌트 안에서 새지 않도록 */
+.article-body .toc-top a,
+.article-body .rel a,
+.article-body .faq a,
+.article-body .sub-strip a { border-bottom: 0; }
+.article-body .toc-top__list a:hover { color: var(--gold-deep); }
