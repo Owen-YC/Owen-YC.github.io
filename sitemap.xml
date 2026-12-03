@@ -44,6 +44,27 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://owen-yc.github.io/posts/year-end-preview-2026/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image><image:loc>https://owen-yc.github.io/assets/images/og-yearend.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://owen-yc.github.io/posts/us-stock-tax-dec30-2026/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image><image:loc>https://owen-yc.github.io/assets/images/og-ustax.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://owen-yc.github.io/posts/ria-2026-12-31/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image><image:loc>https://owen-yc.github.io/assets/images/og-ria.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://owen-yc.github.io/posts/notice-2026/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>

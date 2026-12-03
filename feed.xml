@@ -5,8 +5,35 @@
   <link href="https://owen-yc.github.io/feed.xml" rel="self"/>
   <link href="https://owen-yc.github.io/"/>
   <id>https://owen-yc.github.io/</id>
-  <updated>2026-12-03T09:00:00+09:00</updated>
+  <updated>2026-12-03T11:01:00+09:00</updated>
   <author><name>Owen</name><uri>https://owen-yc.github.io/about/</uri></author>
+  <entry>
+    <title>2026년 귀속 연말정산 미리보기 12월 18일 마감: 환급액 계산 4단계</title>
+    <link href="https://owen-yc.github.io/posts/year-end-preview-2026/"/>
+    <id>https://owen-yc.github.io/posts/year-end-preview-2026/</id>
+    <updated>2026-12-03T11:01:00+09:00</updated>
+    <published>2026-12-03T11:01:00+09:00</published>
+    <summary>미리보기는 12월 18일에 닫히지만 공제 요건은 12월 31일 기준이다. 남은 2주에 숫자를 바꾸는 네 개의 스위치와 2026년에 달라진 공제 세 가지를 순서대로 정리했다.</summary>
+    <category term="MONEY·LIFE"/>
+  </entry>
+  <entry>
+    <title>미국주식 양도소득세 2026: 12월 30일 매도와 T+1 결제, 250만 원 공제</title>
+    <link href="https://owen-yc.github.io/posts/us-stock-tax-dec30-2026/"/>
+    <id>https://owen-yc.github.io/posts/us-stock-tax-dec30-2026/</id>
+    <updated>2026-12-03T10:57:00+09:00</updated>
+    <published>2026-12-03T10:57:00+09:00</published>
+    <summary>양도소득세는 판 날이 아니라 결제된 날로 연도가 갈린다. 미국은 T+1이라 12월 30일 미장이 실질 마지노선이다. 250만 원 공제와 22%, 손익통산, 재매수 함정까지 숫자로 정리했다.</summary>
+    <category term="GLOBAL MACRO"/>
+  </entry>
+  <entry>
+    <title>RIA 2026년 12월 31일 종료: 5,000만 원 한도와 50% 공제 계산</title>
+    <link href="https://owen-yc.github.io/posts/ria-2026-12-31/"/>
+    <id>https://owen-yc.github.io/posts/ria-2026-12-31/</id>
+    <updated>2026-12-03T10:54:00+09:00</updated>
+    <published>2026-12-03T10:54:00+09:00</published>
+    <summary>2025년 12월 23일 이전에 산 해외주식만 대상이다. 매도 결제일이 12월 31일을 넘으면 50% 공제는 사라지고, RIA 밖에서 다시 사면 공제율이 깎인다. 차익 2,000만 원 기준으로 220만 원이 갈리는 계산을 그대로 붙였다.</summary>
+    <category term="MONEY·LIFE"/>
+  </entry>
   <entry>
     <title>[필독] 30대 직장인 오웬의 이중생활, 돈 되는 네 갈래만 골라 읽는 법</title>
     <link href="https://owen-yc.github.io/posts/notice-2026/"/>
