@@ -44,6 +44,13 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://owen-yc.github.io/posts/semco-009150-3q26/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image><image:loc>https://owen-yc.github.io/assets/images/og-semco.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://owen-yc.github.io/posts/cheongnyangni-jupjup-20261204/</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
