@@ -508,7 +508,7 @@ def build_faq_box(p):
   </details>''' for q, a in p["faq"])
     return f'''<section class="faq" aria-labelledby="faq">
   <h2 class="faq__title" id="faq">자주 묻는 질문</h2>
-  <p class="faq__lead">이 글을 읽고 가장 많이 나온 질문만 모았다. 접으면 답이 열린다.</p>
+  <p class="faq__lead">이 글을 읽고 가장 많이 나온 질문만 모았습니다. 접으면 답이 열립니다.</p>
   {items}
 </section>'''
 
