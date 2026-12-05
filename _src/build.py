@@ -1140,6 +1140,7 @@ def build_sitemap():
     for key, *_ in CATEGORIES:
         rows.append((f"/category/{key}/", today, "weekly", "0.7", None))
     rows.append(("/about/", today, "monthly", "0.5", None))
+    rows.append(("/toolkit/", today, "weekly", "0.8", None))
     for p in POSTS:
         rows.append((f"/posts/{p['slug']}/", p.get("updated", p["date"])[:10], "weekly", "0.9",
                      f"{BASE}/assets/images/{p['og']}"))
@@ -1252,6 +1253,10 @@ def main():
 
     # static
     shutil.copytree(os.path.join(ROOT, "static", "assets"), os.path.join(OUT, "assets"))
+    # 툴킷 랜딩 페이지 (2026-12-05) — static/toolkit 를 /toolkit/ 으로 복사
+    toolkit_src = os.path.join(ROOT, "static", "toolkit")
+    if os.path.isdir(toolkit_src):
+        shutil.copytree(toolkit_src, os.path.join(OUT, "toolkit"))
 
     def write(rel, content):
         path = os.path.join(OUT, rel)

@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>직장인 퀀트 백테스트 툴킷 | 내 전략이 통하는지 30분 만에 확인</title>
+<meta name="description" content="이동평균선·RSI 전략을 파이썬으로 직접 돌려보는 백테스트 툴킷. 백테스트 엔진 + 과매도 스크리너 + 함정 가이드 PDF(45쪽). SPY·QQQ 실측 결과와 재현 명령어 수록. 수익 보장 없음, 대신 시간을 아껴드립니다.">
+<meta name="keywords" content="백테스트, 퀀트, 파이썬, 주식, ETF, CAGR, MDD, 샤프지수, 과최적화, 생존자편향, 직장인 투자">
+<link rel="canonical" href="https://owen-yc.github.io/toolkit/">
+<meta name="author" content="Owen">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0f172a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Owen Research">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="직장인 퀀트 백테스트 툴킷 | 그 전략, 진짜 통할까?">
+<meta property="og:description" content="백테스트 엔진 + 과매도 스크리너 + 함정 가이드 PDF 45쪽. SPY·QQQ 실측 결과로 직접 확인하는 도구입니다.">
+<meta property="og:url" content="https://owen-yc.github.io/toolkit/">
+<meta property="og:image" content="https://owen-yc.github.io/toolkit/assets/og_toolkit.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="직장인 퀀트 백테스트 툴킷">
+<meta name="twitter:description" content="내 규칙이 실제로 돈이 되는지 30분 안에 확인하는 파이썬 도구 + 함정 가이드.">
+<meta name="twitter:image" content="https://owen-yc.github.io/toolkit/assets/og_toolkit.jpg">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+  :root{
+    --ink:#0f172a; --ink2:#1f2937; --muted:#5b6779; --muted2:#7b8798;
+    --paper:#ffffff; --surface:#f7f8fa; --surface2:#eef1f5; --line:#e4e8ef; --line2:#cfd7e3;
+    --gold:#c2701a; --gold-b:#d97706; --gold-soft:#fff7ed; --navy:#0e1a2d;
+    --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    --radius:18px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--paper);color:var(--ink);
+       font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,system-ui,sans-serif;
+       -webkit-font-smoothing:antialiased;line-height:1.68;letter-spacing:-.012em}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  .skip{position:absolute;left:-9999px}
+
+  header.site{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.92);
+    backdrop-filter:saturate(140%) blur(10px);border-bottom:1px solid var(--line)}
+  .site-in{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.03em}
+  .brand .mark{width:30px;height:30px;border-radius:9px;background:var(--ink);color:#fff;
+    display:grid;place-items:center;font-size:15px;font-weight:900;position:relative;overflow:hidden}
+  .brand .mark::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:var(--gold-b)}
+  .brand em{font-style:normal;color:var(--gold-b)}
+  .nav{display:flex;align-items:center;gap:22px;font-size:14px;font-weight:600;color:var(--muted)}
+  .nav a:hover{color:var(--ink)}
+  .nav .cta{padding:9px 16px;border-radius:999px;background:var(--ink);color:#fff;font-weight:700}
+  @media (max-width:760px){.nav a:not(.cta){display:none}}
+
+  .hero{padding:64px 0 40px;background:
+      radial-gradient(900px 400px at 85% -10%, #fdf3e6 0%, rgba(255,255,255,0) 60%),
+      linear-gradient(180deg,#fbfcfd,#fff)}
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+  @media (max-width:900px){.hero-grid{grid-template-columns:1fr;gap:28px}}
+  .eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:11.5px;font-weight:800;
+    letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+  .eyebrow::before{content:"";width:22px;height:2px;border-radius:2px;background:var(--gold-b)}
+  h1{font-size:clamp(30px,4.6vw,52px);line-height:1.18;letter-spacing:-.045em;margin:16px 0 0;font-weight:900}
+  h1 .gold{color:var(--gold-b)}
+  .lead{margin:18px 0 0;font-size:17px;color:var(--muted);max-width:34em}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0}
+  .chip{font-size:12.5px;font-weight:700;color:var(--ink2);background:var(--surface2);
+    border-radius:999px;padding:6px 12px}
+  .actions{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 0}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:14px 22px;border-radius:999px;
+    font-weight:800;font-size:15px;border:1px solid transparent;transition:.16s}
+  .btn-primary{background:var(--ink);color:#fff;box-shadow:0 14px 30px -18px rgba(15,23,42,.8)}
+  .btn-primary:hover{transform:translateY(-1px)}
+  .btn-ghost{border-color:var(--line2);color:var(--ink)}
+  .btn-ghost:hover{border-color:var(--ink)}
+  .btn[aria-disabled="true"]{opacity:.55;cursor:not-allowed;pointer-events:none}
+  .hero-note{margin:14px 0 0;font-size:12.5px;color:var(--muted2)}
+  .cover{position:relative;border-radius:22px;overflow:hidden;box-shadow:0 40px 80px -50px rgba(9,17,31,.65);
+    border:1px solid var(--line);background:#0b1526}
+  .cover img{display:block;width:100%;height:auto}
+
+  section{padding:74px 0}
+  section.alt{background:var(--surface)}
+  .sec-head{max-width:44em}
+  .sec-kicker{font-size:11.5px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+  h2{font-size:clamp(24px,3vw,34px);letter-spacing:-.035em;line-height:1.28;margin:12px 0 0;font-weight:900}
+  .sec-sub{margin:14px 0 0;color:var(--muted);font-size:16px}
+
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
+  @media (max-width:900px){.cards{grid-template-columns:1fr}}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:24px;
+    position:relative;overflow:hidden}
+  .card::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:var(--line2)}
+  .card.is-key::before{background:var(--gold-b)}
+  .card .num{font-family:var(--mono);font-size:12px;font-weight:700;color:var(--gold);letter-spacing:.08em}
+  .card h3{margin:8px 0 10px;font-size:19px;letter-spacing:-.03em}
+  .card ul{margin:0;padding:0;list-style:none;font-size:14.5px;color:var(--muted)}
+  .card li{position:relative;padding-left:16px;margin-top:7px}
+  .card li::before{content:"";position:absolute;left:0;top:10px;width:5px;height:5px;border-radius:50%;background:var(--gold-b)}
+  .card .file{margin-top:16px;padding-top:12px;border-top:1px dashed var(--line2);
+    font-family:var(--mono);font-size:12px;color:var(--muted2)}
+
+  .shot{margin-top:30px;border-radius:20px;overflow:hidden;border:1px solid var(--line);
+    box-shadow:0 30px 60px -46px rgba(9,17,31,.55)}
+  .shot img{display:block;width:100%}
+
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start;margin-top:34px}
+  @media (max-width:900px){.split{grid-template-columns:1fr}}
+  .tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:16px}
+  table{border-collapse:collapse;width:100%;font-size:14px;min-width:520px}
+  th,td{padding:12px 14px;text-align:right;border-bottom:1px solid var(--line)}
+  th:first-child,td:first-child{text-align:left}
+  thead th{background:var(--ink);color:#fff;font-weight:700;font-size:12.5px;letter-spacing:.02em}
+  tbody tr:nth-child(even){background:var(--surface)}
+  tbody tr:last-child td{border-bottom:0}
+  .up{color:#b42318}
+  .down{color:#067647}
+  .tnote{margin:10px 0 0;font-size:12.5px;color:var(--muted2);line-height:1.6}
+  .callout{margin-top:18px;padding:20px 22px;border-radius:16px;background:var(--gold-soft);
+    border-left:3px solid var(--gold-b);font-size:14.5px;color:var(--ink2)}
+  .callout strong{color:var(--ink)}
+
+  @media (max-width:760px){.yearly{grid-template-columns:1fr !important}}
+  .toc{display:grid;grid-template-columns:1fr 1fr;gap:10px 34px;margin-top:30px}
+  @media (max-width:760px){.toc{grid-template-columns:1fr}}
+  .toc-item{display:flex;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+  .toc-item .no{font-family:var(--mono);font-size:12px;color:var(--gold);font-weight:700;min-width:18px}
+  .toc-item .t{font-weight:600;color:var(--ink2)}
+  .toc-item .d{display:block;font-weight:400;font-size:12.5px;color:var(--muted2);margin-top:2px}
+  .toc-foot{margin-top:14px;font-size:13px;color:var(--muted)}
+
+  .fit{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:30px}
+  @media (max-width:760px){.fit{grid-template-columns:1fr}}
+  .fit div{padding:22px;border-radius:16px;border:1px solid var(--line);background:var(--paper)}
+  .fit h4{margin:0 0 10px;font-size:15px}
+  .fit ul{margin:0;padding-left:18px;color:var(--muted);font-size:14px}
+  .fit li{margin:5px 0}
+
+  details{border-bottom:1px solid var(--line);padding:16px 0}
+  details summary{cursor:pointer;font-weight:700;font-size:15.5px;list-style:none}
+  details summary::-webkit-details-marker{display:none}
+  details summary::before{content:"Q";font-family:var(--mono);font-size:12px;color:var(--gold);
+    margin-right:10px;font-weight:700}
+  details p{margin:10px 0 0 22px;color:var(--muted);font-size:14.5px}
+
+  .box{background:var(--navy);color:#fff;border-radius:22px;padding:44px;margin-top:8px}
+  .box h2{color:#fff;margin-top:10px}
+  .box p{color:#c6cfdc;font-size:15px}
+  .box .btn-primary{background:#fff;color:var(--ink)}
+  .box .btn-ghost{border-color:#3b4a63;color:#fff}
+  .box .btn-ghost:hover{border-color:#fff}
+  .box .actions{margin-top:24px}
+
+  .legal{margin-top:26px;padding:22px;border:1px solid var(--line);border-radius:16px;
+    background:var(--surface);font-size:12.5px;color:var(--muted);line-height:1.75}
+  footer{padding:40px 0 60px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+  footer .fin{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  footer a{border-bottom:1px solid var(--line2)}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+
+<header class="site">
+  <div class="wrap site-in">
+    <a class="brand" href="/" aria-label="Owen Research 홈">
+      <span class="mark">O</span><span>Owen <em>Research</em></span>
+    </a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="#components">구성</a>
+      <a href="#proof">실측 결과</a>
+      <a href="#toc">목차</a>
+      <a href="#faq">FAQ</a>
+      <a class="cta" href="#buy">출시 알림</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Quant Toolkit · 2026</span>
+      <h1>그 전략,<br><span class="gold">진짜 통할까?</span></h1>
+      <p class="lead">유튜브에서 본 이동평균선 전략을 그대로 따라 해도 될까요. 백테스트로 30분 만에 확인하는 파이썬 도구와 함정 가이드입니다. 결과는 예쁘게 포장하지 않습니다.</p>
+      <div class="chips">
+        <span class="chip">9장 · 부록 4종 · 45쪽</span>
+        <span class="chip">실행 코드 2종</span>
+        <span class="chip">SPY · QQQ 실측</span>
+        <span class="chip">설치 20분</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="#buy" data-cta="hero-primary">출시 알림 / 문의</a>
+        <a class="btn btn-ghost" href="#toc">목차부터 보기</a>
+      </div>
+      <p class="hero-note">※ 판매처(크몽·레몬스퀴즈) 링크는 출시 시 이 페이지에 연결됩니다. 결제 기능은 아직 없습니다.</p>
+    </div>
+    <div class="cover">
+      <img src="assets/01_cover.jpg" alt="직장인 퀀트 백테스트 툴킷 표지 — 그 전략, 진짜 통할까?" width="1600" height="1600">
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="why">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-kicker">Why it fails</span>
+      <h2>백테스트는 잘못 돌리면<br>어떤 전략이든 좋게 나옵니다</h2>
+      <p class="sec-sub">같은 규칙으로 10년을 돌려도 비용을 넣지 않으면 연 7.8%가, 0.5%의 비용을 넣으면 연 2.1%가 나옵니다. 이 툴킷은 그 차이를 직접 보게 만듭니다.</p>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <span class="num">TRAP 01</span>
+        <h3>생존자 편향</h3>
+        <p style="margin:0;color:var(--muted);font-size:14.5px">지금 살아 있는 종목만 넣고 과거를 계산하면, 망한 회사가 데이터에서 사라집니다. 같은 시장인데 연 1.4%가 연 8%로 바뀝니다.</p>
+      </div>
+      <div class="card is-key">
+        <span class="num">TRAP 02</span>
+        <h3>비용 누락</h3>
+        <p style="margin:0;color:var(--muted);font-size:14.5px">SPY 10년, 같은 규칙에서 회전 1회 비용만 0 → 50bps로 바꾸면 CAGR이 7.79% → 2.11%로 떨어집니다. 승률은 74% 그대로입니다.</p>
+      </div>
+      <div class="card">
+        <span class="num">TRAP 03</span>
+        <h3>과최적화</h3>
+        <p style="margin:0;color:var(--muted);font-size:14.5px">파라미터 16개를 돌려 가장 좋은 값을 고르면, 그 값은 과거에 우연히 맞은 값입니다. 시도 횟수를 세면 드러납니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="components">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-kicker">What's inside</span>
+      <h2>도구 두 개, 그리고 함정 목록</h2>
+      <p class="sec-sub">코드는 복사해서 바로 돌아갑니다. 가이드는 그 결과를 의심하는 방법을 다룹니다.</p>
+    </div>
+    <div class="shot">
+      <img src="assets/02_features.png" alt="구성품 3종: 백테스트 엔진, 과매도 스크리너, 함정 가이드 PDF" width="1600" height="900" loading="lazy">
+    </div>
+    <div class="cards">
+      <div class="card is-key">
+        <span class="num">01</span>
+        <h3>백테스트 엔진</h3>
+        <ul>
+          <li>티커만 바꾸면 미국·한국 ETF·개별주 모두 실행</li>
+          <li>CAGR · MDD · 샤프 · 칼마 · 승률 자동 계산</li>
+          <li>에쿼티 커브와 연도별 표를 PNG·CSV로 저장</li>
+        </ul>
+        <div class="file">backtest_starter.py · 620줄</div>
+      </div>
+      <div class="card">
+        <span class="num">02</span>
+        <h3>과매도 스크리너</h3>
+        <ul>
+          <li>관심종목을 한 번에 스캔해 후보를 추림</li>
+          <li>RSI · 200일선 · 52주 고점 대비 · 변동성</li>
+          <li>결과를 CSV로 저장해 엑셀·구글시트에서 정리</li>
+        </ul>
+        <div class="file">oversold_screener.py · 170줄</div>
+      </div>
+      <div class="card">
+        <span class="num">03</span>
+        <h3>함정 가이드 PDF</h3>
+        <ul>
+          <li>9장 본문 + 부록 4종, 45쪽</li>
+          <li>생존자 편향 · 비용 · 낙폭 · 과최적화 · 실전 적용</li>
+          <li>모든 표에 재현 명령어를 붙였습니다</li>
+        </ul>
+        <div class="file">Owen_Quant_Toolkit_Guide.pdf</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="proof">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-kicker">Backtest result</span>
+      <h2>숫자로 먼저 보여드립니다</h2>
+      <p class="sec-sub">SPY·QQQ, 2016-01 ~ 2026-12, 회전 1회 10bps, 같은 규칙. 좋게 나온 것만 골라 보여주지 않았습니다.</p>
+    </div>
+    <div class="tablewrap" style="margin-top:30px">
+      <table>
+        <thead>
+          <tr><th>티커</th><th>규칙 CAGR</th><th>규칙 MDD</th><th>규칙 샤프</th><th>단순보유 CAGR</th><th>단순보유 MDD</th><th>단순보유 샤프</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>SPY</td><td>6.63%</td><td class="down">-14.68%</td><td>0.69</td><td>14.33%</td><td>-33.72%</td><td>0.84</td></tr>
+          <tr><td>QQQ</td><td>11.44%</td><td class="down">-19.75%</td><td>0.96</td><td>18.65%</td><td>-35.12%</td><td>0.87</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="tnote">규칙: 종가 &gt; 200일선, 50일선 &gt; 200일선, RSI(14) ≤ 70, 목표 변동성 연 15%, 회전 1회 10bps. 기간 2016-01-04 ~ 2026-12-04. 누적수익률은 SPY 규칙 101.4% vs 단순보유 330.7%, QQQ 규칙 225.6% vs 544.7%입니다.</p>
+    <div class="callout">
+      <strong>수익은 낮고, 낙폭은 절반.</strong> 이게 실패가 아니라 정상입니다. 시장에 63%만 노출되니 수익이 낮은 것은 당연하고, 대신 -33.7%였던 낙폭이 -14.7%로 줄었습니다. 이 거래가 본인에게 맞는지 판단하는 것이 백테스트를 돌리는 진짜 이유입니다.
+    </div>
+
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:30px;align-items:start" class="yearly">
+      <div>
+        <h3 style="margin:0 0 10px;font-size:16px;letter-spacing:-.02em">SPY 연도별 성과</h3>
+        <div class="tablewrap">
+          <table>
+            <thead><tr><th>연도</th><th>규칙</th><th>단순보유</th><th>초과</th></tr></thead>
+            <tbody>
+              <tr><td>2019</td><td>6.7%</td><td>31.2%</td><td class="up">-24.5%p</td></tr>
+              <tr><td>2020</td><td>0.9%</td><td>18.3%</td><td class="up">-17.4%p</td></tr>
+              <tr><td>2021</td><td>25.9%</td><td>28.7%</td><td class="up">-2.9%p</td></tr>
+              <tr><td>2022</td><td>-7.9%</td><td>-18.2%</td><td class="down">+10.3%p</td></tr>
+              <tr><td>2023</td><td>12.9%</td><td>26.2%</td><td class="up">-13.2%p</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div>
+        <h3 style="margin:0 0 10px;font-size:16px;letter-spacing:-.02em">그래서 이 규칙은 무엇을 하나</h3>
+        <p style="margin:0;color:var(--muted);font-size:14.5px">11년 중 10년은 단순보유에 졌고, 이긴 해는 2022년 하락장 한 해입니다. 규칙의 수익 구조가 <strong>“매년 조금씩 뒤지다가 폭락하는 해에 크게 앞서는”</strong> 것입니다. 이 구조를 모르고 쓰면 2년 연속 뒤지는 구간에서 규칙을 버리게 됩니다.</p>
+        <p style="margin:12px 0 0;color:var(--muted);font-size:14.5px">그래서 가이드 7장은 벤치마크를 이기지 못할 때 무엇으로 판단할지, 9장은 언제 멈춰야 하는지를 다룹니다.</p>
+      </div>
+    </div>
+
+    <div class="shot">
+      <img src="assets/03_backtest_proof.png" alt="SPY·QQQ 실측 비교표와 SPY 에쿼티 커브" width="1600" height="900" loading="lazy">
+    </div>
+    <div class="shot">
+      <img src="assets/SPY_chart.png" alt="SPY 백테스트 결과 차트 — 규칙 적용과 단순보유의 에쿼티 커브, 낙폭" width="1650" height="1125" loading="lazy">
+    </div>
+    <p class="tnote">모든 수치는 함께 제공되는 코드로 직접 실행한 결과입니다. 실행 시점에 따라 마지막 거래일이 달라져 소수점이 조금 다를 수 있습니다.</p>
+  </div>
+</section>
+
+<section id="toc">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-kicker">Contents</span>
+      <h2>가이드 목차</h2>
+      <p class="sec-sub">읽는 순서를 세 갈래로 나눠 두었습니다. 30분 코스, 반나절 코스, 하루 코스.</p>
+    </div>
+    <div class="toc">
+      <div class="toc-item"><span class="no">1</span><span><span class="t">백테스트는 왜 거짓말을 하는가</span><span class="d">좋아 보이는 결과의 정체, 세 가지 간극</span></span></div>
+      <div class="toc-item"><span class="no">2</span><span><span class="t">첫 백테스트 30분</span><span class="d">설치, 첫 실행, 결과표 읽는 법</span></span></div>
+      <div class="toc-item"><span class="no">3</span><span><span class="t">생존자 편향</span><span class="d">지수 교체, 티커 재사용, 확인 3가지</span></span></div>
+      <div class="toc-item"><span class="no">4</span><span><span class="t">비용을 넣지 않은 백테스트</span><span class="d">회전율, 세금, 비용 반영 실습</span></span></div>
+      <div class="toc-item"><span class="no">5</span><span><span class="t">최대낙폭(MDD) 관리</span><span class="d">회복의 산수, 변동성 타깃, 규칙 만들기</span></span></div>
+      <div class="toc-item"><span class="no">6</span><span><span class="t">과최적화</span><span class="d">민감도 표, 워크포워드, 아웃오브샘플</span></span></div>
+      <div class="toc-item"><span class="no">7</span><span><span class="t">전략을 비교하는 법</span><span class="d">같은 기간·비용·벤치마크, 샤프와 칼마</span></span></div>
+      <div class="toc-item"><span class="no">8</span><span><span class="t">스크리너 만들기</span><span class="d">RSI·200일선, 후보를 신호로 착각하지 않기</span></span></div>
+      <div class="toc-item"><span class="no">9</span><span><span class="t">실전 적용</span><span class="d">소액 검증 순서, 기록, 3개월 점검표</span></span></div>
+      <div class="toc-item"><span class="no">+</span><span><span class="t">부록 A~D</span><span class="d">명령어 모음 · 오류 20개 · 체크리스트 12항목 · 용어집</span></span></div>
+    </div>
+    <p class="toc-foot">45쪽 · 표지와 목차 포함 · A4 PDF</p>
+  </div>
+</section>
+
+<section class="alt" id="fit">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-kicker">Fit</span>
+      <h2>이런 분께 맞고, 이런 분께는 아닙니다</h2>
+    </div>
+    <div class="fit">
+      <div>
+        <h4>맞습니다</h4>
+        <ul>
+          <li>유튜브 전략을 따라 하기 전에 검증해보고 싶은 분</li>
+          <li>엑셀로 수익률 계산하다 한계를 느낀 분</li>
+          <li>파이썬을 배웠는데 실전에 못 쓰고 있는 분</li>
+          <li>블로그·유튜브에 쓸 백테스트 근거가 필요한 분</li>
+        </ul>
+      </div>
+      <div>
+        <h4>맞지 않습니다</h4>
+        <ul>
+          <li>종목을 찍어주는 리딩을 원하는 분</li>
+          <li>코드를 한 줄도 만지지 않으실 분</li>
+          <li>수익 보장을 원하시는 분</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-kicker">FAQ</span>
+      <h2>자주 묻는 질문</h2>
+    </div>
+    <div style="margin-top:22px">
+      <details open>
+        <summary>코딩을 전혀 모릅니다. 가능할까요?</summary>
+        <p>가능합니다. 명령어 한 줄을 복사해 붙여넣는 수준으로 안내합니다. 윈도우·맥 설치부터 첫 실행까지 2장에서 다룹니다. 설치가 안 되면 100% 환불해 드립니다.</p>
+      </details>
+      <details>
+        <summary>한국 주식도 되나요?</summary>
+        <p>됩니다. <code>005930.KS</code>처럼 종목 코드 뒤에 <code>.KS</code>(코스피) 또는 <code>.KQ</code>(코스닥)를 붙이면 됩니다. KODEX 200 같은 ETF도 <code>069500.KS</code>로 돌아갑니다.</p>
+      </details>
+      <details>
+        <summary>수익이 나나요?</summary>
+        <p>보장하지 않습니다. 이 상품은 수익을 약속하는 상품이 아니라 내 규칙을 검증하는 도구입니다. 대부분의 전략이 단순보유를 못 이긴다는 사실을 먼저 확인하게 됩니다. 그게 이 상품의 값어치입니다.</p>
+      </details>
+      <details>
+        <summary>어떤 데이터를 쓰나요?</summary>
+        <p>yfinance에서 무료 시세를 받아 내 컴퓨터에서 계산합니다. 시세 데이터를 재판매하지 않고 코드만 전달하므로, 데이터는 실행할 때 각자 받습니다.</p>
+      </details>
+      <details>
+        <summary>업데이트는요?</summary>
+        <p>1년간 무료 업데이트를 제공합니다. 파이썬 라이브러리 버전이 바뀌어 실행이 안 되는 경우도 이 범위에 포함됩니다.</p>
+      </details>
+      <details>
+        <summary>환불 규정은요?</summary>
+        <p>디지털 콘텐츠 특성상 파일을 내려받은 뒤에는 청약철회가 제한됩니다. 다만 코드가 실행되지 않는 경우에는 확인 후 100% 환불해 드립니다. 이 내용은 결제 전에 안내드립니다.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="buy">
+  <div class="wrap">
+    <div class="box">
+      <span class="eyebrow" style="color:#e8a33d">Launching soon</span>
+      <h2>출시 준비 중입니다</h2>
+      <p>판매처는 크몽과 레몬스퀴즈 예정입니다. 결제 링크가 열리면 이 자리에 바로 연결됩니다. 그 전에 궁금한 점은 블로그 댓글로 남겨 주세요.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://blog.naver.com/cjfdl41" target="_blank" rel="noopener" data-cta="blog">출시 소식 받기 (블로그)</a>
+        <a class="btn btn-ghost" href="#toc" data-cta="toc">목차 다시 보기</a>
+      </div>
+      <p style="margin-top:16px;font-size:12.5px;color:#93a1b6">결제 링크 교체 지점: 이 페이지의 <code style="color:#d9e2ef">#buy</code> 버튼 두 개(<code style="color:#d9e2ef">data-cta="kmon"</code>, <code style="color:#d9e2ef">data-cta="lemon"</code>)에 크몽·레몬스퀴즈 URL을 넣으면 됩니다.</p>
+    </div>
+
+    <div class="legal">
+      <strong>면책 및 고지</strong><br>
+      본 자료는 투자 교육 및 연구 목적의 도구이며, 특정 금융상품의 매수·매도 또는 투자 자문을 제공하지 않습니다.
+      수록된 백테스트 결과는 과거 데이터를 이용한 시뮬레이션이며 미래의 수익을 보장하지 않습니다.
+      투자 결정과 그에 따른 손익은 전적으로 구매자 본인에게 귀속됩니다.
+      디지털 콘텐츠의 특성상 파일 다운로드 후에는 청약철회가 제한되며, 코드 실행 불가 등 상품 하자 시 100% 환불해 드립니다.
+      이 페이지의 수치는 2016-01-04 ~ 2026-12-04 데이터로 직접 실행한 결과이며, 실행 시점에 따라 달라질 수 있습니다.
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap fin">
+    <div>
+      <strong>Owen Research</strong> · 직장인 퀀트 백테스트 툴킷<br>
+      <span style="color:var(--muted2)">문의·출시 알림: <a href="https://blog.naver.com/cjfdl41" target="_blank" rel="noopener">블로그</a></span>
+    </div>
+    <div style="text-align:right">
+      <a href="/">홈</a> · <a href="/about/">소개</a> · <a href="#toc">목차</a> · <a href="#faq">FAQ</a>
+    </div>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebPage",
+  "name":"직장인 퀀트 백테스트 툴킷",
+  "url":"https://owen-yc.github.io/toolkit/",
+  "description":"백테스트 엔진, 과매도 스크리너, 함정 가이드 PDF로 구성된 직장인용 퀀트 백테스트 도구. SPY·QQQ 실측 결과와 재현 명령어 수록.",
+  "inLanguage":"ko-KR",
+  "author":{"@type":"Person","name":"Owen","url":"https://owen-yc.github.io/about/"},
+  "publisher":{"@type":"Organization","name":"Owen Research","url":"https://owen-yc.github.io/"}
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"코딩을 전혀 모릅니다. 가능할까요?","acceptedAnswer":{"@type":"Answer","text":"명령어 한 줄을 복사해 붙여넣는 수준으로 안내합니다. 윈도우·맥 설치부터 첫 실행까지 가이드 2장에서 다룹니다. 설치가 안 되면 100% 환불합니다."}},
+    {"@type":"Question","name":"한국 주식도 되나요?","acceptedAnswer":{"@type":"Answer","text":"종목 코드 뒤에 .KS(코스피) 또는 .KQ(코스닥)를 붙이면 됩니다. 005930.KS, 069500.KS 형태로 실행합니다."}},
+    {"@type":"Question","name":"수익이 나나요?","acceptedAnswer":{"@type":"Answer","text":"보장하지 않습니다. 수익을 약속하는 상품이 아니라 내 규칙을 검증하는 도구입니다. 대부분의 전략이 단순보유를 못 이긴다는 사실을 확인하게 됩니다."}},
+    {"@type":"Question","name":"환불 규정은요?","acceptedAnswer":{"@type":"Answer","text":"디지털 콘텐츠 특성상 다운로드 후 청약철회가 제한되며, 코드 실행 불가 등 상품 하자 시 100% 환불합니다. 결제 전 안내합니다."}}
+  ]
+}
+</script>
+</body>
+</html>

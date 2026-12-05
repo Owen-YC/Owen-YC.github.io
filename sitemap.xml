@@ -38,6 +38,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://owen-yc.github.io/toolkit/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://owen-yc.github.io/about/</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
