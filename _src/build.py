@@ -351,6 +351,7 @@ POSTS = [
             ("집주인 동의나 확정일자가 필요한가요?",
              "둘 다 필요하지 않습니다. 계좌이체 내역이나 무통장입금증처럼 월세를 지급했다는 증빙만 있으면 임대인 협조 없이 신청할 수 있습니다. 확정일자는 보증금 보호를 위한 장치이고 월세 세액공제 요건은 아닙니다."),
         ],
+        no_cta=True,
         related=[("year-end-preview-2026", "12월 18일 마감, 환급액을 바꾸는 순서"),
                  ("cheongnyangni-jupjup-20261204", "12월 31일이 걸린 청약통장 소득공제")],
     ),
@@ -828,7 +829,8 @@ def build_post(p):
     body_html, toc = add_heading_ids(raw)
     if p.get("faq"):
         toc = toc + [("faq", "자주 묻는 질문")]
-    body_html = insert_cta(body_html)
+    if not p.get("no_cta"):
+        body_html = insert_cta(body_html)
     body_html = insert_mid_ad(body_html)
     rt = reading_time(raw)
     wc = word_count(raw)
@@ -874,6 +876,10 @@ def build_post(p):
                        "mainEntity": [{"@type": "Question", "name": q,
                                        "acceptedAnswer": {"@type": "Answer", "text": a}}
                                       for q, a in p["faq"]]})
+
+    AFF_NOTE = ("이 글에는 이사·주거 관련 제휴 링크가 포함되어 있으며, 링크를 통한 상담 신청 시 일정 수수료를 지급받습니다. 이용 조건과 비용은 달라지지 않습니다."
+                if p.get("no_cta") else
+                "이 글에는 트레이딩뷰(TradingView) 제휴 링크가 포함되어 있으며, 링크를 통한 유료 가입 시 일정 수수료를 지급받습니다. 이용 가격은 달라지지 않습니다.")
 
     toc_top = f"""<nav class="toc-top" aria-label="이 글의 목차">
         <div class="toc-top__head">
@@ -948,7 +954,7 @@ def build_post(p):
             </div>
           </div>
           <p class="article-foot__note"><strong>투자 유의</strong> · 이 글은 개인의 리서치 기록이며 특정 종목의 매수·매도 권유가 아닙니다. 수치는 작성 시점 기준으로 이후 달라질 수 있고, 투자 판단과 결과는 투자자 본인에게 있습니다.</p>
-          <p class="article-foot__note"><strong>제휴 고지</strong> · 이 글에는 트레이딩뷰(TradingView) 제휴 링크가 포함되어 있으며, 링크를 통한 유료 가입 시 일정 수수료를 지급받습니다. 이용 가격은 달라지지 않습니다.</p>
+          <p class="article-foot__note"><strong>제휴 고지</strong> · {AFF_NOTE}</p>
           <div class="article-tools">
             <div class="fontsize" role="group" aria-label="글자 크기">
               <span>글자 크기</span>
