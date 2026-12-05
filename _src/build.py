@@ -1141,6 +1141,7 @@ def build_sitemap():
         rows.append((f"/category/{key}/", today, "weekly", "0.7", None))
     rows.append(("/about/", today, "monthly", "0.5", None))
     rows.append(("/toolkit/", today, "weekly", "0.8", None))
+    rows.append(("/en/toolkit/", today, "weekly", "0.9", None))
     for p in POSTS:
         rows.append((f"/posts/{p['slug']}/", p.get("updated", p["date"])[:10], "weekly", "0.9",
                      f"{BASE}/assets/images/{p['og']}"))
@@ -1257,6 +1258,10 @@ def main():
     toolkit_src = os.path.join(ROOT, "static", "toolkit")
     if os.path.isdir(toolkit_src):
         shutil.copytree(toolkit_src, os.path.join(OUT, "toolkit"))
+    # English landing page (2026-12-05) — static/en 를 /en/ 으로 복사
+    en_src = os.path.join(ROOT, "static", "en")
+    if os.path.isdir(en_src):
+        shutil.copytree(en_src, os.path.join(OUT, "en"))
 
     def write(rel, content):
         path = os.path.join(OUT, rel)

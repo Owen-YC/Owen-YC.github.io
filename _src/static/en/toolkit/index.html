@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Backtest Toolkit — prove a trading rule before it costs you money | Owen Research</title>
+<meta name="description" content="A 55-page field guide plus two Python tools for backtesting a trading rule honestly. Costs, survivorship bias, drawdowns and overfitting, each with measured numbers you can reproduce. $29 early bird.">
+<meta name="keywords" content="backtest, python backtest, quant toolkit, CAGR, MDD, sharpe ratio, overfitting, survivorship bias, walk-forward, algorithmic trading, systematic trading">
+<link rel="canonical" href="https://owen-yc.github.io/en/toolkit/">
+<link rel="alternate" hreflang="en" href="https://owen-yc.github.io/en/toolkit/">
+<link rel="alternate" hreflang="ko" href="https://owen-yc.github.io/toolkit/">
+<meta name="author" content="Owen">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0b141c">
+<meta property="og:type" content="product">
+<meta property="og:site_name" content="Owen Research">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="The Backtest Toolkit — the backtest you ran is lying to you">
+<meta property="og:description" content="Nine chapters, four appendices, two Python tools. Every number reproducible from the code that ships with it. Educational, not financial advice.">
+<meta property="og:url" content="https://owen-yc.github.io/en/toolkit/">
+<meta property="og:image" content="https://owen-yc.github.io/en/toolkit/assets/01_cover_en.png">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="1600">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Backtest Toolkit">
+<meta name="twitter:description" content="Prove a trading rule before it costs you money. 55-page guide + two Python tools, every number reproducible.">
+<meta name="twitter:image" content="https://owen-yc.github.io/en/toolkit/assets/03_proof_en.png">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0b141c; --bg2:#101c25; --bg3:#14212b;
+    --line:#1e2c38; --line2:#2b3d4b;
+    --ink:#eaeff4; --ink2:#c9d4dd; --muted:#8ca0b0; --faint:#5b7183;
+    --amber:#e3a45e; --amber-d:#b9762f; --amber-ink:#f6dcb8;
+    --teal:#54a69e; --red:#d2705f;
+    --serif:"Source Serif 4",Georgia,"Iowan Old Style",serif;
+    --sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+    --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+    --wrap:1120px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.62;
+       -webkit-font-smoothing:antialiased;letter-spacing:-.005em}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+  .skip{position:absolute;left:-9999px}
+  .kicker{font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--amber)}
+  .rule-sm{width:56px;height:2px;background:var(--amber);border:0;margin:18px 0 0}
+  h1,h2,h3{font-family:var(--serif);font-weight:700;letter-spacing:-.02em;margin:0}
+  h2{font-size:clamp(26px,3.4vw,40px);line-height:1.14}
+  .lead{color:var(--muted);font-size:17px;max-width:40em}
+
+  /* header */
+  header.site{position:sticky;top:0;z-index:40;background:rgba(11,20,28,.9);
+    backdrop-filter:blur(12px) saturate(140%);border-bottom:1px solid var(--line)}
+  .site-in{display:flex;align-items:center;justify-content:space-between;height:64px;gap:20px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:-.02em}
+  .brand .mark{width:28px;height:28px;border-radius:7px;background:var(--bg3);border:1px solid var(--line2);
+    display:grid;place-items:center;font-family:var(--serif);font-size:15px;color:var(--amber)}
+  .brand em{font-style:normal;color:var(--amber);font-weight:600}
+  .nav{display:flex;align-items:center;gap:24px;font-size:13.5px;color:var(--muted);font-weight:500}
+  .nav a:hover{color:var(--ink)}
+  .nav .cta{padding:9px 16px;border-radius:999px;background:var(--amber);color:#1a1206;font-weight:700}
+  .nav .cta:hover{background:#f0b575;color:#1a1206}
+  @media (max-width:820px){.nav a:not(.cta){display:none}}
+
+  /* hero */
+  .hero{position:relative;padding:74px 0 46px;overflow:hidden;
+    background:radial-gradient(900px 420px at 78% -8%,rgba(227,164,94,.10),transparent 62%),
+               linear-gradient(180deg,#0c1620,#0b141c)}
+  .hero::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
+    background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
+    background-size:64px 64px;mask-image:linear-gradient(180deg,rgba(0,0,0,.55),transparent 78%)}
+  .hero-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+  @media (max-width:960px){.hero-grid{grid-template-columns:1fr;gap:34px}}
+  .hero h1{font-size:clamp(38px,5.6vw,68px);line-height:1.04;letter-spacing:-.03em;margin:22px 0 0}
+  .hero h1 em{font-style:normal;color:var(--amber)}
+  .hero .lead{margin:22px 0 0;font-size:17.5px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 0}
+  .chip{font-size:12px;font-weight:600;color:var(--ink2);border:1px solid var(--line2);
+    border-radius:999px;padding:6px 12px;background:rgba(20,33,43,.6)}
+  .actions{display:flex;flex-wrap:wrap;gap:12px;margin:30px 0 0;align-items:center}
+  .btn{display:inline-flex;align-items:center;gap:9px;padding:15px 24px;border-radius:999px;
+    font-weight:700;font-size:15px;border:1px solid transparent;transition:.16s}
+  .btn-primary{background:var(--amber);color:#1a1206;box-shadow:0 18px 40px -22px rgba(227,164,94,.9)}
+  .btn-primary:hover{transform:translateY(-1px);background:#f0b575}
+  .btn-ghost{border-color:var(--line2);color:var(--ink)}
+  .btn-ghost:hover{border-color:var(--amber);color:var(--amber)}
+  .micro{font-size:12.5px;color:var(--faint);margin:14px 0 0}
+  .hero-art{position:relative}
+  .hero-art img{width:100%;display:block;border-radius:10px;border:1px solid var(--line2);
+    box-shadow:0 40px 80px -50px rgba(0,0,0,.95)}
+  .hero-art .tag{position:absolute;left:-10px;bottom:-14px;background:var(--bg2);border:1px solid var(--line2);
+    border-radius:8px;padding:10px 14px;font-family:var(--mono);font-size:11px;color:var(--amber-ink)}
+
+  /* band */
+  .band{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg2)}
+  .band-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+  @media (max-width:760px){.band-grid{grid-template-columns:repeat(2,1fr)}}
+  .band-cell{padding:26px 22px;border-right:1px solid var(--line)}
+  .band-cell:last-child{border-right:0}
+  .band-cell .n{font-family:var(--serif);font-size:36px;color:var(--amber);line-height:1}
+  .band-cell .l{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);margin-top:8px}
+
+  section{padding:78px 0}
+  .sec-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:38px}
+  .sec-head p{margin:12px 0 0}
+
+  /* lies */
+  .lies{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  @media (max-width:1000px){.lies{grid-template-columns:repeat(2,1fr)}}
+  @media (max-width:560px){.lies{grid-template-columns:1fr}}
+  .lie{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:24px 22px;position:relative;overflow:hidden}
+  .lie::before{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:var(--line2)}
+  .lie.hot::before{background:var(--amber)}
+  .lie .num{font-family:var(--serif);font-size:13px;color:var(--faint)}
+  .lie h3{font-size:19px;margin:10px 0 8px;color:var(--ink)}
+  .lie p{font-size:14px;color:var(--muted);margin:0 0 14px}
+  .lie .fact{font-family:var(--serif);font-size:24px;color:var(--amber)}
+  .lie .fact small{display:block;font-family:var(--sans);font-size:11.5px;color:var(--faint);letter-spacing:.04em;margin-top:4px}
+
+  /* inside */
+  .inside{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:start}
+  @media (max-width:900px){.inside{grid-template-columns:1fr;gap:34px}}
+  .files{width:100%;border-collapse:collapse;font-size:14px}
+  .files th{text-align:left;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);
+    padding:0 0 10px;border-bottom:1px solid var(--line2);font-weight:600}
+  .files td{padding:13px 0;border-bottom:1px solid var(--line);vertical-align:top}
+  .files td:first-child{font-family:var(--mono);font-size:12.5px;color:var(--amber-ink);white-space:nowrap;padding-right:18px}
+  .files td:last-child{color:var(--faint);text-align:right;white-space:nowrap;padding-left:14px}
+  .files small{display:block;color:var(--muted);font-size:12.5px;margin-top:3px;font-family:var(--sans)}
+
+  /* chapters */
+  .ch{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  @media (max-width:900px){.ch{grid-template-columns:repeat(2,1fr)}}
+  @media (max-width:560px){.ch{grid-template-columns:1fr}}
+  .ch a{display:block;background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:18px 18px 16px;
+    transition:.16s}
+  .ch a:hover{border-color:var(--amber-d);transform:translateY(-2px)}
+  .ch .no{font-family:var(--serif);font-size:12px;color:var(--amber);letter-spacing:.08em}
+  .ch h3{font-size:15.5px;margin:8px 0 0;line-height:1.35;color:var(--ink)}
+  .ch p{margin:6px 0 0;font-size:12.5px;color:var(--faint)}
+
+  /* gallery */
+  .gal{display:grid;grid-template-columns:1.15fr .85fr;gap:18px}
+  @media (max-width:860px){.gal{grid-template-columns:1fr}}
+  .gal figure{margin:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--bg2)}
+  .gal img{width:100%;display:block}
+  .gal figcaption{padding:12px 16px;font-size:12.5px;color:var(--faint);border-top:1px solid var(--line)}
+  .gal .stack{display:grid;gap:18px}
+
+  /* pricing */
+  .pricing{background:linear-gradient(180deg,#0c1620,#0b141c);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
+  @media (max-width:900px){.tiers{grid-template-columns:1fr}}
+  .tier{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:28px 24px;display:flex;flex-direction:column}
+  .tier.featured{border-color:var(--amber-d);box-shadow:0 30px 60px -50px rgba(227,164,94,.8);background:linear-gradient(180deg,#1a1710,#101c25)}
+  .tier .name{font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--faint);font-weight:700}
+  .tier.featured .name{color:var(--amber)}
+  .price{font-family:var(--serif);font-size:46px;line-height:1;margin:14px 0 2px}
+  .price s{font-size:20px;color:var(--faint);margin-left:8px}
+  .tier .note{font-size:12.5px;color:var(--faint);margin:6px 0 18px}
+  .tier ul{list-style:none;padding:0;margin:0 0 24px;font-size:13.5px;color:var(--ink2)}
+  .tier li{padding:7px 0 7px 22px;position:relative;border-bottom:1px solid rgba(30,44,56,.7)}
+  .tier li::before{content:"";position:absolute;left:2px;top:15px;width:6px;height:6px;border-radius:50%;background:var(--amber-d)}
+  .tier .btn{margin-top:auto;justify-content:center}
+  .tier .btn[aria-disabled="true"]{opacity:.75;cursor:not-allowed}
+  .paynote{font-size:12.5px;color:var(--faint);margin:22px 0 0;max-width:64em}
+
+  /* faq */
+  details.faq{border-bottom:1px solid var(--line);padding:16px 0}
+  details.faq summary{cursor:pointer;font-weight:600;font-size:15.5px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+  details.faq summary::-webkit-details-marker{display:none}
+  details.faq summary::after{content:"+";color:var(--amber);font-size:18px;line-height:1}
+  details.faq[open] summary::after{content:"–"}
+  details.faq p{color:var(--muted);font-size:14.5px;margin:12px 0 0;max-width:64em}
+
+  /* cta close */
+  .close{background:radial-gradient(700px 300px at 20% 0%,rgba(227,164,94,.10),transparent 60%)}
+  .close-box{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;
+    border:1px solid var(--line2);border-radius:18px;padding:40px;background:var(--bg2)}
+  @media (max-width:820px){.close-box{grid-template-columns:1fr;padding:28px}}
+
+  footer.site{border-top:1px solid var(--line);padding:44px 0 60px;color:var(--faint);font-size:12.5px}
+  .foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px}
+  @media (max-width:760px){.foot-grid{grid-template-columns:1fr}}
+  footer .disc{margin:28px 0 0;padding-top:20px;border-top:1px solid var(--line);line-height:1.7;max-width:78em}
+  code{font-family:var(--mono);font-size:.92em;color:var(--amber-ink);background:rgba(227,164,94,.08);
+    padding:2px 6px;border-radius:4px}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site">
+  <div class="wrap site-in">
+    <a class="brand" href="/"><span class="mark">O</span><span>Owen <em>Research</em></span></a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#lies">The four lies</a>
+      <a href="#inside">What's inside</a>
+      <a href="#chapters">Chapters</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <a class="cta" href="#pricing">Get the kit — $29</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="kicker">Owen Quant Toolkit · Edition 01</span>
+      <h1>The backtest<br>you ran is<br><em>lying to you.</em></h1>
+      <p class="lead">Nine chapters and two Python tools that find out whether a trading rule ever worked — before it touches a real account. Every number in the book comes out of the code in the same download, so you can check it instead of believing it.</p>
+      <div class="chips">
+        <span class="chip">55 pages</span>
+        <span class="chip">9 chapters · 4 appendices</span>
+        <span class="chip">2 Python tools</span>
+        <span class="chip">11 figures from the sample run</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="#pricing">Get the kit — $29 early bird</a>
+        <a class="btn btn-ghost" href="#inside">See what's inside</a>
+      </div>
+      <p class="micro">PDF + Python source + sample output · instant download · 14-day refund · not financial advice</p>
+    </div>
+    <div class="hero-art">
+      <img src="assets/03_proof_en.png" alt="SPY 2016–2026: the rule returns 6.63% against 14.33% for buy and hold, with a -14.68% drawdown against -33.72%" width="1600" height="900" loading="eager">
+      <span class="tag">python backtest_starter.py --tickers SPY</span>
+    </div>
+  </div>
+</section>
+
+<!-- BAND -->
+<div class="band">
+  <div class="wrap band-grid">
+    <div class="band-cell"><div class="n">6.63%</div><div class="l">Rule CAGR, SPY 2016–2026</div></div>
+    <div class="band-cell"><div class="n">−14.68%</div><div class="l">Max drawdown vs −33.72%</div></div>
+    <div class="band-cell"><div class="n">5.68 pts</div><div class="l">Lost to fees in one rule</div></div>
+    <div class="band-cell"><div class="n">58</div><div class="l">Round trips at 74.1% wins</div></div>
+  </div>
+</div>
+
+<!-- LIES -->
+<section id="lies">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="kicker">Why this exists</span>
+        <h2>Four ways a backtest lies,<br>with the numbers attached</h2>
+        <p class="lead">None of them look like mistakes. All of them make the result prettier, which is exactly why they survive.</p>
+      </div>
+    </div>
+    <div class="lies">
+      <article class="lie hot">
+        <div class="num">01</div>
+        <h3>Costs</h3>
+        <p>Same rule, same data, only the fee changes. The line between a 7.79% and a 2.11% CAGR is 58 round trips.</p>
+        <div class="fact">−5.68 pts<small>FROM 0 BPS TO 50 BPS</small></div>
+      </article>
+      <article class="lie hot">
+        <div class="num">02</div>
+        <h3>Survivorship</h3>
+        <p>Backtest today's index members and you have preselected the winners. The delisted names are missing, and so is their damage.</p>
+        <div class="fact">8.0% vs 1.4%<small>SURVIVORS VS THE FULL LIST</small></div>
+      </article>
+      <article class="lie hot">
+        <div class="num">03</div>
+        <h3>Drawdown</h3>
+        <p>Return decides whether you are interested. The fall decides whether you are still invested when it recovers.</p>
+        <div class="fact">+100%<small>GAIN NEEDED AFTER A −50% FALL</small></div>
+      </article>
+      <article class="lie hot">
+        <div class="num">04</div>
+        <h3>Overfitting</h3>
+        <p>Sixteen parameter sets, one winner, and no memory of the fifteen attempts. That is a souvenir, not a forecast.</p>
+        <div class="fact">2.3 pts<small>SPREAD ACROSS 16 COMBINATIONS</small></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- INSIDE -->
+<section id="inside" style="background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="kicker">What's inside</span>
+        <h2>One download, nothing locked</h2>
+        <p class="lead">Readable source, no black box, no signals to follow. If you can run <code>pip install</code>, you can run all of it.</p>
+      </div>
+    </div>
+    <div class="inside">
+      <table class="files">
+        <thead><tr><th>File</th><th>Size</th></tr></thead>
+        <tbody>
+          <tr><td>Owen_Quant_Toolkit_Guide_EN.pdf<small>The book: 9 chapters, appendices A–D, 11 figures</small></td><td>55 pp.</td></tr>
+          <tr><td>backtest_starter.py<small>Trend, RSI and volatility targeting; fees in bps; six metrics; chart export</small></td><td>~620 lines</td></tr>
+          <tr><td>oversold_screener.py<small>Watchlist scan, five states, CSV export</small></td><td>~170 lines</td></tr>
+          <tr><td>sample_output/<small>The actual SPY and QQQ run behind every figure</small></td><td>6 files</td></tr>
+          <tr><td>requirements.txt<small>yfinance, pandas, numpy, matplotlib — nothing else</small></td><td>4 lines</td></tr>
+          <tr><td>README_HOW_TO_USE.txt<small>Three steps to a first result, plus the usual fixes</small></td><td>1 page</td></tr>
+        </tbody>
+      </table>
+      <div>
+        <h3 style="font-size:22px;margin-bottom:10px">Built to be checked</h3>
+        <p style="color:var(--muted);font-size:14.5px;margin:0 0 16px">The engine ships with a self-test that proves its own arithmetic with no market data involved:</p>
+        <pre style="font-family:var(--mono);font-size:12px;color:var(--ink2);background:#0b141c;border:1px solid var(--line2);border-radius:10px;padding:16px;overflow:auto;line-height:1.7"><code style="background:none;padding:0;color:inherit">$ python backtest_starter.py --self-test
+  [PASS] buy&amp;hold equity = price ratio
+  [PASS] MDD &lt;= 0
+  [PASS] weights within 0..max_leverage
+  [PASS] flat prices give CAGR 0
+  [PASS] more cost -&gt; less performance
+  [PASS] day-one weight is zero (shift applied)</code></pre>
+        <p style="color:var(--faint);font-size:12.5px;margin:14px 0 0">Then Appendix C gives you the twelve-point audit to run on any strategy you meet, including your own.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CHAPTERS -->
+<section id="chapters">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="kicker">Contents</span>
+        <h2>Nine chapters, in reading order</h2>
+        <p class="lead">Start at chapter 2 if you want to run something today. Come back to chapter 1 when the result looks too good.</p>
+      </div>
+    </div>
+    <div class="ch">
+      <a href="#inside"><span class="no">01</span><h3>The backtest that lies to you</h3><p>Where an 18% number comes from, and why it became 6%</p></a>
+      <a href="#inside"><span class="no">02</span><h3>Your first backtest in 30 minutes</h3><p>Install, verify, run, read one table properly</p></a>
+      <a href="#inside"><span class="no">03</span><h3>Survivorship bias</h3><p>You picked your witnesses after you knew who survived</p></a>
+      <a href="#inside"><span class="no">04</span><h3>The backtest with no costs</h3><p>Turnover is the second strategy nobody models</p></a>
+      <a href="#inside"><span class="no">05</span><h3>Drawdown: the number that decides</h3><p>Recovery arithmetic, and why MDD is a post-mortem</p></a>
+      <a href="#inside"><span class="no">06</span><h3>Overfitting</h3><p>How sixteen tries become one firm belief</p></a>
+      <a href="#inside"><span class="no">07</span><h3>How to compare two strategies</h3><p>Same period, same cost, same benchmark — or no comparison</p></a>
+      <a href="#inside"><span class="no">08</span><h3>Building a screener</h3><p>Candidates are questions, not buy signals</p></a>
+      <a href="#inside"><span class="no">09</span><h3>Going live without losing the plot</h3><p>Paper, small, scale, settle — with a one-page rule</p></a>
+    </div>
+    <p class="micro" style="margin-top:18px">Appendices: A command reference · B twenty errors explained · C the twelve-point audit · D glossary</p>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" style="background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="kicker">Look inside</span>
+        <h2>Editorial layout, not a converted blog post</h2>
+        <p class="lead">Typeset in Source Serif and Inter, printed to A4, with figures rebuilt from the sample run rather than screenshotted from a charting site.</p>
+      </div>
+    </div>
+    <div class="gal">
+      <figure>
+        <img src="assets/01_cover_en.png" alt="Cover of The Backtest Toolkit" width="1600" height="1600" loading="lazy">
+        <figcaption>The book — 55 pages, nine chapters, four appendices.</figcaption>
+      </figure>
+      <div class="stack">
+        <figure>
+          <img src="assets/02_features_en.png" alt="What you get: engine, screener, guide, figures, sample run, self-test" width="1600" height="900" loading="lazy">
+          <figcaption>Everything in the download.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/03_proof_en.png" alt="SPY equity curve and drawdown with the headline metrics" width="1600" height="900" loading="lazy">
+          <figcaption>The proof page: one command, the same numbers.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing" class="pricing">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="kicker">Pricing</span>
+        <h2>One price, no subscription</h2>
+        <p class="lead">Digital download through Lemon Squeezy. Prices in USD, tax calculated at checkout.</p>
+      </div>
+    </div>
+    <div class="tiers">
+      <div class="tier">
+        <div class="name">Early bird</div>
+        <div class="price">$29</div>
+        <div class="note">First 100 copies · then $39</div>
+        <ul>
+          <li>The 55-page PDF</li>
+          <li>Backtest engine + screener</li>
+          <li>The full SPY and QQQ sample run</li>
+          <li>Free updates within v1</li>
+        </ul>
+        <a class="btn btn-primary" data-cta="lemonsqueezy" data-tier="early" href="#pricing" aria-disabled="true">Get it — $29</a>
+      </div>
+      <div class="tier featured">
+        <div class="name">Complete · most chosen</div>
+        <div class="price">$39<s>$59</s></div>
+        <div class="note">Everything above, plus the working extras</div>
+        <ul>
+          <li>Everything in Early bird</li>
+          <li><code>grid_search.py</code> — the overfitting grid from chapter 6</li>
+          <li>The twelve-point audit as a printable one-pager</li>
+          <li>The one-page rule template and trade journal sheet</li>
+          <li>Email support on setup once</li>
+        </ul>
+        <a class="btn btn-primary" data-cta="lemonsqueezy" data-tier="complete" href="#pricing" aria-disabled="true">Get it — $39</a>
+      </div>
+      <div class="tier">
+        <div class="name">Lab</div>
+        <div class="price">$49</div>
+        <div class="note">For people who will change the code</div>
+        <ul>
+          <li>Everything in Complete</li>
+          <li>Notebook versions of chapters 2–6</li>
+          <li>Extra parameter-sweep utilities</li>
+          <li>A written review of one of your backtests</li>
+        </ul>
+        <a class="btn btn-ghost" data-cta="lemonsqueezy" data-tier="lab" href="#pricing" aria-disabled="true">Get it — $49</a>
+      </div>
+    </div>
+    <p class="paynote">Checkout opens on Lemon Squeezy; the store link is wired into the buttons marked <code>data-cta="lemonsqueezy"</code> and goes live once the store is published. 14-day refund, no questions: if the code will not run on a supported setup, you get your money back. Because this is a digital download, statutory withdrawal rights are limited after the file is downloaded.</p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="wrap" style="max-width:860px">
+    <div class="sec-head">
+      <div>
+        <span class="kicker">Questions</span>
+        <h2>The honest FAQ</h2>
+      </div>
+    </div>
+    <details class="faq" open>
+      <summary>Will this make me money?</summary>
+      <p>It will tell you, in about thirty minutes, whether a rule you like ever worked. Most of the time the answer is no, and learning that cheaply is the product. It is not a signal service and it does not sell returns.</p>
+    </details>
+    <details class="faq">
+      <summary>Do I need to know Python?</summary>
+      <p>You need to type two commands: <code>pip install -r requirements.txt</code>, then <code>python backtest_starter.py --tickers SPY</code>. Reading the code helps, but chapter 2 assumes nothing and appendix B explains the twenty errors people actually hit.</p>
+    </details>
+    <details class="faq">
+      <summary>Is the code obfuscated or locked?</summary>
+      <p>No. It is about 800 readable lines with comments, and the book points at specific functions when it explains a mechanism. Modify it, extend it, break it.</p>
+    </details>
+    <details class="faq">
+      <summary>Where do the numbers come from?</summary>
+      <p>SPY and QQQ daily data from Yahoo Finance, January 2016 to December 2026, adjusted prices, 10 bps per round trip. Appendix C lists the command that rebuilds each table, so you can disagree with us with evidence.</p>
+    </details>
+    <details class="faq">
+      <summary>Which markets does it work on?</summary>
+      <p>Any daily series Yahoo Finance serves: US stocks and ETFs, KOSPI (<code>005930.KS</code>), KOSDAQ (<code>.KQ</code>), indices (<code>^GSPC</code>). Currency is not modelled, so keep won and dollar results in separate tables.</p>
+    </details>
+    <details class="faq">
+      <summary>What is the refund policy?</summary>
+      <p>14 days, no questions asked, through Lemon Squeezy. If the tools do not run on a supported Python setup and we cannot fix it by email, you get a full refund.</p>
+    </details>
+    <details class="faq">
+      <summary>Is this investment advice?</summary>
+      <p>No. It is educational and research material. It recommends no security, forecasts no price, and every result is a simulation on past data. Decisions and their consequences are yours.</p>
+    </details>
+  </div>
+</section>
+
+<!-- CLOSE -->
+<section class="close">
+  <div class="wrap">
+    <div class="close-box">
+      <div>
+        <span class="kicker">Before the next idea</span>
+        <h2 style="font-size:clamp(24px,3vw,34px)">Thirty minutes now beats a year of believing a number.</h2>
+        <p class="lead" style="margin-top:14px">The kit exists so that the question "did this ever work?" stops being a feeling and becomes a table you can read.</p>
+      </div>
+      <div class="actions" style="margin:0">
+        <a class="btn btn-primary" data-cta="lemonsqueezy" data-tier="early" href="#pricing" aria-disabled="true">Get the kit — $29</a>
+        <a class="btn btn-ghost" href="/">More research</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="brand" style="margin-bottom:10px"><span class="mark">O</span><span>Owen <em>Research</em></span></div>
+        <p style="margin:0;max-width:34em">Global macro, AI supply chains and the arithmetic of a private account, written down in public.</p>
+      </div>
+      <div>
+        <div class="kicker" style="margin-bottom:10px">Toolkit</div>
+        <p style="margin:0"><a href="#inside">What's inside</a><br><a href="#chapters">Chapters</a><br><a href="#pricing">Pricing</a><br><a href="#faq">FAQ</a></p>
+      </div>
+      <div>
+        <div class="kicker" style="margin-bottom:10px">Elsewhere</div>
+        <p style="margin:0"><a href="https://github.com/Owen-YC" rel="noopener">GitHub</a><br><a href="https://blog.naver.com/cjfdl41" rel="noopener">Blog</a><br><a href="/feed.xml">RSS</a><br><a href="/toolkit/">한국어판</a></p>
+      </div>
+    </div>
+    <p class="disc">© 2026 Owen Research. Educational and research material. Not investment advice, and no recommendation to buy or sell any security. Every backtest result shown is a simulation on past data and does not guarantee future returns. Trading involves risk of loss, and decisions are yours. Product names and figures are those of the English edition; the Korean edition is a separate listing.</p>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "The Backtest Toolkit — Owen Quant Toolkit (English edition)",
+  "description": "A 55-page field guide plus two Python tools for backtesting a trading rule honestly: costs, survivorship bias, drawdowns and overfitting, with reproducible numbers.",
+  "brand": {"@type": "Brand", "name": "Owen Research"},
+  "category": "Educational software",
+  "image": "https://owen-yc.github.io/en/toolkit/assets/01_cover_en.png",
+  "url": "https://owen-yc.github.io/en/toolkit/",
+  "author": {"@type": "Person", "name": "Owen", "url": "https://owen-yc.github.io/about/"},
+  "offers": [
+    {"@type": "Offer", "name": "Early bird", "price": "29.00", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://owen-yc.github.io/en/toolkit/#pricing"},
+    {"@type": "Offer", "name": "Complete", "price": "39.00", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://owen-yc.github.io/en/toolkit/#pricing"},
+    {"@type": "Offer", "name": "Lab", "price": "49.00", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://owen-yc.github.io/en/toolkit/#pricing"}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "Will this make me money?", "acceptedAnswer": {"@type": "Answer", "text": "It tells you in about thirty minutes whether a rule you like ever worked. Most of the time the answer is no, and learning that cheaply is the product. It is not a signal service."}},
+    {"@type": "Question", "name": "Do I need to know Python?", "acceptedAnswer": {"@type": "Answer", "text": "You need to run two commands: pip install -r requirements.txt and python backtest_starter.py --tickers SPY. Chapter 2 assumes no prior Python."}},
+    {"@type": "Question", "name": "Is the code obfuscated or locked?", "acceptedAnswer": {"@type": "Answer", "text": "No. About 800 readable, commented lines that you can modify and extend."}},
+    {"@type": "Question", "name": "Where do the numbers come from?", "acceptedAnswer": {"@type": "Answer", "text": "SPY and QQQ daily data from Yahoo Finance, January 2016 to December 2026, adjusted prices, 10 bps per round trip. Appendix C lists the command that rebuilds each table."}},
+    {"@type": "Question", "name": "What is the refund policy?", "acceptedAnswer": {"@type": "Answer", "text": "14 days, no questions asked, through Lemon Squeezy. If the tools do not run on a supported Python setup, you get a full refund."}},
+    {"@type": "Question", "name": "Is this investment advice?", "acceptedAnswer": {"@type": "Answer", "text": "No. It is educational and research material. It recommends no security and every result is a simulation on past data."}}
+  ]
+}
+</script>
+
+<script>
+/* Lemon Squeezy wiring.
+   Paste the checkout URLs from the Lemon Squeezy dashboard into LS and the
+   buttons below switch from "coming soon" to live checkout in one edit. */
+const LS = {
+  early:    "",   /* e.g. https://owenresearch.lemonsqueezy.com/buy/xxxxxxxx */
+  complete: "",
+  lab:      ""
+};
+(function () {
+  document.querySelectorAll('[data-cta="lemonsqueezy"]').forEach(function (el) {
+    var tier = el.getAttribute('data-tier') || 'complete';
+    var url = LS[tier] || '';
+    if (url) {
+      el.setAttribute('href', url);
+      el.removeAttribute('aria-disabled');
+      el.setAttribute('rel', 'noopener');
+    }
+  });
+})();
+</script>
+</body>
+</html>
