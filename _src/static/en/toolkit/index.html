@@ -524,9 +524,9 @@
   "url": "https://owen-yc.github.io/en/toolkit/",
   "author": {"@type": "Person", "name": "Owen", "url": "https://owen-yc.github.io/about/"},
   "offers": [
-    {"@type": "Offer", "name": "Early bird", "price": "29.00", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://owen-yc.github.io/en/toolkit/#pricing"},
-    {"@type": "Offer", "name": "Complete", "price": "39.00", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://owen-yc.github.io/en/toolkit/#pricing"},
-    {"@type": "Offer", "name": "Lab", "price": "49.00", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://owen-yc.github.io/en/toolkit/#pricing"}
+    {"@type": "Offer", "name": "Early bird", "price": "29.00", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://owenresearch.gumroad.com/l/backtest-toolkit-early"},
+    {"@type": "Offer", "name": "Complete", "price": "39.00", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://owenresearch.gumroad.com/l/backtest-toolkit"},
+    {"@type": "Offer", "name": "Lab", "price": "49.00", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://owenresearch.gumroad.com/l/backtest-toolkit-lab"}
   ]
 }
 </script>
@@ -550,9 +550,9 @@
    Paste the checkout URLs from the Gumroad store (owenresearch.gumroad.com)
    into LS and the buttons below switch from "coming soon" to live checkout. */
 const LS = {
-  early:    "",   /* e.g. https://owenresearch.gumroad.com/l/backtest-toolkit-early */
-  complete: "",
-  lab:      ""
+  early:    "https://owenresearch.gumroad.com/l/backtest-toolkit-early",   /* e.g. https://owenresearch.gumroad.com/l/backtest-toolkit-early */
+  complete: "https://owenresearch.gumroad.com/l/backtest-toolkit",
+  lab:      "https://owenresearch.gumroad.com/l/backtest-toolkit-lab"
 };
 (function () {
   document.querySelectorAll('[data-cta="lemonsqueezy"]').forEach(function (el) {
