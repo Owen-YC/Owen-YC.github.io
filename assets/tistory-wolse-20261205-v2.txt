@@ -111,7 +111,7 @@
 <p style="margin:0 0 18px 0;line-height:1.85">· <a href="https://owen-yc.github.io/posts/wolse-tax-credit-20261205/" style="color:#0b5cd5">이 글의 원문 리서치 노트 (Owen Research)</a></p>
 <blockquote style="margin:34px 0;padding:20px 24px;background:#f7f9fc;border-left:5px solid #0f172a">
 <p style="margin:0 0 10px 0;font-weight:800;color:#0f172a">여러분의 선택은?</p>
-<p style="margin:0 0 90px 0;line-height:1.85">1번. 12월 31일 전에 전입신고부터 하고 서류를 챙긴다</p><p style="margin:6px 0 0 0;line-height:1.85">2번. 내년 1월에 회사에 물어보고 움직인다</p>
+<p style="margin:0 0 4px 0;line-height:1.85">1번. 12월 31일 전에 전입신고부터 하고 서류를 챙긴다</p><p style="margin:6px 0 0 0;line-height:1.85">2번. 내년 1월에 회사에 물어보고 움직인다</p>
 <p style="margin:0 0 0 0;line-height:1.85">댓글로 1번 또는 2번을 남겨 주시면, 총급여 구간별로 어느 쪽이 유리한지 계산해서 답글로 달아 드립니다.</p>
 </blockquote>
 <p style="margin:0 0 18px 0;line-height:1.85">도움이 되셨다면 <strong>공감(❤️)</strong> 한 번 부탁드립니다. 다음 계산 글을 준비하는 데 큰 힘이 됩니다.</p>
