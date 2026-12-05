@@ -387,7 +387,7 @@
       <div>
         <span class="kicker">Pricing</span>
         <h2>One price, no subscription</h2>
-        <p class="lead">Digital download through Lemon Squeezy. Prices in USD, tax calculated at checkout.</p>
+        <p class="lead">Instant download through Gumroad. Prices in USD; tax is calculated at checkout.</p>
       </div>
     </div>
     <div class="tiers">
@@ -396,40 +396,40 @@
         <div class="price">$29</div>
         <div class="note">First 100 copies · then $39</div>
         <ul>
-          <li>The 54-page PDF</li>
-          <li>Backtest engine + screener</li>
+          <li>The 54-page PDF guide</li>
+          <li><code>backtest_starter.py</code> + <code>oversold_screener.py</code>, commented</li>
           <li>The full SPY and QQQ sample run</li>
+          <li>Quick start and <code>requirements.txt</code></li>
           <li>Free updates within v1</li>
         </ul>
         <a class="btn btn-primary" data-cta="lemonsqueezy" data-tier="early" href="#pricing" aria-disabled="true">Get it — $29</a>
       </div>
       <div class="tier featured">
         <div class="name">Complete · most chosen</div>
-        <div class="price">$39<s>$59</s></div>
-        <div class="note">Everything above, plus the working extras</div>
+        <div class="price">$39</div>
+        <div class="note">The regular price once the first 100 are gone</div>
         <ul>
           <li>Everything in Early bird</li>
-          <li><code>grid_search.py</code> — the overfitting grid from chapter 6</li>
-          <li>The twelve-point audit as a printable one-pager</li>
-          <li>The one-page rule template and trade journal sheet</li>
-          <li>Email support on setup once</li>
+          <li>Same files, same one-time download</li>
+          <li>No subscription and no upsell inside the kit</li>
+          <li>Free updates within v1</li>
         </ul>
         <a class="btn btn-primary" data-cta="lemonsqueezy" data-tier="complete" href="#pricing" aria-disabled="true">Get it — $39</a>
       </div>
       <div class="tier">
         <div class="name">Lab</div>
         <div class="price">$49</div>
-        <div class="note">For people who will change the code</div>
+        <div class="note">For readers who want to fund more data</div>
         <ul>
           <li>Everything in Complete</li>
-          <li>Notebook versions of chapters 2–6</li>
-          <li>Extra parameter-sweep utilities</li>
-          <li>A written review of one of your backtests</li>
+          <li>Funds the next dataset release and chapter</li>
+          <li>Same instant download — nothing to schedule</li>
+          <li>Free updates within v1</li>
         </ul>
         <a class="btn btn-ghost" data-cta="lemonsqueezy" data-tier="lab" href="#pricing" aria-disabled="true">Get it — $49</a>
       </div>
     </div>
-    <p class="paynote">Checkout opens on Lemon Squeezy; the store link is wired into the buttons marked <code>data-cta="lemonsqueezy"</code> and goes live once the store is published. 14-day refund, no questions: if the code will not run on a supported setup, you get your money back. Because this is a digital download, statutory withdrawal rights are limited after the file is downloaded.</p>
+    <p class="paynote">Instant download · PDF + Python source + sample run · 14-day refund, no questions: if the code will not run on a supported setup, you get your money back. Because this is a digital download, statutory withdrawal rights are limited after the file is downloaded. Educational tool, not investment advice.</p>
   </div>
 </section>
 
@@ -464,7 +464,7 @@
     </details>
     <details class="faq">
       <summary>What is the refund policy?</summary>
-      <p>14 days, no questions asked, through Lemon Squeezy. If the tools do not run on a supported Python setup and we cannot fix it by email, you get a full refund.</p>
+      <p>14 days, no questions asked, through Gumroad. If the tools do not run on a supported Python setup and we cannot fix it by email, you get a full refund.</p>
     </details>
     <details class="faq">
       <summary>Is this investment advice?</summary>
@@ -539,18 +539,18 @@
     {"@type": "Question", "name": "Do I need to know Python?", "acceptedAnswer": {"@type": "Answer", "text": "You need to run two commands: pip install -r requirements.txt and python backtest_starter.py --tickers SPY. Chapter 2 assumes no prior Python."}},
     {"@type": "Question", "name": "Is the code obfuscated or locked?", "acceptedAnswer": {"@type": "Answer", "text": "No. About 800 readable, commented lines that you can modify and extend."}},
     {"@type": "Question", "name": "Where do the numbers come from?", "acceptedAnswer": {"@type": "Answer", "text": "SPY and QQQ daily data from Yahoo Finance, January 2016 to December 2026, adjusted prices, 10 bps per round trip. Appendix C lists the command that rebuilds each table."}},
-    {"@type": "Question", "name": "What is the refund policy?", "acceptedAnswer": {"@type": "Answer", "text": "14 days, no questions asked, through Lemon Squeezy. If the tools do not run on a supported Python setup, you get a full refund."}},
+    {"@type": "Question", "name": "What is the refund policy?", "acceptedAnswer": {"@type": "Answer", "text": "14 days, no questions asked, through Gumroad. If the tools do not run on a supported Python setup, you get a full refund."}},
     {"@type": "Question", "name": "Is this investment advice?", "acceptedAnswer": {"@type": "Answer", "text": "No. It is educational and research material. It recommends no security and every result is a simulation on past data."}}
   ]
 }
 </script>
 
 <script>
-/* Lemon Squeezy wiring.
-   Paste the checkout URLs from the Lemon Squeezy dashboard into LS and the
-   buttons below switch from "coming soon" to live checkout in one edit. */
+/* Gumroad checkout wiring.
+   Paste the checkout URLs from the Gumroad store (owenresearch.gumroad.com)
+   into LS and the buttons below switch from "coming soon" to live checkout. */
 const LS = {
-  early:    "",   /* e.g. https://owenresearch.lemonsqueezy.com/buy/xxxxxxxx */
+  early:    "",   /* e.g. https://owenresearch.gumroad.com/l/backtest-toolkit-early */
   complete: "",
   lab:      ""
 };
