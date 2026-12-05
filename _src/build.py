@@ -881,7 +881,7 @@ def build_post(p):
     body_html, toc = add_heading_ids(raw)
     if p.get("faq"):
         toc = toc + [("faq", "자주 묻는 질문")]
-    if not p.get("no_cta"):
+    if not p.get("no_cta") and "aff_id=1176684" not in body_html:
         body_html = insert_cta(body_html)
     body_html = insert_mid_ad(body_html)
     rt = reading_time(raw)
