@@ -5,8 +5,17 @@
   <link href="https://owen-yc.github.io/feed.xml" rel="self"/>
   <link href="https://owen-yc.github.io/"/>
   <id>https://owen-yc.github.io/</id>
-  <updated>2026-12-06T15:30:00+09:00</updated>
+  <updated>2026-12-06T19:45:00+09:00</updated>
   <author><name>Owen</name><uri>https://owen-yc.github.io/about/</uri></author>
+  <entry>
+    <title>엔비디아 10-Q 지연 12월 9일 마감, 매출보다 빨리 늘어난 매출채권 107조 원</title>
+    <link href="https://owen-yc.github.io/posts/nvidia-10q-delay-20261206/"/>
+    <id>https://owen-yc.github.io/posts/nvidia-10q-delay-20261206/</id>
+    <updated>2026-12-06T19:45:00+09:00</updated>
+    <published>2026-12-06T19:45:00+09:00</published>
+    <summary>12월 4일 엔비디아는 7.81% 빠진 138.81달러로 마감했습니다. 같은 날 회사는 분기보고서를 못 낸다는 NT 10-Q를 냈고, 2006년 9월 이후 20년 만입니다. 5일 연장으로 마감은 12월 9일입니다. 그사이 매출채권은 810억 달러(회수일수 64일), 재고는 397억 달러, 장부 밖 보증은 1,180억 달러까지 왔습니다.</summary>
+    <category term="AI·SEMICON"/>
+  </entry>
   <entry>
     <title>오라클 수주잔고 6,640억 달러, 그 반대편에 380조 원 리스가 있습니다</title>
     <link href="https://owen-yc.github.io/posts/oracle-orcl-lease-288b-20261206/"/>
