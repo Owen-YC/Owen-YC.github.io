@@ -192,10 +192,44 @@
   footer .disc{margin:28px 0 0;padding-top:20px;border-top:1px solid var(--line);line-height:1.7;max-width:78em}
   code{font-family:var(--mono);font-size:.92em;color:var(--amber-ink);background:rgba(227,164,94,.08);
     padding:2px 6px;border-radius:4px}
+
+  /* free lead-magnet bar + strip */
+  .topbar{background:linear-gradient(90deg,rgba(227,164,94,.16),rgba(227,164,94,.05) 55%,rgba(227,164,94,.16));
+    border-bottom:1px solid var(--line2)}
+  .topbar-in{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;
+    min-height:46px;padding:9px 24px;text-align:center}
+  .topbar .tag{font-size:9.5px;font-weight:800;letter-spacing:.16em;color:#1a1206;background:var(--amber);
+    padding:4px 9px;border-radius:999px}
+  .topbar p{margin:0;font-size:13px;color:var(--ink2)}
+  .topbar strong{color:var(--ink);font-weight:700}
+  .topbar .go{font-weight:700;color:var(--amber);border-bottom:1px solid var(--amber-d);white-space:nowrap}
+  .topbar .go:hover{color:var(--amber-ink)}
+  @media (max-width:640px){.topbar p{font-size:12px}}
+
+  .free{padding:34px 0 6px}
+  .free-grid{display:grid;grid-template-columns:1fr 260px;gap:30px;align-items:center;
+    background:linear-gradient(180deg,var(--bg2),#0d1821);border:1px solid var(--line2);border-radius:14px;
+    padding:26px 30px}
+  @media (max-width:820px){.free-grid{grid-template-columns:1fr;padding:22px}
+    .free-grid .free-art{max-width:230px;margin:0 auto}}
+  .free h3{font-family:var(--serif);font-size:clamp(20px,2.4vw,27px);line-height:1.2;margin:8px 0 0;letter-spacing:-.02em}
+  .free p{margin:10px 0 0;color:var(--muted);font-size:14.5px;max-width:44em}
+  .free .fchips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
+  .free .fchips span{font-size:11.5px;color:var(--ink2);border:1px solid var(--line2);border-radius:999px;padding:4px 10px}
+  .free .free-art img{width:100%;height:auto;display:block;border-radius:10px;border:1px solid var(--line2)}
+  .free .micro{margin-top:10px}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
+
+<div class="topbar">
+  <div class="topbar-in">
+    <span class="tag">FREE</span>
+    <p><strong>The 2026 AI Credit &amp; Macro Risk checklist</strong> — 3 pages, 12 readings, the escalation ladder. Pay what you want, $0 minimum.</p>
+    <a class="go" href="https://owenresearch.gumroad.com/l/ai-credit-checklist">Get it free &rarr;</a>
+  </div>
+</div>
 
 <header class="site">
   <div class="wrap site-in">
@@ -248,6 +282,33 @@
     <div class="band-cell"><div class="n">58</div><div class="l">Round trips at 74.1% wins</div></div>
   </div>
 </div>
+
+<!-- FREE LEAD MAGNET -->
+<section id="free" class="free">
+  <div class="wrap">
+    <div class="free-grid">
+      <div>
+        <span class="kicker">Free &middot; $0 &middot; no signup</span>
+        <h3>Not ready for the whole kit? Start with the checklist.</h3>
+        <p>The 2026 AI Credit &amp; Macro Risk Checklist: twelve readings in the order the market actually breaks, from trend to rates to credit, plus the ladder that turns the score into position size. Cut from the same desk the toolkit came from.</p>
+        <div class="fchips">
+          <span>3 pages</span>
+          <span>12 checks</span>
+          <span>A4, print-ready</span>
+          <span>Readings: 4 Dec 2026</span>
+        </div>
+        <div class="actions" style="margin-top:18px">
+          <a class="btn btn-primary" href="https://owenresearch.gumroad.com/l/ai-credit-checklist">Get the free checklist</a>
+          <a class="btn btn-ghost" href="#pricing">See the paid kit</a>
+        </div>
+        <p class="micro">$0 minimum &middot; Gumroad sends the PDF instantly &middot; not financial advice</p>
+      </div>
+      <div class="free-art">
+        <img src="assets/free_checklist_600.png" alt="Cover of the free 2026 AI Credit and Macro Risk Checklist by Owen Research" width="600" height="600" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
 
 <!-- LIES -->
 <section id="lies">
@@ -526,7 +587,8 @@
   "offers": [
     {"@type": "Offer", "name": "Early bird", "price": "29.00", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://owenresearch.gumroad.com/l/backtest-toolkit-early"},
     {"@type": "Offer", "name": "Complete", "price": "39.00", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://owenresearch.gumroad.com/l/backtest-toolkit"},
-    {"@type": "Offer", "name": "Lab", "price": "49.00", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://owenresearch.gumroad.com/l/backtest-toolkit-lab"}
+    {"@type": "Offer", "name": "Lab", "price": "49.00", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://owenresearch.gumroad.com/l/backtest-toolkit-lab"},
+    {"@type": "Offer", "name": "The 2026 AI Credit & Macro Risk Checklist (free)", "price": "0.00", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://owenresearch.gumroad.com/l/ai-credit-checklist"}
   ]
 }
 </script>
