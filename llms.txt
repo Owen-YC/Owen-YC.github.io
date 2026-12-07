@@ -1,0 +1,53 @@
+# Owen Research
+
+> 글로벌 매크로·AI 반도체 공급망·자산관리를 숫자로 남기는 한국어 개인 리서치 아카이브입니다. 매일 시장 지표와 공시를 읽고 결론을 한 줄로 정리합니다.
+> A Korean-language research archive on global macro, AI and semiconductor supply chains, and personal finance. Personal research notes, not investment advice.
+
+- 사이트: https://owen-yc.github.io/
+- 언어: 한국어 (ko-KR)
+- 최근 발행: 2026-12-07 · 이 파일 갱신: 2026-12-07
+- 운영: 개인이 쓰는 학습·리서치 기록. 특정 종목의 매수·매도 권유가 아니고, 수치는 작성 시점 기준입니다.
+
+## Core Research Posts
+
+최신 글이 위에 옵니다. 각 링크는 본문·표·차트·FAQ가 있는 단일 글 페이지입니다.
+
+- [마이크론 12월 17일 실적, 2027년 물량 75% 계약 뒤에 1,340억 달러가 있습니다](https://owen-yc.github.io/posts/micron-mu-2028-contract-20261207/): 12월 17일 마이크론 1분기 실적. 가이던스 매출 615억 달러·총이익률 86.25%, 2027년 물량 75% 계약과 계약잔고 1,340억 달러, 고객 예치금 127억 5,000만 달러의 2029~2031년 상환, 2028회계연도 Bull·Base·Bear 시나리오.
+- [엔비디아 10-Q 지연 12월 9일 마감, 매출보다 빨리 늘어난 매출채권 107조 원](https://owen-yc.github.io/posts/nvidia-10q-delay-20261206/): 12월 4일 NT 10-Q 제출(2006년 이후 20년 만)과 12월 9일 5일 연장 마감. 매출채권 810억 달러·회수일수 64일, 재고 397억 달러, 장부 밖 보증 1,180억 달러와 2027회계연도 3분기 실적.
+- [오라클 수주잔고 6,640억 달러, 그 반대편에 380조 원 리스가 있습니다](https://owen-yc.github.io/posts/oracle-orcl-lease-288b-20261206/): 5년 CDS 384.87bp 사상 최고와 수주잔고 6,640억 달러. 10-Q 주석의 미개시 리스 2,880억 달러(15~19년 계약), 잉여현금흐름 -54억 달러로 본 오픈AI 고객 집중.
+- [연금저축 900만 원 환급 148만 원, ISA 3,000만 원을 옮기면 198만 원입니다](https://owen-yc.github.io/posts/pension-irp-isa-20261206/): 2026년 귀속 연금저축 600만 원 + IRP 300만 원으로 148만 5,000원, 만기 ISA 3,000만 원을 60일 안에 옮기면 49만 5,000원이 더해 198만 원. 12월 31일 마감과 IRP 납입 시점 주의점.
+- [비트코인 -17% 폭락, 실제 해킹은 0건입니다. 남은 건 금리와 ETF였습니다](https://owen-yc.github.io/posts/bitcoin-quantum-panic-20261205/): 비트코인 48시간 -17%와 양자 해킹 루머 팩트체크. 실제 지갑 피해 0건, 12월 9일 금리 인상 확률 99%, ETF 순유출 12억 달러가 남긴 것.
+- [브로드컴 AI 매출은 4배가 되는데 총이익률은 78%에서 73%로 내려갑니다](https://owen-yc.github.io/posts/broadcom-avgo-20261205/): 2027년 AI 매출 1,150억·2028년 2,300억 달러 전망과 총이익률 78%→75.0%→73% 하락. SEC 10-K와 3분기 콜로 본 원가 구조, 5개년 재무.
+- [월세 1,200만 원 내도 환급은 187만 원, 12월 31일이 기준입니다](https://owen-yc.github.io/posts/wolse-tax-credit-20261205/): 2026년 귀속 월세 세액공제 연 1,000만 원 한도 15~17%, 12월 31일 기준 요건. 소득 구간별 실제 환급액과 12월 2일 국회가 바꾼 2027년 한도 1,400만 원.
+- [코스피 5,241.55, 오전의 +2.98%는 점심에 사라졌습니다](https://owen-yc.github.io/posts/kospi-crash-nfp-20261204/): 코스피가 하루에 +2.98%에서 -5.01%로. 외국인 현물 -9,330억·선물 +1조 5,640억, 비차익 프로그램 -1조 2,920억과 12월 5일 NFP 앞 포지션.
+- [삼성전기 3분기 영업이익 6,910억, 그런데 남은 현금은 2,435억입니다](https://owen-yc.github.io/posts/semco-009150-3q26/): 삼성전기 3분기 영업이익 6,910억 원(사상 최대)과 남은 잉여현금흐름 2,435억 원. 영업이익의 94.5%를 감가상각이 먹은 구조와 2027년 세 시나리오.
+- [청량리 줍줍 44,669대 1, 계약금 8,414만 원과 30일 뒤 7억 5,724만 원](https://owen-yc.github.io/posts/cheongnyangni-jupjup-20261204/): 청량리 줍줍 44,669대 1. 계약금 8,414만 원과 30일 뒤 잔금 7억 5,724만 원, LTV 40% 기준 필요 현금 5억 2,153만 원과 등기 지연 시 최악의 경우.
+- [밤 12시 젠슨 황 청문회, 엔비디아 마진 71% vs 메모리 87%](https://owen-yc.github.io/posts/ai-margin-memory-20261203/): 엔비디아 4분기 마진 71~72% vs 마이크론 87%, 세일즈포스 -10.9%. AI 이익이 반도체·메모리 안에서 어디로 옮겨가는지 가이던스와 공시로 계산.
+- [HD현대일렉트릭 20% 급등: 수주잔고 88억 달러에 가린 북미 -40.9%](https://owen-yc.github.io/posts/hdelectric-267260-3q26/): BAAJA 법안으로 하루 20% 오른 HD현대일렉트릭. 수주잔고 88억 달러 뒤의 북미 신규 수주 -40.9%, AI 데이터센터 매출 비중 5~10%, 5개년 재무와 2027년 시나리오.
+- [2026년 귀속 연말정산 미리보기 12월 18일 마감: 환급액 계산 4단계](https://owen-yc.github.io/posts/year-end-preview-2026/): 12월 18일 마감인 2026년 귀속 연말정산 미리보기. 공제 요건은 12월 31일 기준, 남은 2주에 숫자를 바꾸는 네 개 스위치와 2026년에 달라진 공제 세 가지.
+- [미국주식 양도소득세 2026: 12월 30일 매도와 T+1 결제, 250만 원 공제](https://owen-yc.github.io/posts/us-stock-tax-dec30-2026/): 미국주식 양도소득세는 T+1 결제 기준이라 12월 30일이 실질 마지노선. 250만 원 공제, 22% 세율, 손익통산, 재매수 함정까지 숫자로 정리.
+- [RIA 2026년 12월 31일 종료: 5,000만 원 한도와 50% 공제 계산](https://owen-yc.github.io/posts/ria-2026-12-31/): RIA 2026년 12월 31일 종료. 5,000만 원 한도 50% 공제, 2025년 12월 23일 이전 매수분 요건, 결제일 기준과 RIA 밖 재매수 시 공제율 축소.
+- [필독 30대 직장인 오웬의 이중생활, 돈 되는 네 갈래만 골라 읽는 법](https://owen-yc.github.io/posts/notice-2026/): 사이트의 네 갈래(GLOBAL MACRO·AI/SEMICON·종목분석·MONEY·LIFE)와 읽는 순서를 3분으로 정리한 안내 글.
+- [연말정산 148만 원, 12월 31일에 다 갈린다. 30대 직장인이 놓치는 절세 4계명](https://owen-yc.github.io/posts/year-end-tax-2026/): 연금저축 600만 + IRP 300만 원, 12월 31일 밤 이체가 해를 넘기는 지점. 30대 직장인이 놓치는 절세 네 지점과 계산식.
+- [미 국채 5% 뚫고 반도체가 뛴 진짜 이유. 프리마켓이 먼저 경고했다](https://owen-yc.github.io/posts/us-treasury-5pct-semiconductor/): 10년물 5.05%, WTI +4.87%, 필라델피아 반도체 +4.71%가 같은 날 나온 이유. 모순처럼 보인 하루를 텀 프리미엄 하나로 연결.
+
+## Sections
+
+- [GLOBAL MACRO](https://owen-yc.github.io/category/global-macro/): 금리·유가·수급으로 미장을 읽는다. 금리와 유가, CDS, 선물 수급으로 미국증시를 매일 아침 정리한다. 예측보다 순서를 남긴다.
+- [AI·SEMICON](https://owen-yc.github.io/category/ai-semicon/): HBM·파운드리·AI 서버 공급망. HBM과 파운드리, AI 서버 발주. 공급망 병목과 실적을 숫자로 따라간다.
+- [애널리스트 종목분석](https://owen-yc.github.io/category/analyst/): 한 종목 5개년 딥다이브. 재무제표부터 밸류에이션까지 뜯고 결론은 한 줄로 줄인다.
+- [REAL ESTATE](https://owen-yc.github.io/category/real-estate/): 청약·줍줍·최소 필요 현금. 생애최초 청약 실전 기록과 최소 필요 현금 계산.
+- [MONEY·LIFE](https://owen-yc.github.io/category/money-life/): 절세·연말정산·생활 금융. 통장에서 실제로 오가는 계산만 다룬다.
+
+## Feeds & Sitemaps
+
+- [RSS 2.0 전체 피드](https://owen-yc.github.io/rss.xml): 모든 글 본문(content:encoded) 포함
+- [Atom 피드](https://owen-yc.github.io/feed.xml): 같은 내용의 Atom 형식
+- [사이트맵](https://owen-yc.github.io/sitemap.xml): 전체 URL·lastmod·changefreq·priority와 이미지
+- [robots.txt](https://owen-yc.github.io/robots.txt): GPTBot·OAI-SearchBot·ChatGPT-User·ClaudeBot·PerplexityBot·Google-Extended 등 검색·AI 크롤러 전면 허용
+
+## Optional
+
+- [사이트 소개](https://owen-yc.github.io/about/): 무엇을 어떤 순서로 쓰는지, 제휴 고지와 정정 원칙
+- [Toolkit](https://owen-yc.github.io/toolkit/): 리서치에 쓰는 도구와 템플릿
+- [English toolkit](https://owen-yc.github.io/en/toolkit/): English landing page

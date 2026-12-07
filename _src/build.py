@@ -1269,6 +1269,127 @@ def build_404():
     return page(f"페이지를 찾을 수 없습니다 | {SITE}", "404", "/404.html", body)
 
 
+# ---------------------------------------------------------------- llms.txt (GEO)
+# llmstxt.org 표준. AI 검색엔진(ChatGPT·Perplexity·Claude·Gemini)이 사이트 구조와 글 목록을
+# 한 번에 읽도록 루트에 두는 파일이다. 새 글은 POSTS에 넣으면 자동으로 실린다.
+# 한 줄 설명을 다듬고 싶으면 아래 LLMS_LINES에 slug를 키로 넣는다(없으면 dek 첫 문장 사용).
+LLMS_LINES = {
+    "micron-mu-2028-contract-20261207":
+        "12월 17일 마이크론 1분기 실적. 가이던스 매출 615억 달러·총이익률 86.25%, 2027년 물량 75% 계약과 "
+        "계약잔고 1,340억 달러, 고객 예치금 127억 5,000만 달러의 2029~2031년 상환, 2028회계연도 Bull·Base·Bear 시나리오.",
+    "nvidia-10q-delay-20261206":
+        "12월 4일 NT 10-Q 제출(2006년 이후 20년 만)과 12월 9일 5일 연장 마감. 매출채권 810억 달러·회수일수 64일, "
+        "재고 397억 달러, 장부 밖 보증 1,180억 달러와 2027회계연도 3분기 실적.",
+    "oracle-orcl-lease-288b-20261206":
+        "5년 CDS 384.87bp 사상 최고와 수주잔고 6,640억 달러. 10-Q 주석의 미개시 리스 2,880억 달러(15~19년 계약), "
+        "잉여현금흐름 -54억 달러로 본 오픈AI 고객 집중.",
+    "pension-irp-isa-20261206":
+        "2026년 귀속 연금저축 600만 원 + IRP 300만 원으로 148만 5,000원, 만기 ISA 3,000만 원을 60일 안에 옮기면 "
+        "49만 5,000원이 더해 198만 원. 12월 31일 마감과 IRP 납입 시점 주의점.",
+    "bitcoin-quantum-panic-20261205":
+        "비트코인 48시간 -17%와 양자 해킹 루머 팩트체크. 실제 지갑 피해 0건, 12월 9일 금리 인상 확률 99%, "
+        "ETF 순유출 12억 달러가 남긴 것.",
+    "broadcom-avgo-20261205":
+        "2027년 AI 매출 1,150억·2028년 2,300억 달러 전망과 총이익률 78%→75.0%→73% 하락. SEC 10-K와 "
+        "3분기 콜로 본 원가 구조, 5개년 재무.",
+    "wolse-tax-credit-20261205":
+        "2026년 귀속 월세 세액공제 연 1,000만 원 한도 15~17%, 12월 31일 기준 요건. 소득 구간별 실제 환급액과 "
+        "12월 2일 국회가 바꾼 2027년 한도 1,400만 원.",
+    "kospi-crash-nfp-20261204":
+        "코스피가 하루에 +2.98%에서 -5.01%로. 외국인 현물 -9,330억·선물 +1조 5,640억, 비차익 프로그램 "
+        "-1조 2,920억과 12월 5일 NFP 앞 포지션.",
+    "semco-009150-3q26":
+        "삼성전기 3분기 영업이익 6,910억 원(사상 최대)과 남은 잉여현금흐름 2,435억 원. 영업이익의 94.5%를 "
+        "감가상각이 먹은 구조와 2027년 세 시나리오.",
+    "cheongnyangni-jupjup-20261204":
+        "청량리 줍줍 44,669대 1. 계약금 8,414만 원과 30일 뒤 잔금 7억 5,724만 원, LTV 40% 기준 필요 현금 "
+        "5억 2,153만 원과 등기 지연 시 최악의 경우.",
+    "ai-margin-memory-20261203":
+        "엔비디아 4분기 마진 71~72% vs 마이크론 87%, 세일즈포스 -10.9%. AI 이익이 반도체·메모리 안에서 "
+        "어디로 옮겨가는지 가이던스와 공시로 계산.",
+    "hdelectric-267260-3q26":
+        "BAAJA 법안으로 하루 20% 오른 HD현대일렉트릭. 수주잔고 88억 달러 뒤의 북미 신규 수주 -40.9%, "
+        "AI 데이터센터 매출 비중 5~10%, 5개년 재무와 2027년 시나리오.",
+    "year-end-preview-2026":
+        "12월 18일 마감인 2026년 귀속 연말정산 미리보기. 공제 요건은 12월 31일 기준, 남은 2주에 숫자를 바꾸는 "
+        "네 개 스위치와 2026년에 달라진 공제 세 가지.",
+    "us-stock-tax-dec30-2026":
+        "미국주식 양도소득세는 T+1 결제 기준이라 12월 30일이 실질 마지노선. 250만 원 공제, 22% 세율, "
+        "손익통산, 재매수 함정까지 숫자로 정리.",
+    "ria-2026-12-31":
+        "RIA 2026년 12월 31일 종료. 5,000만 원 한도 50% 공제, 2025년 12월 23일 이전 매수분 요건, "
+        "결제일 기준과 RIA 밖 재매수 시 공제율 축소.",
+    "notice-2026":
+        "사이트의 네 갈래(GLOBAL MACRO·AI/SEMICON·종목분석·MONEY·LIFE)와 읽는 순서를 3분으로 정리한 안내 글.",
+    "year-end-tax-2026":
+        "연금저축 600만 + IRP 300만 원, 12월 31일 밤 이체가 해를 넘기는 지점. 30대 직장인이 놓치는 "
+        "절세 네 지점과 계산식.",
+    "us-treasury-5pct-semiconductor":
+        "10년물 5.05%, WTI +4.87%, 필라델피아 반도체 +4.71%가 같은 날 나온 이유. 모순처럼 보인 하루를 "
+        "텀 프리미엄 하나로 연결.",
+}
+
+
+def _llms_line(p):
+    """글 한 줄 설명. LLMS_LINES에 없으면 dek 첫 문장."""
+    line = LLMS_LINES.get(p["slug"])
+    if line:
+        return line
+    first = re.split(r"(?<=[.!?])\s", p["dek"].strip())[0]
+    return first or p["dek"].strip()
+
+
+def _md_text(s):
+    """마크다운 링크 텍스트로 쓸 수 있게 대괄호를 없앤다."""
+    return re.sub(r"[\[\]]", "", s).strip()
+
+
+def build_llms():
+    """llms.txt: AI 검색엔진용 사이트 요약 + 전체 글 목록 + 피드/사이트맵 포인터."""
+    today = datetime.now(KST).strftime("%Y-%m-%d")
+    out = [
+        f"# {SITE}",
+        "",
+        "> 글로벌 매크로·AI 반도체 공급망·자산관리를 숫자로 남기는 한국어 개인 리서치 아카이브입니다. "
+        "매일 시장 지표와 공시를 읽고 결론을 한 줄로 정리합니다.",
+        "> A Korean-language research archive on global macro, AI and semiconductor supply chains, "
+        "and personal finance. Personal research notes, not investment advice.",
+        "",
+        f"- 사이트: {BASE}/",
+        "- 언어: 한국어 (ko-KR)",
+        f"- 최근 발행: {POSTS[0]['date'][:10]} · 이 파일 갱신: {today}",
+        f"- 운영: 개인이 쓰는 학습·리서치 기록. 특정 종목의 매수·매도 권유가 아니고, 수치는 작성 시점 기준입니다.",
+        "",
+        "## Core Research Posts",
+        "",
+        "최신 글이 위에 옵니다. 각 링크는 본문·표·차트·FAQ가 있는 단일 글 페이지입니다.",
+        "",
+    ]
+    for p in POSTS:
+        out.append(f"- [{_md_text(p['title'])}]({BASE}/posts/{p['slug']}/): {_llms_line(p)}")
+    out += ["", "## Sections", ""]
+    for key, name, desc, long in CATEGORIES:
+        out.append(f"- [{name}]({BASE}/category/{key}/): {desc}. {long}")
+    out += [
+        "",
+        "## Feeds & Sitemaps",
+        "",
+        f"- [RSS 2.0 전체 피드]({BASE}/rss.xml): 모든 글 본문(content:encoded) 포함",
+        f"- [Atom 피드]({BASE}/feed.xml): 같은 내용의 Atom 형식",
+        f"- [사이트맵]({BASE}/sitemap.xml): 전체 URL·lastmod·changefreq·priority와 이미지",
+        f"- [robots.txt]({BASE}/robots.txt): GPTBot·OAI-SearchBot·ChatGPT-User·ClaudeBot·PerplexityBot·"
+        "Google-Extended 등 검색·AI 크롤러 전면 허용",
+        "",
+        "## Optional",
+        "",
+        f"- [사이트 소개]({BASE}/about/): 무엇을 어떤 순서로 쓰는지, 제휴 고지와 정정 원칙",
+        f"- [Toolkit]({BASE}/toolkit/): 리서치에 쓰는 도구와 템플릿",
+        f"- [English toolkit]({BASE}/en/toolkit/): English landing page",
+        "",
+    ]
+    return "\n".join(out)
+
+
 # ------------------------------------------------------------------ sitemap etc
 def build_sitemap():
     today = datetime.now(KST).strftime("%Y-%m-%d")
@@ -1414,6 +1535,7 @@ def main():
         write(f"category/{key}/index.html", build_category(key))
     write("sitemap.xml", build_sitemap())
     write("robots.txt", build_robots())
+    write("llms.txt", build_llms())
     write("feed.xml", build_feed())
     write("rss.xml", build_rss())
     write(f"{INDEXNOW_KEY}.txt", INDEXNOW_KEY)
