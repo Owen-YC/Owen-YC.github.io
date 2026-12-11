@@ -11,10 +11,212 @@
     <copyright>© 2026 Owen Research</copyright>
     <managingEditor>owen@owen-yc.github.io (Owen)</managingEditor>
     <webMaster>owen@owen-yc.github.io (Owen)</webMaster>
-    <lastBuildDate>Fri, 11 Dec 2026 10:40:00 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 15:40:00 +0900</lastBuildDate>
     <generator>Owen Research build.py</generator>
     <ttl>120</ttl>
     <atom:link href="https://owen-yc.github.io/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>SK하이닉스 83조 벌고도 -8%, 다음 주 20조 방파제가 사라집니다</title>
+      <link>https://owen-yc.github.io/posts/sk-hynix-000660-buyback-20261211/</link>
+      <guid isPermaLink="true">https://owen-yc.github.io/posts/sk-hynix-000660-buyback-20261211/</guid>
+      <pubDate>Fri, 11 Dec 2026 15:40:00 +0900</pubDate>
+      <dc:creator>Owen</dc:creator>
+      <category>애널리스트 종목분석</category>
+      <category>SK하이닉스</category>
+      <category>000660</category>
+      <category>자사주매입</category>
+      <category>자사주소각</category>
+      <category>HBM4</category>
+      <category>엔스케일</category>
+      <category>장기공급계약</category>
+      <category>영업이익률</category>
+      <category>반도체수출</category>
+      <category>수급</category>
+      <description>2026년 3분기 SK하이닉스 영업이익은 83조 3,338억 원, 영업이익률 80%로 사상 최대입니다. 그런데 12월 11일 주가는 1,165,000원으로 8.12% 빠졌습니다. 10월 29일 시작한 자사주 1,492만 주(20조 80억 원)는 12월 10일까지 89.5%가 소진돼 잔여가 157만 주뿐입니다. 이 기간 외국인이 판 2조 8,640억 원을 기타법인 5조 2,750억 원이 받아냈습니다. 다음 주에 그 손이 사라질 때 남는 것을 공시로 계산했습니다.</description>
+      <content:encoded><![CDATA[<blockquote style="margin:8px 0 22px 0;padding:18px 22px;background:#f8fafc;border-left:4px solid #0f172a;border-radius:0 12px 12px 0">
+<p style="margin:0;line-height:1.85;color:#334155;font-weight:600">❝ 2026년 3분기 SK하이닉스 영업이익은 83조 3,338억 원, 영업이익률 80%입니다. 그런데 12월 11일 이 회사 주가는 8% 넘게 빠졌습니다. 그리고 다음 주, 주가를 받쳐온 20조 원짜리 손이 사라집니다. ❞</p>
+</blockquote>
+<p style="margin:0 0 18px 0;line-height:1.85">실적이 나빠서 빠진 장이 아닙니다. 12월 1~10일 반도체 수출은 181억 달러로 역대 최대였습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">그래서 이 글은 주가가 왜 빠졌는지보다, 다음 주에 무엇이 사라지는지를 봅니다.</p>
+<div class="keybox" style="background:#f7f9fc;border:1px solid #e3e8ef;border-radius:14px;padding:20px 22px;margin:26px 0">
+<p style="font-weight:800;margin:0 0 10px;color:#0f172a">30초 핵심 결론</p>
+<ul style="margin:0;padding-left:18px;line-height:1.95">
+<li>12월 11일 SK하이닉스는 1,163,000원까지 밀린 뒤 1,165,000원으로 마쳤습니다. 하루에 8.12% 빠졌고, 코스피에는 개장 7분 만에 매도 사이드카가 걸렸습니다.</li>
+<li>1,165,000원은 52주 최고였던 3,002,000원에서 61% 내려온 자리입니다. 그런데 3분기 영업이익은 사상 최대였습니다.</li>
+<li>원인은 실적이 아니라 미국입니다. 엔스케일이 앤트로픽용 데이터센터 공사를 중단했고, 엔비디아가 5.46% 빠지며 필라델피아 반도체지수가 4.69% 내렸습니다.</li>
+<li>3분기 영업이익 83조 3,338억 원은 사상 최대입니다. 그런데 2분기 순이익 93조 9,226억 원 중 63조 2,700억 원은 키옥시아 평가·처분이익입니다.</li>
+<li>10월 29일 시작한 자사주 1,492만 주(20조 80억 원)는 12월 10일까지 89.5%가 소진됐습니다. 잔여 157만 주, 하루 70만 주 속도면 다음 주 초에 끝납니다.</li>
+<li>이 기간 외국인은 2조 8,640억 원을 팔았고 자사주로 분류되는 기타법인이 5조 2,750억 원을 샀습니다. 그 매수 주체가 사라지는 구간이 다음 주입니다.</li>
+</ul>
+</div>
+<p style="margin:0 0 18px 0;line-height:1.85">기준일은 2026년 12월 11일 종가이고, 시세는 네이버금융과 KRX 투자자별 집계입니다. 재무 수치는 3분기 실적발표와 DART 공시, 자사주 수치는 10월 28일 취득 결정 공시와 12월 10일 처분 결정 공시를 봤습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">이 글은 공시와 시장 데이터를 정리한 리서치 노트이고 매수나 매도 추천이 아닙니다. 시나리오의 목표 주가는 제가 세운 가정으로 계산한 값이라 실제와 다를 수 있습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.7;font-size:13px;color:#8a8a8a">이 글에는 제휴 링크가 포함되어 있고, 링크를 통한 결제 시 일정액의 수수료를 제공받습니다. 이용 가격은 달라지지 않습니다.</p>
+<figure style="margin:0 0 10px 0"><img src="https://owen-yc.github.io/assets/images/01_thumb-skhynix-20261211.png" alt="SK하이닉스 3분기 영업이익 83조 3,338억, 자사주 매입 89.5% 소진, 주가 -7% 리서치 카드" loading="lazy" width="1080" style="width:100%;height:auto"><figcaption style="font-size:13px;color:#8a8a8a;line-height:1.6;margin-top:2px">영업이익 83조 원을 낸 회사의 주가가 12월 11일 8% 빠졌습니다. 남은 변수는 실적이 아니라 수급입니다 (자료: DART·네이버금융)</figcaption></figure>
+
+<h2 id="sec-1" style="margin:46px 0 18px 0">1. 83조 번 회사가 왜 -8% 빠졌을까요?</h2>
+<p style="margin:0 0 18px 0;line-height:1.85">12월 11일 아침 뉴욕에서 일이 났습니다. 영국 네오클라우드 업체 엔스케일이 미국 웨스트버지니아의 모나크 데이터센터 공사를 일시 중단한다고 밝혔습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">이 부지는 앤트로픽에 6년간 450억 달러어치 컴퓨팅을 공급하는 계약의 핵심입니다. 부지 면적은 9.1㎢로 서울 중구와 비슷하고, 최대 8기가와트까지 키울 수 있는 곳입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">이유는 자금입니다. 엔스케일은 엔비디아와의 신용보증 협상이 길어지면서 기업공개도 미뤘고, 16억 5,000만 달러짜리 애니스케일 인수도 접었습니다. 파이낸셜타임스는 부지 매각까지 검토한다고 전했습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">시장이 읽은 문장은 이겁니다. 주문이 없어서 공사를 멈춘 게 아니라, 돈이 없어서 멈췄다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">엔비디아는 이미 분기보고서에 같은 위험을 적어뒀습니다. 일부 클라우드 협력사의 자금 조달과 부지·전력 확보가 지연되면 데이터센터 구축이 밀리고, 그게 매출 성장에 부담이 될 수 있다는 문장입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">여기에 금리가 겹쳤습니다. 미국 11월 소비자물가는 전년 대비 3.7%로 예상에 맞았지만, 내년 1월 0.25%포인트 인상 확률은 74.1%에서 80.4%로 올라갔습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85"><span style="background:#fff8b2">데이터센터는 빚으로 짓는 건물입니다.</span> 금리가 오르면 공사비 조달이 먼저 막히고, 그다음이 GPU와 메모리 주문입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">블룸버그는 네오클라우드 업체의 2027~2030년 설비투자 전망을 1조 2,700억 달러에서 7,548억 달러로 40% 깎았습니다. 이 숫자가 메모리 주문서에 닿는 데는 시간이 걸리지만, 주가는 먼저 반응합니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">그래서 12월 11일 코스피는 개장 7분 만에 매도 사이드카가 걸렸습니다. 올해 35번째입니다. 오전 11시 20분 코스피는 5,119.64로 4.34% 내려 있었고, 종가는 5,064.31로 5.36% 빠졌습니다.</p>
+<figure style="margin:0 0 10px 0"><img src="https://owen-yc.github.io/assets/images/02_naver-quote-skhynix-20261211.png" alt="네이버금융 SK하이닉스 시세 화면. 전일 1,268,000원에서 7%대 하락" loading="lazy" width="768" style="width:100%;height:auto"><figcaption style="font-size:13px;color:#8a8a8a;line-height:1.6;margin-top:2px">전일 종가 1,268,000원에서 하루 만에 120만 원선이 무너졌습니다. 시가 1,189,000원, 저가 1,163,000원, 종가 1,165,000원 (자료: 네이버금융)</figcaption></figure>
+<p style="margin:0 0 18px 0;line-height:1.85">1,165,000원은 이 회사가 2026년에 찍은 52주 최고 3,002,000원과 비교하면 61% 낮은 자리입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">수급은 더 나쁩니다. 외국인은 12월 11일에도 순매도였고, 12월 3일부터 10일까지 여섯 거래일 동안 2조 8,640억 원을 팔았습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">개인도 같은 기간 1조 6,525억 원을 팔았습니다. 두 주체가 판 4조 5,000억 원 가까운 물량을 받은 쪽은 기타법인, 즉 자사주 매입입니다. 5조 2,750억 원입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">정리하면 이렇습니다. 12월 11일의 하락은 미국 AI 자금난이 방아쇠였고, 국내 수급은 이미 자사주 한 곳에 기대고 있었습니다.</p>
+
+<figure style="margin:26px 0 10px 0"><div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px"><iframe src="https://www.youtube.com/embed/mg4RqjXxWAs" title="코스피, 장중 매도 사이드카...반도체주 급락세 / YTN" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0" allowfullscreen loading="lazy"></iframe></div><figcaption style="font-size:13px;color:#8a8a8a;line-height:1.6;margin-top:6px">12월 11일 장 초반 사이드카와 반도체주 급락, 그리고 자사주 매입 막바지 이야기 (자료: YTN)</figcaption></figure>
+
+<h2 id="sec-2" style="margin:46px 0 18px 0">2. 5년 전 44조 매출이 364조가 됐습니다</h2>
+<p style="margin:0 0 18px 0;line-height:1.85">2022년 SK하이닉스 매출은 44조 6,215억 원, 영업이익은 6조 8,094억 원이었습니다. 영업이익률 15.3%입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">2023년에는 매출 32조 7,657억 원에 영업손실 7조 7,303억 원을 냈습니다. 그해 잉여현금흐름은 마이너스 4조 469억 원입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">바닥에서도 설비투자를 멈추지 않았기 때문입니다. 2023년 유형자산 취득이 8조 3,251억 원인데 영업활동현금흐름은 4조 2,781억 원이었습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">그 투자가 2025년에 값을 냈습니다. 매출 97조 1,466억 원, 영업이익 47조 2,063억 원, 영업이익률 48.6%입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">2026년은 이 회사의 역사에 없던 구간입니다. 3분기까지 매출 236조 5,105억 원, 영업이익 181조 4,867억 원입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">증권가 컨센서스는 올해 매출 364조 2,360억 원, 영업이익 284조 7,750억 원을 봅니다. 영업이익률 78.2%입니다.</p>
+<figure style="margin:0 0 10px 0"><img src="https://owen-yc.github.io/assets/images/03_table-5y-skhynix-20261211.png" alt="SK하이닉스 5개년 재무 표. 매출 44.6조에서 364.2조, 영업이익 6.8조에서 284.8조, 영업이익률 15.3%에서 78.2%, 영업활동현금흐름과 FCF" loading="lazy" width="1200" style="width:100%;height:auto"><figcaption style="font-size:13px;color:#8a8a8a;line-height:1.6;margin-top:2px">2023년 마이너스였던 잉여현금흐름이 2025년 25조 8,542억 원이 됐습니다. 2026년은 3분기까지 숫자입니다 (자료: DART 사업보고서·분기보고서·증권가 컨센서스)</figcaption></figure>
+<p style="margin:0 0 18px 0;line-height:1.85">표에서 한 줄만 따로 보겠습니다. 2026년 영업활동현금흐름입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">1분기 26조 4,300억 원, 2분기 65조 7,100억 원을 벌었습니다. 두 분기 합이 92조 원이 넘습니다. 2025년 한 해 동안 번 현금 53조 3,731억 원의 두 배에 가까운 속도입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">3분기 말 현금성 자산은 114조 5,000억 원, 차입금은 15조 8,000억 원입니다. 순현금 98조 7,000억 원입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">부채비율도 2023년 87.5%에서 2025년 45.9%로 내려왔습니다. 재무구조만 보면 지금이 이 회사의 가장 좋은 상태입니다.</p>
+
+<h2 id="sec-3" style="margin:46px 0 18px 0">3. 2029년 물량까지 팔렸다는데, 진짜일까요?</h2>
+<p style="margin:0 0 18px 0;line-height:1.85">3분기 실적발표에서 회사가 말한 숫자는 두 개입니다. 14개 주요 고객과 장기공급계약(LTA)을 맺었고, 2027~2028년 생산능력의 50% 이상이 계약으로 잡혀 있습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">여기에 이미 협의 중인 수요를 더하면 2029년까지 3년치 D램과 HBM은 사실상 완판이라는 게 회사 설명입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">이 계약의 성격이 중요합니다. 회사는 "고객과 합의한 가격 범위 안에서 시장 상황을 반영하는 방식"이라고 표현했습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85"><span style="background:#fff8b2">가격이 완전히 고정된 계약이 아니라 상한과 하한이 있는 계약</span>이라는 뜻입니다. 현물가격이 폭등해도 계약분은 덜 받고, 폭락해도 덜 깎입니다.</p>
+<figure style="margin:0 0 10px 0"><img src="https://owen-yc.github.io/assets/images/04_newsroom-3q26-skhynix-20261211.png" alt="SK하이닉스 뉴스룸 2026년 3분기 경영실적 발표 보도자료. 매출 104조 6,155억 원, 영업이익 83조 3,338억 원, 2027~2028년 생산능력의 50% 이상 장기공급계약 확보" loading="lazy" width="1200" style="width:100%;height:auto"><figcaption style="font-size:13px;color:#8a8a8a;line-height:1.6;margin-top:2px">보도자료 네 번째 줄이 이 글의 출발점입니다. 2027~2028년 생산능력의 50% 이상이 장기공급계약으로 잡혀 있습니다 (자료: SK하이닉스 뉴스룸)</figcaption></figure>
+<p style="margin:0 0 18px 0;line-height:1.85">수출 통계도 같은 방향입니다. 관세청이 12월 11일 발표한 12월 1~10일 수출입 현황을 보면 반도체 수출이 181억 2,300만 달러로 전년 대비 243.8% 늘었습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">전체 수출에서 반도체가 차지하는 비중은 48.1%입니다. 1년 전보다 22.4%포인트 오른 값입니다. 같은 기간 전체 수출은 377억 달러로 83.4% 늘었고, 무역수지는 111억 달러 흑자입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">여기서 조심할 게 있습니다. 반도체 수출에는 삼성전자와 시스템 반도체가 함께 들어갑니다. SK하이닉스 단독 지표가 아니라 업황 지표로 읽어야 합니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">그래도 방향은 분명합니다. 12월 첫 열흘 동안 메모리 가격이 꺾였다는 신호는 이 숫자에 없습니다.</p>
+
+<h2 id="sec-4" style="margin:46px 0 18px 0">4. 영업이익률 80%는 세계에서 몇 등일까요?</h2>
+<p style="margin:0 0 18px 0;line-height:1.85">3분기 영업이익률을 같은 분기 기준으로 나란히 놓으면 이렇습니다. 삼성전자 55.1%, TSMC 58.7%, SK하이닉스 79.7%, 마이크론 80.7%입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">메모리 두 회사가 파운드리와 종합 반도체 회사를 20%포인트 이상 앞섭니다. 이번 사이클이 HBM과 범용 D램 가격에서 나온 이익이라는 뜻입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">점유율은 반대 방향으로 움직이고 있습니다. 카운터포인트리서치 기준 3분기 HBM 매출 점유율은 SK하이닉스 44%, 삼성전자 35%, 마이크론 21%입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">2분기 50%에서 내려온 숫자입니다. 삼성전자는 같은 기간 33%에서 35%로 올라왔고, HBM4 출하가 본격화되면 더 올라갈 것으로 봅니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">트렌드포스 전망을 인용한 모건스탠리 보고서는 2027년 삼성전자 39%, SK하이닉스 37%를 봅니다. 1등이 바뀔 수 있다는 전망이 처음 나온 것도 이번 사이클입니다.</p>
+<figure style="margin:0 0 10px 0"><img src="https://owen-yc.github.io/assets/images/05_table-peers-skhynix-20261211.png" alt="경쟁사 4사 비교 표. 3분기 영업이익률 SK하이닉스 79.7%, 마이크론 80.7%, TSMC 58.7%, 삼성전자 55.1%, HBM 점유율과 밸류에이션" loading="lazy" width="1200" style="width:100%;height:auto"><figcaption style="font-size:13px;color:#8a8a8a;line-height:1.6;margin-top:2px">영업이익률은 1등인데 HBM 점유율은 내려오고 있습니다. 이 두 줄이 같이 움직이는지가 2027년의 관전 포인트입니다 (자료: 각사 실적발표·카운터포인트리서치·트렌드포스·네이버금융)</figcaption></figure>
+<p style="margin:0 0 18px 0;line-height:1.85">밸류에이션은 이렇게 나옵니다. SK하이닉스 2026년 예상 실적 기준 주가수익비율(PER) 3.3배, 주가순자산비율(PBR) 2.7배입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">삼성전자는 추정 PER 4.1배에 PBR 2.0배, 마이크론은 PER 4.1배에 PBR 5.8배, TSMC는 PER 15.6배에 PBR 7.2배 수준입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">메모리 두 회사의 PER이 4배 안팎인 것은 싸서가 아닙니다. 시장이 2027년 이익을 정점으로 보고 있기 때문입니다. 이익이 꺾이면 PER은 자동으로 올라갑니다.</p>
+
+<h2 id="sec-5" style="margin:46px 0 18px 0">5. 병목은 어디에 남아 있을까요?</h2>
+<p style="margin:0 0 18px 0;line-height:1.85">메모리는 만드는 것보다 쌓는 게 어렵습니다. HBM은 D램 다이를 8단이나 12단으로 쌓고, 그 사이를 관통전극(TSV)으로 연결합니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">층이 올라갈수록 수율이 떨어지고, 수율이 떨어지면 같은 웨이퍼에서 나오는 정상품이 줄어듭니다. 그래서 HBM 증설은 D램 증설보다 시간이 오래 걸립니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">지금 회사가 준비하는 것도 이 병목입니다. 10나노급 6세대(1c) 공정 비중을 올리고, HBM 전용 라인인 M15X를 연말까지 최대치로 끌어올립니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">그 결과 4분기에는 HBM4가 출하량과 매출 모두에서 HBM3E를 넘어섭니다. 세대 전환기에는 출하량이 잠깐 줄어드는 구간이 생기는데, 3분기가 그 구간이었습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">내년에는 용인 1기 팹이 본격 가동에 들어갑니다. 회사는 투자 규모가 올해보다 크게 늘어난다고 했습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">여기가 함정입니다. 설비투자가 늘면 2028년 이후 공급이 늘고, 공급이 늘면 가격이 내려갑니다. 지금의 80% 마진을 만든 것과 같은 기계가 2028년에는 마진을 깎는 쪽으로 작동합니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">유안타증권은 신규 생산시설이 가동된 뒤 생산량을 늘리는 데 시간이 걸려서 유의미한 공급 증가는 2029년 이후에나 나타난다고 봅니다. 계약 비중 60%대도 가격 충격을 완충합니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">한쪽은 2029년, 다른 쪽은 2028년을 말합니다. 이 1년 차이가 지금 목표주가를 105만 원부터 380만 원까지 벌려놓은 이유입니다.</p>
+
+<h2 id="sec-6" style="margin:46px 0 18px 0">6. 그런데 다음 주에 무엇이 사라질까요?</h2>
+<p style="margin:0 0 18px 0;line-height:1.85">여기부터가 이 글의 핵심입니다. 10월 28일 SK하이닉스 이사회는 자사주 1,492만 주, 20조 7,720억 원어치를 장내에서 사기로 결의했습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">기간은 10월 29일부터 2027년 1월 28일까지입니다. 그런데 정부가 11월 24일부터 자사주 1일 취득 한도를 풀었고, 회사는 11월 30일부터 하루 매입 물량을 35만 주에서 70만 주로 두 배 늘렸습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">그 결과 예정보다 한 달 반 빨리 끝납니다. 12월 9일까지 1,265만 주(84.79%)를 샀고, 12월 10일 70만 주를 더해 누적 1,335만 주가 됐습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85"><span style="background:#fff8b2">신고 물량의 89.5%, 남은 것은 157만 주입니다.</span> 하루 70만 주씩이면 이틀하고 조금 더, 12월 15일 전후로 끝납니다.</p>
+<figure style="margin:0 0 10px 0"><img src="https://owen-yc.github.io/assets/images/06_chart-buyback-skhynix-20261211.png" alt="SK하이닉스 자사주 매입 진행 차트. 10월 28일 신고 1,492만 주 중 12월 10일 89.5% 소진, 잔여 157만 주, 12월 15일 전후 종료 예상" loading="lazy" width="1200" style="width:100%;height:auto"><figcaption style="font-size:13px;color:#8a8a8a;line-height:1.6;margin-top:2px">신고는 2027년 1월 28일까지였지만 하루 물량을 두 배로 늘리면서 두 달 당겨졌습니다 (자료: DART 취득 결정 공시·한국거래소 집계)</figcaption></figure>
+<p style="margin:0 0 18px 0;line-height:1.85">공시 원문도 확인했습니다. 10월 28일 이사회는 취득예정 14,920,000주, 취득예정금액 20조 7,720억 원, 목적은 주주가치 제고와 임직원 주식보상으로 적었습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">약 10조 원은 주주가치 제고, 나머지 약 10조 원은 임직원 보상용입니다. 1일 매수 한도는 신고 물량의 10%인 1,492,000주였고, 취득 전 보유분은 25,318,968주(3.47%)였습니다.</p>
+<figure style="margin:0 0 10px 0"><img src="https://owen-yc.github.io/assets/images/07_dart-buyback-skhynix-20261211.png" alt="DART SK하이닉스 주요사항보고서 자기주식 취득 결정. 취득예정주식 14,920,000주, 취득예정금액 20,007,720,000,000원, 취득예상기간 2026년 10월 29일부터 2027년 1월 28일" loading="lazy" width="1200" style="width:100%;height:auto"><figcaption style="font-size:13px;color:#8a8a8a;line-height:1.6;margin-top:2px">2026년 10월 28일 접수 공시입니다. 사외이사 6명 전원이 참석해 결의했습니다 (자료: DART)</figcaption></figure>
+<p style="margin:0 0 18px 0;line-height:1.85">문제는 이 매수세가 시장 전체에서 얼마나 컸는지입니다. 11월 24일부터 12월 8일까지 코스피와 코스닥 상장사의 자사주 매입은 8조 6,406억 원이었습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">그중 SK하이닉스가 7조 8,005억 원, 90.28%입니다. 나머지 전 상장사를 다 합쳐도 8,401억 원, 하루 평균 764억 원입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">그러니 12월 초 코스피가 버틴 것은 정책 효과가 아니라 한 종목의 매수였습니다. 그 매수가 다음 주에 멈춥니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">과거에 같은 일이 있었습니다. 8월 24일부터 10월 6일까지 삼성전자와 SK하이닉스가 함께 자사주를 샀을 때, 외국인은 두 종목을 26조 6,000억 원 순매도했습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">그 기간 두 회사의 자사주 매입은 46조 5,000억 원으로 외국인 매도의 1.7배였고, 코스피는 0.4% 올랐습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">삼성전자가 10월 6일 매입을 끝낸 뒤 10월 7일부터 21일까지, SK하이닉스만 사던 열흘 동안 일평균 매입액은 1조 6,000억 원에서 6,000억 원대로 줄었습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">그 열흘 동안 코스피는 17.4% 빠졌고, 자사주 매입액은 외국인 순매도액의 60%에 그쳤습니다. 2028년 공급 우려가 아니라, 숫자 하나가 빠진 것만으로 일어난 일입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">여기에 하나 더 붙습니다. 12월 10일 공시를 보면 올해 회사가 산 자사주는 34,943,272주이고, 소각한 주식은 38,993,272주입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">12월 9일 기준 남은 자사주는 12,872,637주, 발행주식의 1.8%입니다. 8월에 발표한 40조 원어치를 이미 소각했고, 이번 20조 원 중 10조 원어치도 소각 예정입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">소각은 나쁜 일이 아닙니다. 유통 주식 수가 줄어 주당 가치가 올라갑니다. 다만 <strong>소각은 하루하루 주가를 받쳐주는 매수가 아니라는 점</strong>이 수급과 회계의 차이입니다.</p>
+
+<h2 id="sec-7" style="margin:46px 0 18px 0">7. 순이익 93조는 정말 벌어들인 돈일까요?</h2>
+<p style="margin:0 0 18px 0;line-height:1.85">2분기 숫자부터 보겠습니다. 매출 79조 3,187억 원, 영업이익 60조 5,426억 원인데 순이익이 93조 9,226억 원입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">매출보다 순이익이 큰 재무제표입니다. 이유는 영업이익 아래에 있습니다. 2분기 영업외손익이 62조 1,700억 원이었습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">그중 투자자산 관련 이익이 63조 2,700억 원입니다. 2018년 3조 9,160억 원을 넣었던 키옥시아 투자에서 나온 평가·처분이익입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">이익의 성격이 다릅니다. 영업이익 60조 원은 다음 분기에도 반복될 수 있는 돈이고, 영업외이익 62조 원은 한 번뿐인 사건입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">그중 50조 원 안팎은 현금이 들어오지 않은 장부상 평가이익으로 추정됩니다. 세전이익 122조 7,080억 원에 법인세 28조 7,860억 원이 붙은 구조입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">3분기에는 반대로 갔습니다. 영업이익이 38% 늘었는데 순이익은 39조 7,756억 원으로 58% 줄었습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85"><span style="background:#fff8b2">같은 회사가 두 분기 연속 60조 원이 넘는 영업이익을 냈는데 순이익은 93조 원과 39조 원으로 갈렸습니다.</span> 그 차이를 만든 것은 본업이 아닙니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">그래서 지금의 PER 3.3배를 그대로 믿으면 안 됩니다. 컨센서스 순이익 254조 9,949억 원에는 이 일회성이 섞여 있습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">본업만 보려면 영업이익 284조 7,750억 원에 배수를 붙여야 합니다. 시가총액 823조 4,209억 원을 영업이익으로 나누면 2.9배, 여기에 세금과 이자까지 감안하면 조금 더 높아집니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">어느 쪽으로 계산해도 싼 값입니다. 다만 싼 값의 이유가 2028년 이후의 이익 감소라는 점은 계산이 아니라 판단의 영역입니다.</p>
+
+<h2 id="sec-8" style="margin:46px 0 18px 0">8. 2027~2028년, 세 가지 시나리오</h2>
+<p style="margin:0 0 18px 0;line-height:1.85">먼저 컨센서스부터 정리하겠습니다. 2027년 영업이익 전망은 460조 원, 2028년은 기관별로 533조 원에서 611조 원 사이입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">목표주가는 같은 종목에 105만 원부터 380만 원까지 있습니다. 컨센서스는 292만 9,091원으로 11월 말 기준입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">제 시나리오는 이렇게 잡았습니다. 2028년 영업이익과 이익 지속성을 두 축으로 놓고, 발행주식 710만 주 기준으로 계산했습니다.</p>
+<figure style="margin:0 0 10px 0"><img src="https://owen-yc.github.io/assets/images/08_table-scenario-skhynix-20261211.png" alt="SK하이닉스 2028년 시나리오 표. 낙관 198만 6,000원, 기본 157만 6,000원, 비관 65만 1,000원, 가중 144만 7,000원" loading="lazy" width="1200" style="width:100%;height:auto"><figcaption style="font-size:13px;color:#8a8a8a;line-height:1.6;margin-top:2px">낙관은 계약이 2029년까지 버티는 경우, 비관은 2028년 가격 정상화가 먼저 오는 경우입니다 (자료: 자체 계산)</figcaption></figure>
+<p style="margin:0 0 18px 0;line-height:1.85">낙관은 2028년 영업이익 611조 원, 순이익 470조 원, 주당순이익 662,000원에 PER 3배를 줬습니다. <strong>목표 1,986,000원</strong>입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">기본은 2028년 영업이익 533조 원, 순이익 400조 원, 주당순이익 563,000원에 PER 2.8배입니다. <strong>목표 1,576,000원</strong>입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">비관은 2028년 D램 가격이 전년 대비 20% 내리고 영업이익률이 50%로 내려앉는 경우입니다. 영업이익 280조 원, 주당순이익 296,000원, PER 2.2배로 <strong>목표 651,000원</strong>입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">25 대 50 대 25로 가중하면 1,447,000원입니다. 12월 11일 종가보다 24% 높은 값이고, 컨센서스 292만 원보다는 51% 낮습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">제 계산이 컨센서스보다 낮은 이유는 하나입니다. 2029년 이후를 컨센서스처럼 80% 마진으로 두지 않았습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">모건스탠리는 2029~2035년 영업이익률 전망을 기존 평균 53%에서 28%로 낮췄습니다. 2027~2028년 HBM 마진도 78~80%에서 70%로 봤습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">번스타인은 낸드 가격이 6개월, D램 가격이 12개월 안에 정점을 찍고 2028년에 정상화된다고 봤습니다. 두 기관 모두 투자의견은 시장수익률 상회를 유지했습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">의견을 유지하면서 목표가만 깎는 보고서는 보통 "지금은 사도 되지만, 두고두고 사랑할 종목은 아니다"라는 뜻입니다.</p>
+
+<h2 id="sec-9" style="margin:46px 0 18px 0">9. 그래서 지금 무엇을 봐야 할까요?</h2>
+<p style="margin:0 0 18px 0;line-height:1.85">다음 주에 확인할 숫자는 세 개입니다. 첫째, 자사주 매입이 실제로 12월 15일 전후에 끝나는지입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">둘째, 외국인이 순매도에서 돌아서는지입니다. 20거래일 누적 2조 원대 매도가 줄지 늘지가 방향을 정합니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">셋째, 증안펀드입니다. 한지영 키움증권 연구원은 자사주 조기 소진이 증안펀드 집행의 중요도를 높이는 요인이라고 했습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">이 세 숫자는 모두 수급입니다. 실적은 1월 27일로 예상되는 4분기 발표까지 바뀌지 않습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">4분기에는 HBM4가 주력이 되고 1c 비중이 올라갑니다. 영업이익 컨센서스는 88조 원에서 105조 원 사이입니다. 3분기 83조 원보다 늘어나는 숫자입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">그 실적이 나와도 주가가 안 오르는 구간이 올 수 있습니다. 사이클 고점 부근에서는 실적과 주가가 반대로 움직이는 게 정상입니다.</p>
+<div style="margin:22px 0 10px 0;padding:18px 20px;background:#0f172a;border-radius:12px">
+<p style="margin:0 0 6px 0;color:#e2e8f0;font-size:14.5px;line-height:1.7">SK하이닉스와 메모리 3사, 환율까지 한 화면에서 보고 싶으시면</p>
+<p style="margin:0 0 10px 0"><a href="https://www.tradingview.com/?aff_id=1176684" target="_blank" rel="sponsored noopener" style="color:#7dd3fc;font-weight:800;text-decoration:underline">트레이딩뷰에서 000660 차트 열기</a></p>
+<p style="margin:0;font-size:12px;color:#94a3b8;line-height:1.7">이 포스팅은 제휴 활동의 일환으로, 링크를 통한 유료 결제 시 일정액의 수수료를 제공받습니다. 이용 가격은 달라지지 않습니다.</p>
+</div>
+<div style="margin:26px 0 10px 0;padding:18px 20px;background:#f8fafc;border:1px solid #e3e8ef;border-radius:12px">
+<p style="margin:0 0 8px 0;font-weight:800;color:#0f172a;font-size:15px">반도체 회사를 읽는 눈</p>
+<p style="margin:0 0 10px 0;line-height:1.8;color:#475569;font-size:14.5px">메모리 사이클이 어디서 꺾이는지, 밸류체인에서 누가 원가를 쥐는지 정리한 책입니다. 공시를 읽을 때 순서가 잡힙니다.</p>
+<p style="margin:0 0 10px 0;font-size:14.5px"><a href="https://link.coupang.com/a/jbbKnjwRBk" target="_blank" rel="sponsored noopener" style="color:#0b5cd5;font-weight:700;text-decoration:underline">반도체 밸류체인 투자 (쿠팡에서 보기)</a></p>
+<p style="margin:0;font-size:12.5px;color:#8a8a8a;line-height:1.7">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+</div>
+<h2 id="sec-10" style="margin:46px 0 18px 0">자주 나오는 질문 네 가지</h2>
+<p style="margin:0 0 10px 0;line-height:1.85"><strong>Q. 83조 원 벌었는데 왜 주가가 빠지나요?</strong></p>
+<p style="margin:0 0 18px 0;line-height:1.85">주가가 보는 것은 올해 이익이 아니라 2028년 이후의 이익입니다. 번스타인이 40.7%, 모건스탠리가 38% 목표가를 낮춘 것도 2028년 이후 이익 지속성을 낮게 봤기 때문입니다.</p>
+<p style="margin:0 0 10px 0;line-height:1.85"><strong>Q. 자사주 매입이 끝나면 주가는 어떻게 되나요?</strong></p>
+<p style="margin:0 0 18px 0;line-height:1.85">단기 수급은 나빠질 수 있습니다. 10월 7~21일처럼 매입 주체가 하나 줄면 지수가 밀린 사례가 있습니다. 다만 소각분 10조 원은 유통주식수를 줄여 주당 가치를 올리는 효과가 남습니다.</p>
+<p style="margin:0 0 10px 0;line-height:1.85"><strong>Q. PER 3.3배면 저평가 아닌가요?</strong></p>
+<p style="margin:0 0 18px 0;line-height:1.85">컨센서스 순이익에 키옥시아 평가이익이 섞여 있습니다. 본업으로만 보려면 영업이익 284조 원 기준으로 계산하세요. 그래도 낮지만, 낮은 배수는 이익 감소를 미리 반영한 값입니다.</p>
+<p style="margin:0 0 10px 0;line-height:1.85"><strong>Q. 목표주가가 왜 105만 원부터 380만 원까지 벌어졌나요?</strong></p>
+<p style="margin:0 0 18px 0;line-height:1.85">2028년 이후를 사이클 정점으로 보는지, 구조적 변화로 보는지의 차이입니다. 같은 2027년 이익을 놓고도 적정 배수를 다르게 붙이면 두 배 차이가 납니다.</p>
+<blockquote style="margin:34px 0 22px 0;padding:20px 22px;background:#f1f5f9;border-left:4px solid #0f172a;border-radius:0 12px 12px 0">
+<p style="margin:0 0 8px 0;font-weight:800;color:#0f172a">📌 오웬의 3초 판정</p>
+<p style="margin:0;line-height:1.85;color:#334155">다음 주에 바뀌는 것은 실적이 아니라 손입니다. 20조 원짜리 매수 벽이 빠지면 같은 실적에도 가격이 달라집니다. 다만 그 자리를 계약이 채우고 있다는 점은 이 회사가 과거 사이클과 다른 이유입니다.</p>
+</blockquote>
+<div style="margin:30px 0;padding:22px 24px;border:1px solid #e4e8ef;border-radius:16px;background:#ffffff">
+<p style="margin:0 0 6px 0;font-size:11px;font-weight:800;letter-spacing:.12em;color:#c2701a">QUANT TOOLKIT</p>
+<p style="margin:0 0 8px 0;font-size:19px;font-weight:800;color:#0f172a;line-height:1.35">그 숫자, 직접 돌려보셨나요</p>
+<p style="margin:0 0 14px 0;font-size:14.5px;color:#5b6779;line-height:1.7">이 글의 5개년 표와 시나리오를 내 가정으로 다시 계산해 보는 스타터 킷입니다. 백테스트 엔진과 함정 가이드 PDF, 설치 20분입니다.</p>
+<p style="margin:0 0 14px 0"><a href="https://owen-yc.github.io/toolkit/" style="display:inline-block;padding:12px 20px;border-radius:999px;background:#0f172a;color:#ffffff;font-size:14px;font-weight:800;text-decoration:none">툴킷 소개·목차 보기</a></p>
+<p style="margin:0 0 10px 0;font-size:14px;line-height:1.7"><a href="https://owenresearch.gumroad.com/l/ai-credit-checklist" style="color:#c2701a;font-weight:700;text-decoration:underline">무료 체크리스트 받기</a> · 종목을 볼 때 쓰는 다섯 줄짜리 점검표입니다.</p>
+<p style="margin:0;font-size:11.5px;color:#7b8798;line-height:1.6">투자 교육·연구 목적이며 특정 종목의 매수·매도를 권유하지 않습니다. 백테스트 결과는 미래 수익을 보장하지 않습니다.</p>
+</div>
+<p style="margin:0 0 18px 0;line-height:1.9;color:#334155">저는 이 글을 쓰면서 83조 원보다 157만 주를 더 오래 들여다봤습니다. 실적은 이미 공개됐고, 다음 주에 바뀌는 것은 남은 물량이기 때문입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.9;color:#334155">주가를 지탱하는 힘에는 두 종류가 있습니다. 사려는 사람과 사야 하는 사람입니다. 자사주는 후자에 가깝고, 장기공급계약은 전자에 가깝습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.9;color:#334155">다음 주에 후자가 빠지면 가격은 흔들립니다. 그때 전자가 얼마나 남아 있는지가 이 종목의 진짜 체력을 보여줄 겁니다.</p>
+<blockquote style="margin:22px 0;padding:18px 20px;background:#f8fafc;border:1px solid #e3e8ef;border-radius:12px">
+<p style="margin:0 0 10px 0;line-height:1.85;color:#3f3f46;font-weight:700">여러분이라면 어느 쪽입니까?</p>
+<p style="margin:0 0 6px 0;line-height:1.85;color:#3f3f46"><strong>1번</strong> 자사주 소진을 단기 눌림으로 보고 2027년 계약을 산다</p>
+<p style="margin:0 0 12px 0;line-height:1.85;color:#3f3f46"><strong>2번</strong> 2028년 정상화가 먼저라고 보고 다음 주 수급 공백을 피한다</p>
+<p style="margin:0;line-height:1.85;color:#3f3f46">댓글로 1번 또는 2번 남겨 주시면 제가 쓰는 자사주 소진 체크표를 답글로 정리해 드립니다.</p>
+</blockquote>
+<p style="margin:0 0 6px 0;line-height:1.85">도움이 되셨다면 <strong>공감(❤️)</strong> 한 번 부탁드립니다. 이런 계산은 공시가 바뀔 때마다 다시 합니다.</p>
+<p style="margin:0 0 22px 0;line-height:1.85">공시 원문을 직접 뜯어보는 종목 분석은 <strong>[+이웃추가]</strong> 해두시면 매일 놓치지 않고 받아보실 수 있습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.8;font-size:14.5px;color:#475569">함께 읽으면 좋은 글 · <a href="https://owen-yc.github.io/posts/samsung-electronics-modexus-20261210/" style="color:#0b5cd5;font-weight:700">삼성전자 3분기 영업이익 107조, 99%가 메모리 한 칸에서 나왔습니다</a> · <a href="https://owen-yc.github.io/posts/hanmi-semicon-20261209/" style="color:#0b5cd5;font-weight:700">한미반도체 영업이익 908억과 현금 335억</a></p>
+<p style="margin:0 0 18px 0;line-height:1.8;font-size:13px;color:#8a8a8a">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 링크를 통한 결제 시 이용 가격은 달라지지 않습니다.</p>
+]]></content:encoded>
+    </item>
     <item>
       <title>고향사랑기부 10만 원은 13만 원, 30만 원은 5만 원 손해입니다</title>
       <link>https://owen-yc.github.io/posts/gohyang-donation-card-25-20261211/</link>
