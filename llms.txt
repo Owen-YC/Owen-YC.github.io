@@ -62,3 +62,5 @@
 - [사이트 소개](https://owen-yc.github.io/about/): 무엇을 어떤 순서로 쓰는지, 제휴 고지와 정정 원칙
 - [Toolkit](https://owen-yc.github.io/toolkit/): 리서치에 쓰는 도구와 템플릿
 - [English toolkit](https://owen-yc.github.io/en/toolkit/): English landing page
+- [제휴·광고 안내](https://owen-yc.github.io/sponsor/): 브랜드 리서치 노트·자료 지면·제휴·단독 스폰서 게재 형식과 표기 원칙
+- [개인정보처리방침](https://owen-yc.github.io/privacy/): 쿠키·광고 고지와 맞춤 광고 거부 경로, 제휴 프로그램 목록

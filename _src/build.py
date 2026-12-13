@@ -21,7 +21,7 @@ from email.utils import format_datetime
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "output")
 BASE = "https://owen-yc.github.io"
-ASSET_V = "20261203b"
+ASSET_V = "20261213a"
 SITE = "Owen Research"
 AUTHOR = "Owen"
 AUTHOR_ROLE = "Global Macro · AI/Semicon Supply Chain · Wealth"
@@ -34,6 +34,46 @@ INDEXNOW_KEY = "owenyc20261203c4f19a7d8b2e6"
 TV_AFF = "https://www.tradingview.com/?aff_id=1176684"
 NAVER_BLOG = "https://blog.naver.com/cjfdl41"
 GITHUB_URL = "https://github.com/Owen-YC"
+X_URL = "https://x.com/Rsjeong333"
+
+# 수익화 링크 (2026-12-13 실측 HTTP 200 확인분만 사용한다. 없는 링크는 만들지 않는다.)
+GUMROAD_FREE = "https://owenresearch.gumroad.com/l/ai-credit-checklist"      # 무료 · $0+
+GUMROAD_KIT = "https://owenresearch.gumroad.com/l/backtest-toolkit"          # $39 Complete
+GUMROAD_KIT_EARLY = "https://owenresearch.gumroad.com/l/backtest-toolkit-early"  # $29 Early Bird
+COUPANG_SEMI = "https://link.coupang.com/a/jbbKnjwRBk"                        # 반도체 밸류체인 투자
+DBDB_MOVE = "https://dbdbdeep.com/ma/link.php?lncd=S00280362TC06113258G"      # 모두이사 CPA 18,000원
+
+# 카테고리별 제휴 분기. 그 카테고리에 실제로 맞는 링크만 둔다(money-life는 제휴 없음).
+CAT_PARTNER = {
+    "global-macro": dict(
+        kind="차트 도구 · 제휴",
+        text="글에서 쓴 금리와 유가, 반도체 지수를 같은 화면에 놓고 보시려면 트레이딩뷰를 씁니다.",
+        label="트레이딩뷰 차트 열기",
+        href=TV_AFF,
+        site="tradingview.com",
+    ),
+    "ai-semicon": dict(
+        kind="도서 · 제휴",
+        text="이 글의 밸류체인을 책 한 권으로 다시 훑으시려면 이 책을 권합니다.",
+        label="쿠팡에서 「반도체 밸류체인 투자」 보기",
+        href=COUPANG_SEMI,
+        site="coupang.com",
+    ),
+    "analyst": dict(
+        kind="차트 도구 · 제휴",
+        text="실적 발표 전후 밸류에이션 밴드를 직접 그려 보시려면 트레이딩뷰를 씁니다.",
+        label="트레이딩뷰 차트 열기",
+        href=TV_AFF,
+        site="tradingview.com",
+    ),
+    "real-estate": dict(
+        kind="이사 비교견적 · 제휴",
+        text="이사 날짜가 잡혀 있다면 여러 업체 견적을 한 번에 받아 비교하실 수 있습니다.",
+        label="모두이사에서 비교견적 받기",
+        href=DBDB_MOVE,
+        site="dbdbdeep.com",
+    ),
+}
 
 CATEGORIES = [
     ("global-macro", "GLOBAL MACRO", "금리·유가·수급으로 미장을 읽는다", "금리와 유가, CDS, 선물 수급으로 미국증시를 매일 아침 정리한다. 예측보다 순서를 남긴다."),
@@ -907,6 +947,74 @@ def insert_mid_ad(body_html):
     return "".join(parts[:cut]) + AD_MID + "".join(parts[cut:])
 
 
+# ------------------------------------------------- 수익화 배너 (2026-12-13 신규)
+# no_cta 로 표시된 글과 안내 글(notice-2026)은 편집 판단상 배너를 넣지 않는다.
+def revenue_on(p):
+    return not p.get("no_cta") and p["slug"] != "notice-2026"
+
+
+def build_revenue_inline(p, body_html):
+    """본문 중간 수익화 박스. 무료 자료 + 유료 툴킷 + 카테고리 제휴 1개."""
+    partner = CAT_PARTNER.get(p["category"])
+    if partner and partner["href"] in body_html:
+        partner = None  # 본문에 이미 같은 제휴 링크가 있으면 중복 노출하지 않는다
+
+    free_item = f'''<a class="revbox__item" href="{GUMROAD_FREE}" target="_blank" rel="noopener">
+        <span class="revbox__tag">무료</span>
+        <span class="revbox__title">2026 AI 크레딧·공시 체크리스트</span>
+        <span class="revbox__desc">AI 신용 리스크를 12개 지표 순서로 확인하는 영문 3쪽 PDF입니다.</span>
+        <span class="revbox__go">Gumroad에서 받기 <span class="revbox__arrow">→</span></span>
+      </a>'''
+    paid_item = f'''<a class="revbox__item" href="/toolkit/">
+        <span class="revbox__tag">유료</span>
+        <span class="revbox__title">직장인 퀀트 백테스트 툴킷</span>
+        <span class="revbox__desc">데이터 준비부터 성과표까지 30분에 돌리는 46쪽 가이드와 코드입니다.</span>
+        <span class="revbox__go">구성과 가격 보기 <span class="revbox__arrow">→</span></span>
+      </a>'''
+
+    partner_html = ""
+    if partner:
+        partner_html = f'''<div class="revbox__partner">
+      <span class="revbox__pk">{partner["kind"]}</span>
+      <span class="revbox__pt">{partner["text"]}</span>
+      <a class="revbox__pl" href="{partner["href"]}" target="_blank" rel="sponsored nofollow noopener">{partner["label"]} <span class="revbox__arrow">→</span> <span class="revbox__site">{partner["site"]}</span></a>
+    </div>'''
+
+    module = f'''<aside class="revbox" aria-label="이 글과 함께 보는 자료">
+  <div class="revbox__head">
+    <span class="revbox__kicker">자료 · 제휴</span>
+    <p class="revbox__lead">이 글의 숫자를 직접 확인해 보시겠다면, 같은 기준으로 만든 자료 두 개를 쓰고 있습니다.</p>
+  </div>
+  <div class="revbox__grid">
+      {free_item}
+      {paid_item}
+  </div>
+    {partner_html}
+  <p class="revbox__disc">제휴 링크와 자체 자료 판매 링크가 포함되어 있습니다. 링크를 통해 구매·가입하셔도 이용 가격은 달라지지 않습니다.</p>
+</aside>'''
+
+    parts = re.split(r'(?=<h2 id="sec-)', body_html)
+    if len(parts) >= 3:
+        return "".join(parts[:2]) + module + "".join(parts[2:])
+    return body_html + module
+
+
+def build_revenue_footer():
+    """본문 하단(결론 뒤) 수익화 배너. 무료 리드마그넷 + 툴킷 + 스폰서 안내."""
+    return f'''<aside class="revfoot" aria-label="자료 안내">
+  <div class="revfoot__body">
+    <span class="revfoot__kicker">받아 두실 것</span>
+    <p class="revfoot__title">글에서 쓴 숫자를 매달 같은 순서로 확인하시려면</p>
+    <p class="revfoot__text">무료 체크리스트로 점검하고, 직접 계산까지 하실 때는 툴킷을 씁니다. 영문판은 Gumroad에서 바로 구매하실 수 있습니다.</p>
+  </div>
+  <div class="revfoot__actions">
+    <a class="revfoot__btn revfoot__btn--primary" href="{GUMROAD_FREE}" target="_blank" rel="noopener">무료 체크리스트 받기</a>
+    <a class="revfoot__btn" href="/toolkit/">툴킷 구성 보기</a>
+  </div>
+  <p class="revfoot__meta">광고·스폰서십 문의는 <a href="/sponsor/">제휴·광고 안내</a>에 정리해 두었습니다.</p>
+</aside>'''
+
+
 def build_faq_box(p):
     if not p.get("faq"):
         return ""
@@ -956,6 +1064,7 @@ NAV = [
     ("/category/analyst/", "종목분석", "analyst"),
     ("/category/real-estate/", "REAL ESTATE", "real-estate"),
     ("/category/money-life/", "MONEY·LIFE", "money-life"),
+    ("/sponsor/", "SPONSOR", "sponsor"),
 ]
 
 
@@ -1015,6 +1124,8 @@ FOOTER = f"""<footer class="site-footer">
           <li><a href="{NAVER_BLOG}" target="_blank" rel="noopener">네이버 블로그</a></li>
           <li><a href="{GITHUB_URL}" target="_blank" rel="noopener">GitHub</a></li>
           <li><a href="{TV_AFF}" target="_blank" rel="sponsored nofollow noopener">트레이딩뷰 (제휴)</a></li>
+          <li><a href="/sponsor/">제휴·광고 문의</a></li>
+          <li><a href="/privacy/">개인정보처리방침</a></li>
           <li><a href="/feed.xml">RSS (Atom)</a></li>
           <li><a href="/rss.xml">RSS 2.0</a></li>
         </ul>
@@ -1024,8 +1135,9 @@ FOOTER = f"""<footer class="site-footer">
       <p>© 2026 Owen Research. All rights reserved.</p>
       <p>owen-yc.github.io · Korea</p>
     </div>
+    <p class="footer-legal"><a href="/privacy/">개인정보처리방침</a><span>·</span><a href="/sponsor/">스폰서·협업</a><span>·</span><a href="/about/">소개</a><span>·</span><a href="/feed.xml">RSS</a></p>
     <p class="footer-disclaimer">본 사이트의 모든 글은 개인의 학습·리서치 기록이며 투자 권유가 아닙니다. 언급된 종목·수치는 작성 시점 기준이고 이후 달라질 수 있습니다. 투자 판단과 그 결과는 투자자 본인에게 있습니다.</p>
-    <p class="footer-disclaimer">제휴 고지: 이 사이트는 트레이딩뷰(TradingView) 파트너 프로그램에 참여하고 있으며, 제휴 링크를 통한 유료 가입 시 일정 수수료를 지급받습니다. 링크를 통한 이용 가격은 달라지지 않습니다.</p>
+    <p class="footer-disclaimer">제휴 고지: 이 사이트는 트레이딩뷰(TradingView) 파트너 프로그램과 쿠팡 파트너스, 디비디비딥 제휴 프로그램에 참여하고 있으며, 제휴 링크를 통한 구매·가입 시 일정 수수료를 지급받습니다. 링크를 통한 이용 가격은 달라지지 않습니다. 자세한 내용은 <a href="/privacy/" style="color:#94a3b8">개인정보처리방침</a>에 정리했습니다.</p>
   </div>
 </footer>
 <script src="/assets/js/main.js?v={ASSET_V}" defer></script>"""
@@ -1290,8 +1402,14 @@ def build_post(p):
     body_html, toc = add_heading_ids(raw)
     if p.get("faq"):
         toc = toc + [("faq", "자주 묻는 질문")]
-    if not p.get("no_cta") and "aff_id=1176684" not in body_html:
-        body_html = insert_cta(body_html)
+    if revenue_on(p):
+        if CAT_PARTNER.get(p["category"]):
+            body_html = build_revenue_inline(p, body_html)
+        rev_footer = build_revenue_footer()
+    else:
+        rev_footer = ""
+        if not p.get("no_cta") and "aff_id=1176684" not in body_html:
+            body_html = insert_cta(body_html)
     body_html = insert_mid_ad(body_html)
     rt = reading_time(raw)
     wc = word_count(raw)
@@ -1340,7 +1458,9 @@ def build_post(p):
 
     AFF_NOTE = ("이 글에는 제휴 링크가 포함되어 있으며, 링크를 통한 구매나 신청 시 일정 수수료를 지급받습니다. 이용 조건과 비용은 달라지지 않습니다."
                 if p.get("no_cta") else
-                "이 글에는 트레이딩뷰(TradingView) 제휴 링크가 포함되어 있으며, 링크를 통한 유료 가입 시 일정 수수료를 지급받습니다. 이용 가격은 달라지지 않습니다.")
+                ("이 글에는 트레이딩뷰·쿠팡 파트너스·디비디비딥 제휴 링크와 자체 자료 판매 링크가 포함되어 있습니다. 링크를 통해 구매·신청하셔도 이용 가격은 달라지지 않습니다."
+                 if revenue_on(p) else
+                 "이 글에는 트레이딩뷰(TradingView) 제휴 링크가 포함되어 있으며, 링크를 통한 유료 가입 시 일정 수수료를 지급받습니다. 이용 가격은 달라지지 않습니다."))
 
     toc_top = f"""<nav class="toc-top" aria-label="이 글의 목차">
         <div class="toc-top__head">
@@ -1396,6 +1516,7 @@ def build_post(p):
         {toc_top}
         {body_html}
         {AD_BOTTOM}
+        {rev_footer}
         {build_faq_box(p)}
         {build_related(p)}
         <footer class="article-foot">
@@ -1557,6 +1678,184 @@ def build_about():
                 keywords="Owen Research 소개, 리서치 블로그, 매크로, 공급망")
 
 
+def build_sponsor():
+    body = f"""<section class="section">
+  <div class="wrap" style="max-width:900px">
+    <nav class="breadcrumb" aria-label="위치"><a href="/">Home</a><span class="sep">/</span><span>제휴·광고 안내</span></nav>
+    <div style="margin-top:26px">
+      <span class="article-cat">SPONSORSHIP</span>
+      <h1 class="article-title" style="font-size:clamp(28px,3.4vw,38px);margin-top:12px">이 사이트에 광고와 스폰서십을 싣는 방법</h1>
+      <p class="article-dek" style="margin-top:16px">금리와 공급망, 절세와 정산을 숫자로 다루는 한국어 리서치 아카이브입니다. 브랜드 리서치 노트와 자료 지면, 제휴를 받고 있습니다. 게재 기준과 표기 원칙을 먼저 공개합니다.</p>
+    </div>
+
+    <div class="article-body" style="margin-top:40px;max-width:none">
+      <h2>어떤 사이트인가</h2>
+      <p>Owen Research는 미국 증시와 AI 반도체 공급망, 청약과 절세를 매일 한 편씩 정리하는 개인 리서치 아카이브입니다. 글마다 판단에 쓴 지표와 반대 시나리오, 그래서 하지 않을 일을 함께 적습니다. 검색과 AI 브리핑에 인용되도록 본문을 공개하는 구조이고, 글은 한국어로 씁니다.</p>
+      <p>읽는 분은 아침에 금리와 반도체 지표를 확인하는 직장인, 청약과 연말정산을 직접 계산하는 30~40대 자산관리 독자입니다. 종목 추천을 찾아오는 독자가 아니라, 근거 숫자를 확인하려는 독자에 가깝습니다.</p>
+
+      <h2>싣는 형식</h2>
+      <div class="spon-table">
+        <div class="spon-row spon-row--head"><span>형식</span><span>지면</span><span>내용</span><span>비용</span></div>
+        <div class="spon-row"><span>브랜드 리서치 노트</span><span>본문형</span><span>공시·지표를 주제로 한 원고에 브랜드를 연결합니다. 3,000자 내외</span><span>별도 견적</span></div>
+        <div class="spon-row"><span>자료 지면</span><span>본문 중간·하단</span><span>무료 체크리스트와 툴킷이 들어가는 자료 박스 자리입니다</span><span>별도 견적</span></div>
+        <div class="spon-row"><span>제휴·CPA</span><span>본문 링크</span><span>카테고리에 맞는 링크만 넣습니다. 성과형 정산</span><span>캠페인 조건</span></div>
+        <div class="spon-row"><span>단독 스폰서</span><span>사이트·피드</span><span>정해진 기간 동안 상단과 피드에 노출합니다</span><span>별도 견적</span></div>
+      </div>
+      <p>단가는 형식과 기간, 노출 위치에 따라 달라서 고정가를 적지 않았습니다. 목적과 기간을 알려 주시면 그 조건으로 견적을 만들어 회신합니다.</p>
+
+      <h2>받지 않는 것</h2>
+      <ul>
+        <li>개별 종목의 매수·매도 추천과 수익률 보장 문구</li>
+        <li>근거 자료를 확인할 수 없는 비교·1위 주장</li>
+        <li>독자 개인정보를 수집하는 리드 폼과 상담 신청 유도</li>
+        <li>본문 결론을 바꾸는 조건의 게재</li>
+      </ul>
+
+      <h2>표기 원칙</h2>
+      <p>광고와 제휴는 해당 지면에 표기합니다. 본문 링크에는 <strong>제휴</strong> 표시와 표시광고법상 경제적 대가 문구를 붙이고, 브랜드 원고는 글 상단에 스폰서 표기를 넣습니다. 광고가 들어가도 기존 글의 결론과 수치는 바꾸지 않습니다.</p>
+
+      <h2>진행 순서</h2>
+      <ol>
+        <li>문의: 네이버 블로그 비밀 댓글이나 X 다이렉트 메시지로 목적과 기간을 알려 주십시오.</li>
+        <li>확인: 지면과 일정, 게재 가능 여부를 영업일 3일 안에 회신합니다.</li>
+        <li>견적: 형식과 기간이 정해지면 비용과 정산 방식을 함께 보내드립니다.</li>
+        <li>검수: 소재와 원고를 확인합니다. 금융 상품은 필수 표기를 함께 점검합니다.</li>
+        <li>게재: 노출 링크와 기간 중 성과 요약을 전달합니다.</li>
+      </ol>
+
+      <h2>문의</h2>
+      <p>빠른 쪽은 X 다이렉트 메시지, 자세한 내용은 네이버 블로그 비밀 댓글이 편합니다. 정산 방식과 세금계산서 발행 가능 여부는 첫 회신에 함께 적어 보내드립니다.</p>
+      <div class="spon-contact">
+        <a class="btn btn--primary" href="{X_URL}" target="_blank" rel="noopener">X로 문의 (@Rsjeong333)</a>
+        <a class="btn btn--ghost" href="{NAVER_BLOG}" target="_blank" rel="noopener">네이버 블로그 비밀 댓글</a>
+        <a class="btn btn--ghost" href="/about/">사이트 소개</a>
+      </div>
+      <p style="margin-top:22px;font-size:13px;color:#6b7684">이 페이지는 광고 문의를 받기 위한 안내이며, 방문자의 개인정보를 수집하지 않습니다. 제휴 링크를 통한 구매에는 표시광고법에 따른 대가성 문구를 붙입니다.</p>
+
+      <section class="faq" aria-labelledby="faq">
+      <h2 class="faq__title" id="faq">자주 받는 질문</h2>
+      <p class="faq__lead">문의 전에 가장 많이 오는 네 가지만 먼저 정리했습니다.</p>
+      <details class="faq__item">
+        <summary>작은 예산으로도 게재할 수 있나요?</summary>
+        <div class="faq__a"><p>링크 하나부터 시작하실 수 있습니다. 최소 기간과 금액은 형식과 지면에 따라 달라서, 목적을 알려 주시면 견적에 함께 적어 보냅니다.</p></div>
+      </details>
+      <details class="faq__item">
+        <summary>원고 내용을 광고주가 정할 수 있나요?</summary>
+        <div class="faq__a"><p>주제와 확인 가능한 자료는 함께 정합니다. 다만 결론을 지정하거나 수치를 바꾸는 조건은 받지 않습니다. 검증이 안 되는 주장은 게재하지 않습니다.</p></div>
+      </details>
+      <details class="faq__item">
+        <summary>성과는 어떻게 보고하나요?</summary>
+        <div class="faq__a"><p>게재 후 노출 링크와 기간 중 유입·클릭 요약을 전달합니다. 방문자 개인정보는 수집하지도, 공유하지도 않습니다.</p></div>
+      </details>
+      <details class="faq__item">
+        <summary>금융 상품 광고도 받으시나요?</summary>
+        <div class="faq__a"><p>필수 표기와 심의 요건을 확인한 뒤 게재 여부를 정합니다. 수익률 보장이나 원금 보장 문구가 들어가면 게재하지 않습니다.</p></div>
+      </details>
+      </section>
+    </div>
+  </div>
+</section>"""
+    jsonld = [
+        {"@context": "https://schema.org", "@type": "WebPage", "name": f"제휴·광고 안내 | {SITE}",
+         "url": BASE + "/sponsor/", "inLanguage": "ko-KR",
+         "description": "브랜드 리서치 노트·자료 지면·제휴·단독 스폰서십 게재 형식과 표기 원칙, 문의 절차."},
+        {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Home", "item": BASE + "/"},
+            {"@type": "ListItem", "position": 2, "name": "제휴·광고 안내", "item": BASE + "/sponsor/"}]},
+        {"@context": "https://schema.org", "@type": "FAQPage", "@id": BASE + "/sponsor/#faq",
+         "mainEntity": [
+             {"@type": "Question", "name": "작은 예산으로도 게재할 수 있나요?",
+              "acceptedAnswer": {"@type": "Answer", "text": "링크 하나부터 시작할 수 있습니다. 최소 기간과 금액은 형식과 지면에 따라 달라서, 목적에 맞춰 견적에 함께 적어 보냅니다."}},
+             {"@type": "Question", "name": "원고 내용을 광고주가 정할 수 있나요?",
+              "acceptedAnswer": {"@type": "Answer", "text": "주제와 확인 가능한 자료는 함께 정합니다. 결론을 지정하거나 수치를 바꾸는 조건은 받지 않습니다."}},
+             {"@type": "Question", "name": "성과는 어떻게 보고하나요?",
+              "acceptedAnswer": {"@type": "Answer", "text": "게재 후 노출 링크와 기간 중 유입·클릭 요약을 전달합니다. 방문자 개인정보는 수집하지 않습니다."}},
+             {"@type": "Question", "name": "금융 상품 광고도 받으시나요?",
+              "acceptedAnswer": {"@type": "Answer", "text": "필수 표기와 심의 요건을 확인한 뒤 게재 여부를 정합니다. 수익률 보장 문구가 있으면 게재하지 않습니다."}},
+         ]},
+    ]
+    return page("제휴·광고 안내 | Owen Research",
+                "Owen Research에 광고와 스폰서십을 싣는 방법. 브랜드 리서치 노트, 자료 지면, 제휴, 단독 스폰서 형식과 게재 기준, 표기 원칙, 문의 절차를 정리했습니다.",
+                "/sponsor/", body, active="sponsor", jsonld=jsonld,
+                keywords="리서치 블로그 광고, 스폰서십, 제휴 문의, 브랜드 원고, B2B 광고")
+
+
+def build_privacy():
+    body = f"""<section class="section">
+  <div class="wrap" style="max-width:860px">
+    <nav class="breadcrumb" aria-label="위치"><a href="/">Home</a><span class="sep">/</span><span>개인정보처리방침</span></nav>
+    <div style="margin-top:26px">
+      <span class="article-cat">PRIVACY</span>
+      <h1 class="article-title" style="font-size:clamp(28px,3.4vw,38px);margin-top:12px">개인정보처리방침</h1>
+      <p class="article-dek" style="margin-top:16px">Owen Research(owen-yc.github.io)가 어떤 정보를 다루고, 광고·제휴 도구가 무엇을 기록하며, 방문자가 그것을 어떻게 거부할 수 있는지 정리했습니다. 시행일은 2026년 12월 13일입니다.</p>
+    </div>
+
+    <div class="article-body" style="margin-top:40px;max-width:none">
+      <h2>1. 사이트가 직접 모으는 정보</h2>
+      <p>이 사이트는 회원가입과 댓글, 로그인 기능이 없는 정적 페이지입니다. 본문을 읽는 데 이름이나 전화번호 같은 개인정보를 요구하지 않습니다.</p>
+      <p>페이지를 여는 과정에서 호스팅 제공자(GitHub Pages)와 광고 사업자가 접속 IP, 브라우저 종류, 방문 시각 같은 기술 정보를 서버 기록으로 남길 수 있습니다. 이 기록은 보안과 통계 목적으로만 쓰입니다.</p>
+
+      <h2>2. 이메일 주소</h2>
+      <p>무료 체크리스트를 받으실 때는 Gumroad에서 이메일 주소를 직접 입력하시게 됩니다. 그 주소는 Gumroad를 통해 자료를 보내고 새 자료·새 글을 안내하는 데 쓰며, 제3자에게 판매하거나 넘기지 않습니다.</p>
+      <p>안내 메일을 받고 싶지 않으시면 메일 하단의 수신 거부를 누르시면 되고, 그러면 해당 주소는 목록에서 지워집니다.</p>
+
+      <h2>3. 쿠키와 Google 광고</h2>
+      <p>이 사이트는 Google AdSense로 광고를 게재합니다. Google과 제3자 광고 사업자는 쿠키를 사용해 방문자가 이 사이트나 다른 사이트를 방문한 기록을 바탕으로 광고를 표시할 수 있습니다. 이때 쓰이는 대표적인 것이 DART 쿠키입니다.</p>
+      <p>맞춤 광고를 원하지 않으시면 Google 광고 설정에서 직접 끄실 수 있습니다. <a href="https://adssettings.google.com" target="_blank" rel="noopener">adssettings.google.com</a></p>
+      <p>여러 광고 사업자의 맞춤 광고를 한 번에 거부하시려면 aboutads.info를 쓰시면 됩니다. <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener">aboutads.info/choices</a></p>
+      <p>브라우저 설정에서 쿠키를 막으실 수도 있습니다. 이 경우 일부 화면이나 광고가 정상적으로 보이지 않을 수 있습니다. Google이 광고에 정보를 쓰는 방식은 <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google 광고 정책</a>에 정리되어 있습니다.</p>
+
+      <h2>4. 제휴 프로그램과 외부 링크</h2>
+      <p>이 사이트는 쿠팡 파트너스, 링크프라이스, 트레이딩뷰, 디비디비딥, Gumroad의 제휴 프로그램에 참여하고 있습니다. 제휴 링크를 통해 구매·신청·가입하시면 일정 수수료를 받지만, 이용 가격은 달라지지 않습니다. 이런 글에는 제휴 표시와 경제적 대가 문구를 붙입니다.</p>
+      <p>제휴 링크를 누르면 해당 사업자의 쿠키가 설정될 수 있습니다. 그 뒤의 정보 처리는 각 사업자의 방침을 따릅니다.</p>
+      <ul>
+        <li>Google 광고: <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">policies.google.com/technologies/ads</a></li>
+        <li>쿠팡 파트너스: <a href="https://partners.coupang.com" target="_blank" rel="noopener">partners.coupang.com</a></li>
+        <li>링크프라이스: <a href="https://www.linkprice.com" target="_blank" rel="noopener">linkprice.com</a></li>
+        <li>트레이딩뷰: <a href="https://www.tradingview.com/privacy-policy/" target="_blank" rel="noopener">tradingview.com/privacy-policy</a></li>
+        <li>디비디비딥: <a href="https://dbdbdeep.com" target="_blank" rel="noopener">dbdbdeep.com</a></li>
+        <li>Gumroad: <a href="https://gumroad.com/privacy" target="_blank" rel="noopener">gumroad.com/privacy</a></li>
+      </ul>
+
+      <h2>5. 통계</h2>
+      <p>방문 규모는 Google Search Console과 네이버 서치어드바이저가 집계한 검색 노출·유입 자료로 확인합니다. 별도의 방문자 추적 스크립트를 직접 설치하지는 않았습니다.</p>
+
+      <h2>6. 보관과 삭제, 방문자의 권리</h2>
+      <ul>
+        <li>이 사이트가 직접 보관하는 개인정보는 없습니다. 남겨 두는 값이 없으니 파기할 대상도 없습니다.</li>
+        <li>맞춤 광고 거부: 위 3항의 Google 광고 설정이나 aboutads.info를 쓰십시오.</li>
+        <li>이메일 수신 거부와 삭제: Gumroad 메일 하단의 수신 거부를 누르시면 됩니다.</li>
+        <li>그 밖의 열람·정정·삭제 요청은 아래 연락처로 보내 주시면 확인 뒤 처리합니다.</li>
+      </ul>
+
+      <h2>7. 문의</h2>
+      <p>개인정보와 광고, 제휴 표기에 관한 문의는 아래 두 경로로 받습니다. 영업일 3일 안에 답변드립니다.</p>
+      <ul>
+        <li>네이버 블로그 공지 글 비밀 댓글: <a href="{NAVER_BLOG}" target="_blank" rel="noopener">blog.naver.com/cjfdl41</a></li>
+        <li>X 다이렉트 메시지: <a href="{X_URL}" target="_blank" rel="noopener">@Rsjeong333</a></li>
+      </ul>
+
+      <h2>8. 방침 변경</h2>
+      <p>이 방침이 바뀌면 이 페이지에 바뀐 내용과 시행일을 함께 적습니다. 시행일은 2026년 12월 13일입니다.</p>
+
+      <p style="margin-top:2em"><a class="btn btn--ghost" href="/sponsor/">제휴·광고 안내 보기</a> <a class="btn btn--ghost" href="/about/">사이트 소개</a></p>
+    </div>
+  </div>
+</section>"""
+    jsonld = [
+        {"@context": "https://schema.org", "@type": "WebPage", "name": f"개인정보처리방침 | {SITE}",
+         "url": BASE + "/privacy/", "inLanguage": "ko-KR",
+         "description": "Google 광고 쿠키와 맞춤 광고 거부 경로, 제휴 프로그램, 이메일 처리, 문의처를 정리한 개인정보처리방침."},
+        {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Home", "item": BASE + "/"},
+            {"@type": "ListItem", "position": 2, "name": "개인정보처리방침", "item": BASE + "/privacy/"}]},
+    ]
+    return page("개인정보처리방침 | Owen Research",
+                "Owen Research 개인정보처리방침. Google·제3자 광고 쿠키와 DART 쿠키 고지, 맞춤 광고 거부 경로(adssettings.google.com, aboutads.info), 쿠팡 파트너스·링크프라이스·트레이딩뷰·디비디비딥·Gumroad 제휴, 이메일 처리와 문의처.",
+                "/privacy/", body, active="", jsonld=jsonld,
+                keywords="개인정보처리방침, 쿠키, 맞춤 광고 거부, 제휴 고지")
+
+
 def build_404():
     body = """<section class="err">
   <div class="wrap">
@@ -1688,6 +1987,8 @@ def build_llms():
         f"- [사이트 소개]({BASE}/about/): 무엇을 어떤 순서로 쓰는지, 제휴 고지와 정정 원칙",
         f"- [Toolkit]({BASE}/toolkit/): 리서치에 쓰는 도구와 템플릿",
         f"- [English toolkit]({BASE}/en/toolkit/): English landing page",
+        f"- [제휴·광고 안내]({BASE}/sponsor/): 브랜드 리서치 노트·자료 지면·제휴·단독 스폰서 게재 형식과 표기 원칙",
+        f"- [개인정보처리방침]({BASE}/privacy/): 쿠키·광고 고지와 맞춤 광고 거부 경로, 제휴 프로그램 목록",
         "",
     ]
     return "\n".join(out)
@@ -1700,6 +2001,8 @@ def build_sitemap():
     for key, *_ in CATEGORIES:
         rows.append((f"/category/{key}/", today, "weekly", "0.7", None))
     rows.append(("/about/", today, "monthly", "0.5", None))
+    rows.append(("/sponsor/", today, "monthly", "0.5", None))
+    rows.append(("/privacy/", today, "monthly", "0.3", None))
     rows.append(("/toolkit/", today, "weekly", "0.8", None))
     rows.append(("/en/toolkit/", today, "weekly", "0.9", None))
     for p in POSTS:
@@ -1831,6 +2134,8 @@ def main():
 
     write("index.html", build_home())
     write("about/index.html", build_about())
+    write("sponsor/index.html", build_sponsor())
+    write("privacy/index.html", build_privacy())
     write("404.html", build_404())
     for p in POSTS:
         write(f"posts/{p['slug']}/index.html", build_post(p))

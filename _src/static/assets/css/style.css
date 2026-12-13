@@ -579,3 +579,117 @@ body.has-ads .ad-slot { display: block; }
 .article-body .faq a,
 .article-body .sub-strip a { border-bottom: 0; }
 .article-body .toc-top__list a:hover { color: var(--gold-deep); }
+
+/* ==========================================================================
+   수익화 배너 (2026-12-13) · 본문 중간 .revbox · 본문 하단 .revfoot
+   기관 리서치 톤: 흰 바탕 + 먹색 + 주제 색 1종. 그림자·그라디언트 없음.
+   ========================================================================== */
+.revbox {
+  margin: 2.6em 0; border: 1px solid var(--line-strong); border-radius: 18px;
+  background: #fff; overflow: hidden;
+}
+.revbox__head { padding: 20px 22px 0; }
+.revbox__kicker {
+  display: block; font-size: 10px; font-weight: 800; letter-spacing: .16em;
+  text-transform: uppercase; color: var(--gold-deep);
+}
+.revbox__lead {
+  margin: 9px 0 0 !important; font-size: 14px !important; line-height: 1.7 !important;
+  color: var(--muted) !important; letter-spacing: -.02em;
+}
+.revbox__grid { display: grid; grid-template-columns: 1fr 1fr; margin-top: 18px; border-top: 1px solid var(--line); }
+.revbox__item { display: flex; flex-direction: column; gap: 6px; padding: 20px 22px 22px; }
+.revbox__item + .revbox__item { border-left: 1px solid var(--line); }
+.revbox__item:hover { background: #fbfcfd; }
+.revbox__tag {
+  align-self: flex-start; padding: 3px 9px; border-radius: 999px; border: 1px solid var(--line-strong);
+  font-size: 10.5px; font-weight: 800; letter-spacing: .04em; color: var(--muted); background: var(--surface);
+}
+.revbox__title { font-size: 15.5px; font-weight: 800; color: var(--ink); letter-spacing: -.03em; line-height: 1.45; }
+.revbox__desc { font-size: 13px; line-height: 1.65; color: var(--muted); letter-spacing: -.01em; }
+.revbox__go { margin-top: 4px; font-size: 13px; font-weight: 700; color: var(--gold-deep); letter-spacing: -.02em; }
+.revbox__arrow { font-weight: 700; }
+.revbox__partner {
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px;
+  padding: 16px 22px; background: var(--surface); border-top: 1px solid var(--line);
+}
+.revbox__pk {
+  font-size: 10px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--gold-deep);
+}
+.revbox__pt { font-size: 13px; line-height: 1.65; color: var(--muted); flex: 1 1 260px; }
+.revbox__pl { font-size: 13.5px; font-weight: 700; color: var(--ink); letter-spacing: -.02em; flex: 0 0 auto; }
+.revbox__pl:hover { color: var(--gold-deep); }
+.revbox__site { font-size: 11px; font-weight: 600; color: var(--muted-2); letter-spacing: 0; }
+.revbox__disc {
+  margin: 0 !important; padding: 11px 22px 13px; border-top: 1px solid var(--line);
+  font-size: 10.5px !important; line-height: 1.6 !important; color: var(--muted-2) !important;
+}
+
+.revfoot {
+  margin: 2.8em 0 2.2em; padding: 24px 24px 20px; border: 1px solid var(--line-strong);
+  border-radius: 18px; background: #fff;
+}
+.revfoot__kicker {
+  display: block; font-size: 10px; font-weight: 800; letter-spacing: .16em;
+  text-transform: uppercase; color: var(--gold-deep);
+}
+.revfoot__title { margin: 9px 0 0 !important; font-size: 19px !important; font-weight: 800; color: var(--ink); letter-spacing: -.035em; line-height: 1.45; }
+.revfoot__text { margin: 8px 0 0 !important; font-size: 14px !important; line-height: 1.75 !important; color: var(--muted) !important; }
+.revfoot__actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.revfoot__btn {
+  display: inline-flex; align-items: center; padding: 11px 18px; border-radius: 10px;
+  border: 1px solid var(--line-strong); background: #fff; color: var(--ink);
+  font-size: 13.5px; font-weight: 700; letter-spacing: -.02em;
+}
+.revfoot__btn:hover { border-color: var(--ink); }
+.revfoot__btn--primary { background: var(--ink); border-color: var(--ink); color: #fff; }
+.revfoot__btn--primary:hover { background: #24324a; }
+.revfoot__meta { margin: 14px 0 0 !important; font-size: 11.5px !important; color: var(--muted-2) !important; }
+.revfoot__meta a { color: var(--gold-deep); font-weight: 700; }
+
+.article-body .revbox a, .article-body .revfoot a { border-bottom: 0; }
+
+/* 제휴·광고 안내 페이지 */
+.spon-table { margin: 1.6em 0 1.2em; border-top: 1px solid var(--line-strong); }
+.spon-row {
+  display: grid; grid-template-columns: 1.1fr .9fr 2.2fr .7fr; gap: 14px;
+  padding: 13px 2px; border-bottom: 1px solid var(--line); font-size: 13.5px; line-height: 1.6; color: var(--body);
+}
+.spon-row span:first-child { font-weight: 700; color: var(--ink); }
+.spon-row span:last-child { color: var(--muted); text-align: right; }
+.spon-row--head { font-size: 11px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--muted-2); }
+.spon-row--head span { color: var(--muted-2) !important; font-weight: 800 !important; }
+.spon-contact { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 1.2em; }
+
+@media (max-width: 700px) {
+  .revbox__grid { grid-template-columns: 1fr; }
+  .revbox__item + .revbox__item { border-left: 0; }
+  .revbox__head, .revbox__item { padding-left: 18px; padding-right: 18px; }
+  .revbox__partner { padding: 14px 18px; }
+  .revbox__disc { padding: 10px 18px 12px; }
+  .revfoot { padding: 20px 18px 18px; }
+  .revfoot__title { font-size: 17px !important; }
+  .revfoot__btn { flex: 1 1 46%; justify-content: center; }
+  .spon-row { grid-template-columns: 1fr; gap: 2px; padding: 12px 2px; }
+  .spon-row--head { display: none; }
+  .spon-row span:last-child { text-align: left; }
+}
+
+@media print {
+  .revbox, .revfoot { display: none !important; }
+}
+
+/* 좁은 화면에서 본문 표가 페이지 전체를 밀어내지 않도록 (2026-12-13) */
+@media (max-width: 900px) {
+  .article-body { min-width: 0; }
+  .article-body table {
+    display: block; width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch;
+  }
+  .article-body table > * { min-width: max-content; }
+}
+
+/* 푸터 법적 링크 (2026-12-13) */
+.footer-legal { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; margin: 10px 0 0; font-size: 11.5px; color: #64748b; }
+.footer-legal a { color: #94a3b8; font-weight: 600; }
+.footer-legal a:hover { color: #e2e8f0; }
+.footer-legal span { color: #475569; }
