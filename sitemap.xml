@@ -68,6 +68,13 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://owen-yc.github.io/posts/oracle-orcl-q2fy27-preview-20261213/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image><image:loc>https://owen-yc.github.io/assets/images/og-orcl-20261213.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://owen-yc.github.io/posts/yearend-credit-limit-20261213/</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
