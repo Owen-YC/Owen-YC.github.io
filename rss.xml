@@ -11,10 +11,155 @@
     <copyright>© 2026 Owen Research</copyright>
     <managingEditor>owen@owen-yc.github.io (Owen)</managingEditor>
     <webMaster>owen@owen-yc.github.io (Owen)</webMaster>
-    <lastBuildDate>Tue, 15 Dec 2026 09:50:00 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 16:55:00 +0900</lastBuildDate>
     <generator>Owen Research build.py</generator>
     <ttl>120</ttl>
     <atom:link href="https://owen-yc.github.io/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>오라클 매출 38% 늘었는데 통장에서는 244억 달러가 빠졌습니다</title>
+      <link>https://owen-yc.github.io/posts/oracle-orcl-q2fy27-fcf-20261215/</link>
+      <guid isPermaLink="true">https://owen-yc.github.io/posts/oracle-orcl-q2fy27-fcf-20261215/</guid>
+      <pubDate>Tue, 15 Dec 2026 16:55:00 +0900</pubDate>
+      <dc:creator>Owen</dc:creator>
+      <category>애널리스트 종목분석</category>
+      <category>오라클</category>
+      <category>ORCL</category>
+      <category>수주잔고</category>
+      <category>잉여현금흐름</category>
+      <category>설비투자</category>
+      <category>데이터센터</category>
+      <category>AI인프라</category>
+      <category>실적발표</category>
+      <category>재무제표</category>
+      <category>오픈AI</category>
+      <description>오라클이 2026년 12월 14일 2027회계연도 2분기를 냈습니다. 매출 221억 달러에 38% 늘고 조정 주당순이익 2.04달러로 예상을 넘었습니다. 그런데 같은 분기 잉여현금흐름이 -244억 달러였고 수주잔고는 4% 줄었습니다. 420억 달러를 새로 맺고도 460억~540억 달러가 빠졌다는 계산과, 고객 선불금·고객 제공 하드웨어·벤더 파이낸싱 1,100억 달러로 지출을 미루는 구조, 2028회계연도 시나리오 세 갈래를 8-K 원문으로 정리했습니다.</description>
+      <content:encoded><![CDATA[<p style="margin:0 0 18px 0;line-height:1.85">기준일은 2026년 12월 15일입니다. 오라클은 12월 14일 미국 장 마감 뒤 2027회계연도 2분기를 발표했습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">매출은 221억 달러로 38% 늘었고 조정 주당순이익은 2.04달러로 시장 예상 1.89달러를 넘었습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">그런데 같은 분기에 현금은 244억 달러가 빠져나갔습니다. 수주잔고도 6,640억 달러에서 6,380억 달러로 260억 달러 줄었습니다.</p>
+
+<p style="margin:0 0 18px 0;line-height:1.7;font-size:14px;color:#64748b">기준일 2026년 12월 15일 · 읽는 시간 11분 · 오라클 8-K 전시 99.1, SEC 10-K, 로이터·연합뉴스 보도</p>
+<div class="keybox" style="background:#f7f9fc;border:1px solid #e3e8ef;border-radius:14px;padding:20px 22px;margin:26px 0">
+<p style="font-weight:800;margin:0 0 10px;color:#0f172a">셋으로 먼저 보시면</p>
+<ul style="margin:0;padding-left:18px;line-height:1.95">
+<li>매출 221억 달러와 조정 주당순이익 2.04달러는 회사 가이던스와 시장 예상을 모두 넘겼습니다. 클라우드 인프라가 100억 달러로 146% 늘었습니다 [회사 발표].</li>
+<li>잉여현금흐름은 -244억 달러입니다. 설비투자 308억 달러가 시장 예상 202억 달러를 100억 달러 넘겼고, 그 지출이 앞당겨진 결과입니다 [회사 발표 · 블룸버그].</li>
+<li>수주잔고는 6,380억 달러로 4% 줄었습니다. 420억 달러를 새로 맺고도 460억~540억 달러가 빠졌다는 계산입니다 [자체 계산].</li>
+</ul>
+</div>
+<figure style="margin:0 0 10px 0"><img src="https://owen-yc.github.io/assets/images/01_thumb-orcl-20261215.png" alt="오라클 2분기 매출 38% 증가와 244억 달러 잉여현금흐름 적자를 비교한 표지" loading="lazy" width="1080" style="width:100%;height:auto"><figcaption style="font-size:13px;color:#8a8a8a;line-height:1.6;margin-top:2px">2026년 12월 14일 발표한 2027회계연도 2분기 (표지: 직접 제작)</figcaption></figure>
+<p style="margin:0 0 18px 0;line-height:1.7;font-size:16px;color:#4a4a4a">이 글에는 제휴 링크가 있습니다. 링크로 결제하시면 제가 일정 수수료를 받고 이용 가격은 달라지지 않습니다.</p>
+
+<h2 id="sec-1" style="margin:46px 0 18px 0">매출은 가이던스를 10억 달러 넘겼습니다</h2>
+<p style="margin:0 0 18px 0;line-height:1.85">회사가 9월에 제시한 2분기 가이던스는 매출 30~34% 증가였습니다. 실제로는 38%가 나왔습니다.</p>
+<figure style="margin:0 0 10px 0"><img src="https://owen-yc.github.io/assets/images/03_ir-release-orcl-20261215.png" alt="오라클 실적 발표문 실화면. 매출 38퍼센트 증가 221억 달러, 클라우드 80퍼센트 증가 143억 달러, 수주잔고 6,380억 달러, 신규 계약 420억 달러" loading="lazy" width="1240" style="width:100%;height:auto"><figcaption style="font-size:13px;color:#8a8a8a;line-height:1.6;margin-top:2px">회사가 낸 발표문 첫 화면 (자료: Oracle News)</figcaption></figure>
+<p style="margin:0 0 18px 0;line-height:1.85">클라우드가 143억 달러로 80% 늘었고, 그 안에서 인프라가 100억 달러로 146% 뛰었습니다. 이 항목이 분기 100억 달러를 넘은 것은 처음입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">클라우드 앱은 43억 달러로 10% 늘었습니다. 소프트웨어는 4%, 하드웨어는 7% 줄었는데 고객이 자체 서버에서 클라우드로 옮겨간 결과라고 회사는 설명합니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">영업이익은 GAAP 기준 74억 달러로 57%, 조정 기준 93억 달러로 39% 늘었습니다. 조정 영업이익률은 42%로 1년 전과 같습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">매출이 앞당겨진 데는 이유가 있습니다. 텍사스 아빌린의 1기가와트 데이터센터를 예정보다 일찍 완공했습니다.</p>
+<figure style="margin:0 0 10px 0"><img src="https://owen-yc.github.io/assets/images/02_table-q2-orcl-20261215.png" alt="오라클 2027회계연도 2분기 손익 표. 총매출 221억 달러에 38퍼센트 증가, 클라우드 143억 달러, 매출원가 78억 달러에 95퍼센트 증가, 잉여현금흐름 -244억 달러" loading="lazy" width="1240" style="width:100%;height:auto"><figcaption style="font-size:13px;color:#8a8a8a;line-height:1.6;margin-top:2px">2분기 손익 (자료: 오라클 8-K 전시 99.1)</figcaption></figure>
+
+<h2 id="sec-2" style="margin:46px 0 18px 0">매출이 38% 늘면 순이익도 늘어야 할까요?</h2>
+<p style="margin:0 0 18px 0;line-height:1.85">표에서 답을 먼저 보시면 줄었습니다. 순이익은 61억 달러에서 50억 달러로 19% 감소했습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">세전이익은 62억 4,000만 달러로 1년 전 63억 4,000만 달러와 거의 같습니다. 매출이 60억 달러 늘었는데 세전이익이 그대로라는 뜻입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">첫째는 세금입니다. 법인세가 12억 8,000만 달러로 1년 전 2억 달러에서 여섯 배가 됐습니다. 실효세율이 3.3%에서 20.5%로 올랐습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">둘째는 이자입니다. 15억 3,000만 달러로 45% 늘었습니다. 차입금이 1년 사이 1,000억 달러 넘게 늘어난 결과입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">셋째는 1년 전에 들어 있던 일회성 이익입니다. 2025년 2분기에는 암페어 지분을 소프트뱅크에 넘기며 세전 27억 달러가 영업외이익에 잡혀 있었습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">여기서 한 줄이 더 보입니다. 매출원가가 78억 달러로 95% 늘었습니다. 클라우드와 소프트웨어의 매출총이익률은 71.2%에서 61.0%로 내려갔습니다 [자체 계산].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">그 원가를 밀어 올린 것이 감가상각입니다. 6개월 감가상각은 73억 달러로 1년 전 31억 달러의 두 배가 넘습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85"><strong>매출은 38% 늘고 원가는 95% 늘었습니다.</strong></p>
+<p style="margin:0 0 18px 0;line-height:1.85">그래도 조정 영업이익률 42%가 유지된 이유는 규모입니다. 늘어난 매출이 늘어난 감가상각을 덮고 남았다는 뜻이고, 3분기부터는 이 여유가 줄어든다고 회사가 먼저 말했습니다.</p>
+
+<h2 id="sec-3" style="margin:46px 0 18px 0">420억 달러를 땄는데 잔고는 줄었습니다</h2>
+<p style="margin:0 0 18px 0;line-height:1.85">수주잔고(RPO)는 6,380억 달러입니다. 1년 전보다 1,150억 달러 늘었지만 8월 31일 6,640억 달러에서는 4% 줄었습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">이번 분기에 구글과 메타를 포함한 고객과 클라우드 인프라 계약 420억 달러를 새로 맺었습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">420억 달러를 땄는데 잔고가 줄었다면 다른 곳에서 그만큼 빠졌다는 뜻입니다. 숫자를 맞춰 보면 460억~540억 달러가 빠졌습니다 [자체 계산].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">회사도 이 부분을 숨기지 않았습니다. 11월 미국 상무부가 첨단 AI 칩 원격 접속에 허가를 요구하는 규정을 내면서, 중국 주요 고객에게 서비스하는 해외 데이터센터 관련 계약이 일부 빠졌습니다 [업계 보도].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">맥슨 CFO는 빠진 계약의 대부분을 같은 분기 안에 비슷하거나 나은 조건으로 대체했다고 말했습니다. 남은 몫은 12월 첫 주에 새로 맺었다고 덧붙였습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">그렇다면 420억 달러 가운데 상당 부분은 새로 늘어난 몫이 아니라 메운 몫입니다. 대체분이 420억 달러 안에 들어 있다면 실제로 늘어난 계약은 100억 달러 안팎입니다.</p>
+<figure style="margin:0 0 10px 0"><img src="https://owen-yc.github.io/assets/images/04_flow-rpo-orcl-20261215.svg" alt="수주잔고가 6,640억 달러에서 신규 420억, 매출 인식 221억, 계약 제거 461억을 거쳐 6,380억 달러가 된 흐름" loading="lazy" width="1240" style="width:100%;height:auto"><figcaption style="font-size:13px;color:#8a8a8a;line-height:1.6;margin-top:2px">수주잔고가 줄어든 경로 (자료: 회사 발표, 자체 계산)</figcaption></figure>
+<p style="margin:0 0 18px 0;line-height:1.85">전환 시점도 함께 봐야 합니다. 12개월 안에 매출이 되는 몫이 15%, 13~36개월이 39%입니다. 6,380억 달러의 절반 남짓이 3년 뒤에야 매출이 됩니다 [회사 발표].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">12개월 안에 오는 15%는 957억 달러입니다. 2027회계연도 매출 가이던스 900억 달러와 비슷한 크기라, 내년 매출은 이미 계약으로 채워져 있다고 볼 수 있습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">다만 그 계약이 매출이 되는 것과 현금이 들어오는 것은 다른 문제입니다. 선불 조건이 아닌 계약은 청구와 지급 조건에 따라 몇 달씩 늦어집니다.</p>
+
+<h2 id="sec-4" style="margin:46px 0 18px 0">분기 설비투자가 매출의 1.4배입니다</h2>
+<p style="margin:0 0 18px 0;line-height:1.85">설비투자는 308억 달러였습니다. 1년 전 120억 달러의 두 배가 넘고, 시장 예상 202억 달러를 100억 달러 넘겼습니다 [업계 보도].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">영업현금흐름은 64억 달러로 210% 늘었지만 설비투자를 덮지 못했습니다. 그래서 잉여현금흐름이 -244억 달러가 됐습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">분기 매출 221억 달러와 비교하면 설비투자가 매출의 139%입니다. 같은 분기 아마존 38%, 마이크로소프트 43%, 알파벳 40%와 비교하면 자릿수가 다릅니다 [자체 계산].</p>
+<figure style="margin:0 0 10px 0"><img src="https://owen-yc.github.io/assets/images/06_table-capex-orcl-20261215.png" alt="아마존 마이크로소프트 알파벳 오라클의 클라우드 매출과 분기 설비투자 비교표. 오라클은 설비투자가 매출의 139퍼센트" loading="lazy" width="1240" style="width:100%;height:auto"><figcaption style="font-size:13px;color:#8a8a8a;line-height:1.6;margin-top:2px">네 회사의 설비투자 비중 (자료: 각사 10-Q)</figcaption></figure>
+<p style="margin:0 0 18px 0;line-height:1.85">연간으로 보면 더 큽니다. 2027회계연도 설비투자 가이던스는 900억~950억 달러이고 같은 해 매출 가이던스는 900억 달러 이상입니다. 버는 돈만큼 설비에 넣는 해입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">5년 추이로 보면 이 회사가 어떤 길을 골랐는지 보입니다. 2022회계연도 매출 424억 달러에 설비투자 45억 달러였던 회사가, 2026회계연도에는 매출 674억 달러에 설비투자 557억 달러가 됐습니다.</p>
+<figure style="margin:0 0 10px 0"><img src="https://owen-yc.github.io/assets/images/05_table-5y-orcl-20261215.png" alt="오라클 2022년부터 2026회계연도까지 5개년 재무 표. 매출 424억에서 674억 달러, 설비투자 45억에서 557억 달러, 잉여현금흐름 -237억 달러" loading="lazy" width="1240" style="width:100%;height:auto"><figcaption style="font-size:13px;color:#8a8a8a;line-height:1.6;margin-top:2px">5개년 재무 추이 (자료: SEC 10-K)</figcaption></figure>
+
+<h2 id="sec-5" style="margin:46px 0 18px 0">110억 달러는 고객과 부품사가 대신 댑니다</h2>
+<p style="margin:0 0 18px 0;line-height:1.85">회사는 이 지출을 혼자 대지 않는다고 밝혔습니다. 2027회계연도 2분기부터 2028회계연도 하반기까지 앞선 현금지출 1,100억 달러를 미루는 구조입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">고객 선불금 400억 달러, 고객이 직접 사서 넘기는 하드웨어 450억 달러, 부품사와 제조사의 외상 250억 달러입니다 [회사 발표].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">여기서 조달 구조가 드러납니다. 오라클은 클라우드 인프라 자산 대부분을 제3자 제조 파트너에게 맡기고, 일부는 부품을 직접 사서 그 파트너에게 공급합니다 [SEC 8-K 각주].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">GPU를 오라클이 사서 창고에 쌓아 두는 구조가 아니라는 뜻입니다. 조립은 제조사가 하고, 그 대금 일부는 고객 선불금과 부품사 외상으로 돌아갑니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">현금 조달도 끝냈다고 밝혔습니다. 이번 분기에 보통주 8,620만 주를 116달러에 팔아 100억 달러, 회사채로 100억 달러를 받았습니다 [회사 발표].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">여기에 1분기 자동발행 1억 4,100만 주가 더해져 희석주식수가 29억 2,200만 주에서 30억 9,200만 주로 5.8% 늘었습니다.</p>
+<figure style="margin:0 0 10px 0"><img src="https://owen-yc.github.io/assets/images/08_flow-funding-orcl-20261215.svg" alt="오라클의 자금 조달 구조도. 주식과 회사채 200억 달러, 고객 선불 400억 달러, 고객 제공 하드웨어 450억 달러, 벤더 파이낸싱 250억 달러로 900억에서 950억 달러 설비투자를 댐" loading="lazy" width="1240" style="width:100%;height:auto"><figcaption style="font-size:13px;color:#8a8a8a;line-height:1.6;margin-top:2px">설비투자를 대는 세 갈래 (자료: 회사 발표, 자체 계산)</figcaption></figure>
+<p style="margin:0 0 18px 0;line-height:1.85">선불금은 잘 들어오지 않았습니다. 1분기 114억 달러가 들어왔는데 2분기에는 5억 달러였습니다 [SEC 8-K].</p>
+<figure style="margin:0 0 10px 0"><img src="https://owen-yc.github.io/assets/images/07_sec-fcf-orcl-20261215.png" alt="오라클 8-K 전시 99.1의 잉여현금흐름 표 실화면. 2027회계연도 1분기 -54억, 2분기 -244억 달러" loading="lazy" width="1240" style="width:100%;height:auto"><figcaption style="font-size:13px;color:#8a8a8a;line-height:1.6;margin-top:2px">분기 잉여현금흐름 (자료: 오라클 8-K 전시 99.1)</figcaption></figure>
+<p style="margin:0 0 18px 0;line-height:1.85">빚은 1,349억 달러, 운영리스는 378억 달러입니다. 현금 347억 달러를 빼면 순부채 1,379억 달러입니다. 자기자본 817억 달러의 1.7배입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">1,100억 달러가 계약으로 확정됐다고 해도 회계에서는 비용이 나중에 옵니다. 리스로 지은 데이터센터는 감가상각과 이자로, 고객이 넘긴 하드웨어는 사용료로 손익에 다시 붙습니다.</p>
+
+<h2 id="sec-6" style="margin:46px 0 18px 0">수주잔고 절반이 한 고객이라는 추정</h2>
+<p style="margin:0 0 18px 0;line-height:1.85">오라클은 10-K와 10-Q 어디에도 고객 이름을 쓰지 않습니다. 클라우드 인프라에서 여러 대형 고객에 집중됐다고만 적습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">S&amp;P는 7월에 수주잔고의 절반가량이 오픈AI와 연결됐다고 추정했습니다. 뱅크오브아메리카는 절반이 넘는다고 봅니다 [업계 보도].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">오픈AI는 2027년부터 5년간 3,000억 달러어치를 사는 계약으로 알려졌습니다. 양사가 공식 확인한 숫자는 아닙니다 [업계 보도].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">문제는 그 돈을 낼 쪽의 현금입니다. 오픈AI가 9월 말 보유한 현금은 1,300억 달러로, 잔고에서 차지하는 몫 3,190억 달러의 40% 수준입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">12월 3일 월스트리트저널이 오픈AI의 연환산 매출이 500억 달러로 내부 목표를 20% 밑돈다고 보도했습니다. 오라클 주가는 다음 날 9.4% 빠졌습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">다른 회사는 이 위험을 나눠 갖습니다. 아마존과 구글과 마이크로소프트는 파트너가 줄이면 남는 용량을 자기 AI 제품에 돌릴 수 있습니다. 오라클에는 그 완충이 없습니다.</p>
+
+<h2 id="sec-7" style="margin:46px 0 18px 0">다음 분기에 볼 숫자는 둘입니다</h2>
+<p style="margin:0 0 18px 0;line-height:1.85">3분기 가이던스는 매출 36~40% 증가, 클라우드 75~81% 증가, 조정 주당순이익 2.03~2.11달러입니다. 매출 중간값 237억 달러는 시장 예상 233억 달러를 넘습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">맥슨 CFO는 3·4분기 설비투자가 이번 분기보다 가벼울 것이라고 했습니다. 대신 텍사스 셰클퍼드 캠퍼스가 가동을 시작하면 영업이익률이 눌릴 수 있다고 덧붙였습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">베라 루빈 세대 용량은 2027년 1월부터 나옵니다. 매출로 잡히는 시점은 그 뒤입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">그래서 다음에 볼 숫자는 둘입니다. 3분기 설비투자가 250억 달러 아래로 내려오는지, 조정 영업이익률이 40%를 지키는지입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">저라면 3월 실적에서 회사가 하반기 잉여현금흐름 -50억 달러 전망을 그대로 두는지를 먼저 보겠습니다. 반대로 설비투자가 줄어도 클라우드 성장이 75% 아래로 내려오면, 그때는 비용을 아낀 것이 아니라 일감이 준 것으로 읽어야 합니다.</p>
+
+<h2 id="sec-8" style="margin:46px 0 18px 0">2028회계연도 가격을 놓고 본 세 갈래</h2>
+<p style="margin:0 0 18px 0;line-height:1.85">12월 14일 종가는 98.60달러입니다. 6월 고점에서 60% 내려왔고, 2027회계연도 조정 주당순이익 8.10달러 기준으로 12배입니다.</p>
+<figure style="margin:0 0 10px 0"><img src="https://owen-yc.github.io/assets/images/09_table-scenario-orcl-20261215.png" alt="오라클 2028회계연도 시나리오 표. 낙관 252달러, 기본 181달러, 비관 63달러, 가중 169달러" loading="lazy" width="1240" style="width:100%;height:auto"><figcaption style="font-size:13px;color:#8a8a8a;line-height:1.6;margin-top:2px">2028회계연도 세 갈래 (자료: 자체 계산)</figcaption></figure>
+<p style="margin:0 0 18px 0;line-height:1.85">낙관은 매출 1,450억 달러에 영업이익률 43%를 넣었습니다. 주당순이익 14달러에 18배를 적용해 252달러입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">기본은 매출 1,300억 달러, 영업이익률 40%, 주당순이익 11.3달러에 16배로 181달러입니다. 컨센서스 11.04달러와 거의 같고 모건스탠리 목표가 175달러와도 가깝습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">비관은 매출 1,100억 달러, 영업이익률 37%, 주당순이익 7.9달러에 8배로 63달러입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">셋을 25대 50대 25로 섞으면 169달러이고 지금 가격보다 71% 위입니다. 다만 이 값은 2028회계연도 이익이 컨센서스대로 나온다는 전제 위에 있습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">애널리스트 30명의 평균 목표가는 약 220달러입니다. 지금 가격과 목표가 사이가 이렇게 벌어진 이유는 목표가가 2028년 이익을 보고, 주가는 2027년 현금을 보고 있기 때문입니다.</p>
+
+<h2 id="sec-9" style="margin:46px 0 18px 0">이 계산이 틀리는 조건</h2>
+<p style="margin:0 0 18px 0;line-height:1.85">첫째, 하반기 잉여현금흐름이 -50억 달러보다 크게 나빠질 때입니다. 3분기 설비투자가 다시 300억 달러를 넘으면 조달 계획을 처음부터 다시 짜야 합니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">둘째, 수주잔고가 6,000억 달러 아래로 내려갈 때입니다. 대체 계약이 12월로 밀린 것이라면 3분기 잔고가 반등해야 정상입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">셋째, 오픈AI 관련 계약이 줄거나 조건이 바뀔 때입니다. 잔고 절반에 대한 추정이 사실이라면 이 하나로 계산 전체가 흔들립니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">넷째, 신용등급이 투자등급 아래로 내려갈 때입니다. S&amp;P는 7월에 이미 BBB-까지 내렸습니다 [업계 보도].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">다섯째, 조정 영업이익률이 40% 아래로 내려갈 때입니다. 지금 42%인데 감가상각이 더 붙으면 이 선이 먼저 흔들립니다.</p>
+
+<blockquote style="margin:30px 0;padding:18px 22px;background:#fff8e1;border-left:4px solid #ffd63d;line-height:1.9">
+<p style="margin:0 0 10px;font-weight:800">Q. 매출이 38% 늘었는데 왜 순이익은 줄었나요?</p>
+<p style="margin:0 0 22px">세금과 이자, 그리고 1년 전 일회성 이익 때문입니다. 세전이익은 62억 4,000만 달러로 1년 전과 거의 같았고 실효세율이 3.3%에서 20.5%로 오르면서 순이익이 19% 줄었습니다.</p>
+<p style="margin:0 0 10px;font-weight:800">Q. 수주잔고 6,380억 달러는 매출이 보장된 금액인가요?</p>
+<p style="margin:0 0 22px">아닙니다. 계약 금액이고 12개월 안에 매출이 되는 몫은 15%인 957억 달러입니다. 계약이 줄거나 일정이 밀리면 잔고는 그대로인데 현금만 늦어집니다.</p>
+<p style="margin:0 0 10px;font-weight:800">Q. 잉여현금흐름 -244억 달러는 위험 신호인가요?</p>
+<p style="margin:0 0 22px">지출 시점이 앞당겨진 결과입니다. 회사는 연간 설비투자 가이던스를 900억~950억 달러로 유지했고 하반기 적자는 -50억 달러로 줄어든다고 봅니다. 그 전망이 틀리면 조달 계획이 흔들립니다.</p>
+<p style="margin:0 0 10px;font-weight:800">Q. 지금 98.60달러는 싼 편인가요?</p>
+<p style="margin:0">2027회계연도 조정 주당순이익 기준 12배로 5년 평균 21배보다 낮습니다. 다만 이익이 2028회계연도 컨센서스대로 나온다는 전제이고, 그 전제의 절반이 한 고객에게 걸려 있습니다.</p>
+</blockquote>
+
+<p style="margin:0 0 18px 0;line-height:1.85">영상으로 먼저 보시려면 아래 8분짜리 정리가 같은 숫자를 순서대로 짚습니다.</p>
+<iframe width="100%" height="360" src="https://www.youtube.com/embed/z55gk5bTbGg" title="오라클 2분기 실적 정리" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+<p style="margin:12px 0 18px 0;line-height:1.7;font-size:13px;color:#8a8a8a">미국 주식 인사이더(미주인), 2026년 12월 14일, 8분 38초</p>
+
+<blockquote style="margin:34px 0;padding:20px 22px;background:#f3f6fa;border-radius:12px;line-height:1.9">
+<p style="margin:0 0 10px;font-weight:800">오늘 같은 숫자를 두고 여러분의 선택은?</p>
+<p style="margin:0 0 12px">1번, 조정 영업이익률 42%가 유지되는 지금이 분할 매수 자리인 쪽</p>
+<p style="margin:0 0 12px">2번, 2028회계연도 하반기 현금흐름이 실제로 돌아서는 것을 보고 들어가는 쪽</p>
+<p style="margin:0">댓글에 1번이나 2번을 남겨 주시면 제가 보는 3분기 확인표를 답글로 정리해 드립니다.</p>
+</blockquote>
+
+<p style="margin:0 0 8px 0;line-height:1.85">도움이 되셨다면 <strong>공감(❤️)</strong> 한 번 부탁드립니다. 다음 계산을 준비하는 데 큰 힘이 됩니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">공시 숫자와 현금흐름을 이렇게 뜯어보는 글은 <strong>[+이웃추가]</strong> 해두시면 매일 놓치지 않고 받아보실 수 있습니다.</p>
+]]></content:encoded>
+    </item>
     <item>
       <title>연말정산 미리보기 18일 종료, IRP 입금은 언제까지?</title>
       <link>https://owen-yc.github.io/posts/yearend-preview-2026-d3-20261215/</link>
