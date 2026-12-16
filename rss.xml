@@ -11,10 +11,146 @@
     <copyright>© 2026 Owen Research</copyright>
     <managingEditor>owen@owen-yc.github.io (Owen)</managingEditor>
     <webMaster>owen@owen-yc.github.io (Owen)</webMaster>
-    <lastBuildDate>Wed, 16 Dec 2026 12:10:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 23:40:00 +0900</lastBuildDate>
     <generator>Owen Research build.py</generator>
     <ttl>120</ttl>
     <atom:link href="https://owen-yc.github.io/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>TSMC 점유율 74%인데 주가는 35% 빠졌습니다, 시장이 본 세 장의 계산서</title>
+      <link>https://owen-yc.github.io/posts/tsmc-tsm-foundry-74-20261216/</link>
+      <guid isPermaLink="true">https://owen-yc.github.io/posts/tsmc-tsm-foundry-74-20261216/</guid>
+      <pubDate>Wed, 16 Dec 2026 23:40:00 +0900</pubDate>
+      <dc:creator>Owen</dc:creator>
+      <category>애널리스트 종목분석</category>
+      <category>TSMC</category>
+      <category>파운드리</category>
+      <category>CoWoS</category>
+      <category>HBM4</category>
+      <category>NVHBM</category>
+      <category>2나노</category>
+      <category>설비투자</category>
+      <category>하이퍼스케일러</category>
+      <category>감가상각</category>
+      <category>점유율</category>
+      <description>TSMC는 2026년 3분기 글로벌 파운드리 매출의 74.0%를 가져갔고 11월까지 두 달 만에 4분기 가이던스의 66.5~69.1%를 채웠습니다. 그런데 주가는 10월 5일 고점 대비 35% 빠진 317.41달러이고 2027년 예상 주당순이익 기준 배수는 13.5배입니다. 2025년 Form 20-F와 3분기 6-K, 실적 콜에서 확인한 세 장의 계산서(해외 팹 마진 희석, 2나노와 설비투자·감가상각, 고객 78%와 하이퍼스케일러 설비투자 정점)와 2027~2028년 시나리오를 정리했습니다.</description>
+      <content:encoded><![CDATA[<p class="article-dek" style="font-size:19px;font-weight:700;color:#0f172a;line-height:1.75">TSMC의 2026년 3분기 글로벌 파운드리 점유율은 74.0%입니다. 11월까지 두 달 만에 4분기 가이던스의 66.5~69.1%를 채웠습니다. 그런데 주가는 10월 고점 대비 35% 빠진 317.41달러입니다. 2025년 Form 20-F와 3분기 6-K, 실적 콜을 열어 보면 시장이 먼저 값을 매긴 세 장의 계산서가 나옵니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">TSMC는 2026년 3분기 글로벌 파운드리 매출의 74.0%를 가져갔습니다. 2위 삼성 파운드리(5.4%)와의 차이는 68.6%포인트입니다 [트렌드포스, 2026-12-10].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">11월 매출은 5,619억 1,000만 대만달러로 전년 대비 63.5% 늘었습니다. 10월과 11월 두 달만으로 4분기 달러 가이던스의 66.5~69.1%를 채웠습니다 [SEC 6-K].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">그런데 12월 15일 종가는 317.41달러입니다. 10월 5일 장중 고점(487달러대) 대비 35% 낮고 2027년 예상 주당순이익 기준 배수는 13.5배입니다. 실적과 주가가 어긋난 자리에 세 장의 계산서가 놓여 있습니다.</p>
+
+<p style="margin:0 0 18px 0;line-height:1.7;font-size:14px;color:#64748b">기준일 2026년 12월 16일 · 읽는 시간 12분 · TSMC 2025 Form 20-F, 3Q26 6-K, 3Q26 실적 콜, 트렌드포스, HBR IdeaCast</p>
+<div class="keybox" style="background:#f7f9fc;border:1px solid #e3e8ef;border-radius:14px;padding:20px 22px;margin:26px 0">
+<p style="font-weight:800;margin:0 0 10px;color:#0f172a">먼저 확인할 세 가지</p>
+<ul style="margin:0;padding-left:18px;line-height:1.95">
+<li>3분기 매출은 1조 4,942억 대만달러(467억 2,000만 달러), 영업이익률은 58.7%입니다. 7나노 이하 첨단 공정이 79%, HPC가 68%를 차지했습니다 [SEC 6-K].</li>
+<li>2026년 설비투자는 600억~640억 달러입니다. 해외 팹 마진 희석은 2026년 약 2%에서 향후 3~4%포인트로 확대됩니다 [3Q26 실적 콜].</li>
+<li>2028년 시나리오는 낙관 643달러, 기본 459달러, 비관 199달러이고 가중값은 440달러입니다. 현재가 대비 39% 높습니다 [추정/계산].</li>
+</ul>
+</div>
+<figure style="margin:0 0 10px 0"><img src="https://owen-yc.github.io/assets/images/01_thumb-tsmc-20261216.png" alt="TSMC 3분기 파운드리 점유율 74%와 10월 고점 대비 35% 빠진 주가를 비교한 표지" loading="lazy" width="1080" style="width:100%;height:auto"><figcaption style="font-size:13px;color:#8a8a8a;line-height:1.6;margin-top:2px">점유율 74%와 주가 -35% (표지: 직접 제작)</figcaption></figure>
+<p style="margin:0 0 18px 0;line-height:1.7;font-size:16px;color:#4a4a4a">이 글에는 제휴 링크가 있습니다. 링크로 결제하시면 제가 일정 수수료를 받고 이용 가격은 달라지지 않습니다.</p>
+
+<h2 id="sec-1" style="margin:46px 0 18px 0">점유율 74%는 성장이 아니라 독점의 숫자입니다</h2>
+<p style="margin:0 0 18px 0;line-height:1.85">트렌드포스가 12월 10일 내놓은 3분기 파운드리 순위에서 전 세계 10대 업체 매출 합계는 609억 4,000만 달러로 전분기보다 13.9% 늘었습니다. 분기 기준 역대 최대입니다 [트렌드포스].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">TSMC 매출은 467억 달러로 16.2% 늘었고 점유율은 72.5%에서 74.0%로 뛰었습니다. 삼성 파운드리는 34억 3,000만 달러(5.4%), SMIC는 31억 9,000만 달러(5.1%)입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">1위와 2위의 점유율 차이는 68.6%포인트로 전분기(66.6%포인트)보다 2.0%포인트 벌어졌습니다. 삼성 파운드리의 매출 증가는 자사 HBM4용 4나노 베이스 다이 등 내부 물량이 이끌었습니다 [트렌드포스].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">3분기 실적표는 더 강합니다. 매출 1조 4,942억 대만달러(467억 2,000만 달러), 매출총이익률 66.4%, 영업이익률 58.7%, 순이익률 51.1%입니다. 희석 주당순이익은 29.43대만달러(ADR 당 4.60달러)이고 자기자본이익률은 연환산 45.5%입니다 [SEC 6-K].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">매출의 79%가 7나노 이하 첨단 공정에서 나왔습니다. 2나노가 8%, 3나노가 33%, 5나노가 28%, 7나노가 10%입니다. 플랫폼별로는 HPC 68%, 스마트폰 21%, IoT 4%, 자동차 4%입니다. 북미 고객 비중은 79%이고 중국은 5%입니다.</p>
+<figure style="margin:0 0 10px 0"><img src="https://owen-yc.github.io/assets/images/02_sec-6k-3q26-20261216.png" alt="SEC EDGAR에 제출된 TSMC 3분기 실적 6-K 원문. 매출 467억 2,000만 달러, 매출총이익률 66.4%, 영업이익률 58.7%, 4분기 가이던스 523억~543억 달러" loading="lazy" width="1268" style="width:100%;height:auto"><figcaption style="font-size:13px;color:#8a8a8a;line-height:1.6;margin-top:2px">3분기 실적과 4분기 가이던스 6-K 원문 (자료: SEC EDGAR, 2026-10-15)</figcaption></figure>
+<p style="margin:0 0 18px 0;line-height:1.85">4분기 가이던스는 매출 523억~543억 달러, 매출총이익률 65~67%, 영업이익률 56.5~58.5%입니다. 회사는 2026년 연간 달러 매출이 약 44% 성장한다고 밝혔습니다 [SEC 6-K].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">월별 숫자도 가이던스를 향해 갑니다. 10월 매출 5,868억 9,000만 대만달러, 11월 매출 5,619억 1,000만 대만달러입니다. 11월은 전월보다 4.3% 줄었지만 전년 대비 63.5% 늘었습니다 [SEC 6-K, 2026-12-10].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">두 달 합계는 1조 1,488억 대만달러입니다. 환율 31.8을 적용한 4분기 가이던스(1조 6,631억~1조 7,267억 대만달러)의 66.5~69.1%에 해당합니다. 12월에 5,143억~5,779억 대만달러만 더하면 가이던스를 만족합니다 [자체 계산].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">1~11월 누적 매출은 5조 475억 대만달러로 전년 동기보다 45.3% 늘었습니다. 11개월 만에 2025년 한 해 매출(3조 8,091억 대만달러)을 32.5% 웃돈 숫자입니다.</p>
+
+<h2 id="sec-2" style="margin:46px 0 18px 0">2023년의 골을 2026년이 메웠습니다</h2>
+<p style="margin:0 0 18px 0;line-height:1.85">2025년 매출은 3조 8,091억 대만달러, 매출총이익률 59.9%, 영업이익률 50.8%, 순이익 1조 6,976억 대만달러를 기록했습니다. 자기자본이익률은 35.4%입니다 [SEC 2025 Form 20-F].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">설비투자는 1조 2,724억 대만달러(409억 달러), 영업현금흐름은 2조 2,750억 대만달러였습니다. 그래서 잉여현금흐름이 1조 265억 대만달러 남았습니다. 다섯 해 전인 2021년의 잉여현금흐름은 2,730억 대만달러였습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">반대의 해도 있었습니다. 2023년에는 매출이 4.5% 줄면서 영업이익률이 42.6%, 자기자본이익률이 26.9%까지 내려앉았습니다. 2021년 40.9%와 2022년 49.5%보다 크게 낮은 숫자입니다.</p>
+<figure style="margin:0 0 10px 0"><img src="https://owen-yc.github.io/assets/images/03_table-5y-20261216.png" alt="TSMC 2021년부터 2025년까지 5개년 재무제표와 2026년 9개월 실적 표. 매출 1조 5,874억에서 3조 8,091억 대만달러, 영업이익률 40.9%에서 59.0%" loading="lazy" width="1240" style="width:100%;height:auto"><figcaption style="font-size:13px;color:#8a8a8a;line-height:1.6;margin-top:2px">2021~2025년 20-F와 2026년 9개월 실적 (자료: SEC, 자체 정리)</figcaption></figure>
+<p style="margin:0 0 18px 0;line-height:1.85">2026년 1~3분기 누적 매출은 3조 8,987억 대만달러입니다. 9개월 만에 2025년 한 해 매출을 넘어섰습니다. 매출총이익률은 66.8%, 영업이익률은 59.0%, 순이익은 2조 421억 대만달러입니다. 3분기 단독 잉여현금흐름은 4,766억 대만달러였습니다 [SEC 6-K].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">2026년 설비투자 가이던스는 600억~640억 달러입니다. 2021~2025년 5년 설비투자 합계(5조 1,000억 대만달러)의 39%에 해당하는 금액을 한 해에 씁니다 [자체 계산]. 이 지출은 감가상각으로 몇 년 뒤에 손익계산서에 도착합니다.</p>
+
+<h2 id="sec-3" style="margin:46px 0 18px 0">고객 10곳이 78%, 1위와 2위가 36%입니다</h2>
+<p style="margin:0 0 18px 0;line-height:1.85">2025년 Form 20-F의 고객 집중 항목입니다. 상위 10개 고객이 매출의 78%를 차지했습니다. 2023년 70%, 2024년 76%에서 계속 올라갔습니다 [SEC 20-F].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">1위 고객 비중은 2023년 25%, 2024년 22%, 2025년 19%입니다. 2위 고객은 같은 기간 11%, 12%, 17%였습니다. 1위가 6%포인트 줄인 자리를 2위가 6%포인트 그대로 가져갔습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">금액은 1위 고객 7,269억 7,000만 대만달러(19%), 2위 고객 6,451억 8,000만 대만달러(17%)입니다. 20-F는 고객 이름을 밝히지 않습니다. 매출채권도 상위 10개 고객 비중이 84%입니다(2024년 93%) [SEC 20-F].</p>
+<figure style="margin:0 0 10px 0"><img src="https://owen-yc.github.io/assets/images/04_sec-20f-customers-20261216.png" alt="SEC EDGAR 2025 Form 20-F 고객 집중 조항 실화면. 상위 10개 고객이 2023년 70%, 2024년 76%, 2025년 78%이고 1위 고객이 19%, 2위 고객이 17%" loading="lazy" width="1240" style="width:100%;height:auto"><figcaption style="font-size:13px;color:#8a8a8a;line-height:1.6;margin-top:2px">2025 Form 20-F 고객 집중 조항 (자료: SEC EDGAR, 2026-04-16)</figcaption></figure>
+<p style="margin:0 0 18px 0;line-height:1.85">매출 구조는 HPC로 더 기울었습니다. 2025년 HPC 58%, 스마트폰 29%였는데 2026년 3분기에는 HPC 68%, 스마트폰 21%가 됐습니다 [SEC 6-K]. 2025년 웨이퍼 출하량은 1,502만 장(12인치 환산), 고객은 534곳이었습니다.</p>
+<figure style="margin:0 0 10px 0"><img src="https://owen-yc.github.io/assets/images/05_table-mix-20261216.png" alt="고객 집중도 추이와 2025년 및 2026년 3분기 플랫폼 구성, 기술 구성을 정리한 표" loading="lazy" width="1240" style="width:100%;height:auto"><figcaption style="font-size:13px;color:#8a8a8a;line-height:1.6;margin-top:2px">고객 집중도와 플랫폼·기술 구성 (자료: 20-F·3Q26 6-K)</figcaption></figure>
+<p style="margin:0 0 18px 0;line-height:1.85">HBM4와 메모리 쪽 숫자는 <a href="https://owen-yc.github.io/posts/sk-hynix-000660-buyback-20261211/" style="color:#0f5257">SK하이닉스 자사주와 HBM4 분석</a>, <a href="https://owen-yc.github.io/posts/samsung-electronics-modexus-20261210/" style="color:#0f5257">삼성전자 19조 냉각 인수 분석</a>, <a href="https://owen-yc.github.io/posts/semco-009150-3q26/" style="color:#0f5257">삼성전기 이익의 질 분석</a>에서 이어 보실 수 있습니다.</p>
+
+<h2 id="sec-4" style="margin:46px 0 18px 0">NVHBM도 CoWoS도 TSMC 한 곳을 거칩니다</h2>
+<p style="margin:0 0 18px 0;line-height:1.85">TSMC에 겹친 병목은 3곳입니다. 3나노 베이스 다이와 CoWoS 패키징, 그리고 ABF 기판입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">엔비디아가 8월 공개한 커스텀 HBM인 NVHBM의 베이스 다이를 삼성·SK하이닉스·마이크론 모두 TSMC 3나노로 만들도록 요청했습니다. 서울경제 보도를 트렌드포스가 10월 19일 전했습니다 [트렌드포스].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">삼성과 마이크론은 요청을 받아들였고 2027년 양산을 목표로 합니다. SK하이닉스는 HBM4 베이스 다이에 TSMC 12나노를 썼고 HBM4E부터 3나노로 옮깁니다. NVHBM은 표준 HBM4E보다 대역폭이 최대 30% 높고 전력은 15% 낮습니다 [엔비디아 발표].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">수율 차이도 근거입니다. 트렌드포스가 서울경제 보도를 인용해 전한 업계 추정으로는 TSMC 3나노 수율이 90%를 넘고 삼성 2나노 수율은 60% 안팎입니다 [트렌드포스, 2026-10-19]. 삼성 파운드리는 자사 HBM4 베이스 다이는 4나노로 만들면서도 NVHBM용은 TSMC 3나노를 함께 쓰기로 했습니다.</p>
+<figure style="margin:0 0 10px 0"><img src="https://owen-yc.github.io/assets/images/06_flow-scm-20261216.svg" alt="AI 가속기 공급망 5단계 구조도. 설계, 로직 웨이퍼, HBM 베이스 다이, CoWoS 패키징, 기판 조립 가운데 TSMC 병목 세 곳을 표시" loading="lazy" width="1240" style="width:100%;height:auto"><figcaption style="font-size:13px;color:#8a8a8a;line-height:1.6;margin-top:2px">AI 가속기 공급망 5단계와 병목 3곳 (자료: 직접 제작)</figcaption></figure>
+<p style="margin:0 0 18px 0;line-height:1.85">CoWoS 월 생산능력은 2026년 말 약 13만 장에서 2028년 말 약 26만 장으로 늘어날 전망입니다 [경제일보·트렌드포스 추정]. 회사는 월 장수를 공개하지 않으므로 이 숫자는 모두 외부 추정입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">수요는 더 빠릅니다. 모간스탠리는 2027년 CoWoS 수요를 250만 9,000장으로 추정했습니다. 2026년 139만 4,000장에서 80% 늘어난 숫자입니다 [모간스탠리, 2026-09].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">기관에 따라 2027년 부족분을 약 70만 장으로 보고 수요의 30% 이상으로 계산합니다. KGI는 증설 상향을 반영해 부족률을 15~20%로 낮춰 봤습니다 [KGI, 2026-09-15]. KGI는 ABF 기판 공급이 전년 대비 25~30%, HBM이 45~50% 늘어나는 데 그쳐 CoWoS 증설 속도(70.9%)를 따라가지 못하는 것도 2027년 제약으로 봤습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">대안도 있습니다. 인텔 EMIB-T는 2027년 월 1만 5,000~2만 장, 2028년 4만~4만 5,000장의 CoWoS급 능력을 목표로 합니다 [경제일보·트렌드포스]. 그래도 2027년 수요 250만 장을 채우기에는 규모가 작습니다.</p>
+
+<h2 id="sec-5" style="margin:46px 0 18px 0">경쟁사는 점유율보다 수익성에서 밀립니다</h2>
+<p style="margin:0 0 18px 0;line-height:1.85">3분기 숫자를 나란히 놓으면 차이가 선명합니다. TSMC 매출총이익률 66.4%, 영업이익률 58.7%입니다. SMIC는 매출 31억 9,000만 달러에 매출총이익률 29.9%, 영업이익률 22.3%입니다 [SMIC 3Q26 실적 발표].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">인텔 파운드리는 부문 매출 67억 달러를 기록했지만 영업손실이 18억 5,300만 달러였습니다. 영업이익률로 환산하면 -27.7%입니다. 그중 외부 고객 매출은 4억 1,100만 달러로 약 6%에 그쳤습니다 [인텔 3Q26 10-Q].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">삼성 파운드리 영업이익은 따로 공개되지 않습니다. 삼성전자 전체 영업이익률 55.0%는 메모리 호황이 만든 숫자여서 파운드리와 직접 비교하면 안 됩니다 [삼성전자 3Q26 실적].</p>
+<figure style="margin:0 0 10px 0"><img src="https://owen-yc.github.io/assets/images/07_table-peers-20261216.png" alt="파운드리 4사 3분기 비교 표. TSMC 매출 467억 달러 영업이익률 58.7%, 삼성 파운드리 34억 달러 5.4%, 인텔 파운드리 영업이익률 -27.7%, SMIC 22.3%" loading="lazy" width="1240" style="width:100%;height:auto"><figcaption style="font-size:13px;color:#8a8a8a;line-height:1.6;margin-top:2px">파운드리 4사 3분기 실적 비교 (자료: 각사 발표·트렌드포스)</figcaption></figure>
+<p style="margin:0 0 18px 0;line-height:1.85">점유율 74%는 결과이고 원인은 수율과 원가입니다. TSMC 3나노 수율은 90%를 넘고 삼성 2나노는 60% 안팎으로 추정됩니다 [트렌드포스, 2026-10-19]. SMIC는 8인치 환산 월 생산능력 111만 7,000장에 가동률 97.3%를 기록했지만 3분기 설비투자는 10억 9,430만 달러로 TSMC의 분기 실적과 규모가 다릅니다 [SMIC 3Q26].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">밸류에이션은 반대로 갑니다. 12월 15일 종가 317.41달러는 2027년 예상 주당순이익 23.42달러의 13.5배입니다. S&amp;P 500의 21~23배보다 낮습니다. 기관 평균 목표주가는 590.09달러이고 20곳이 매수, 1곳이 보유 의견입니다 [야후파이낸스·24/7월스트리트].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">골드만삭스는 12월 15일 ADR 목표주가를 660달러에서 700달러로 올렸습니다. 2027년 예상 이익의 23.2배를 적용한 값이고 2028년 예상 이익 기준으로는 10.8배입니다 [골드만삭스].</p>
+
+<h2 id="sec-6" style="margin:46px 0 18px 0">시장이 먼저 값을 매긴 세 장의 계산서</h2>
+<p style="margin:0 0 18px 0;line-height:1.85">실적이 이만큼 좋은데 주가가 35% 빠진 이유는 이익 전망이 아니라 미래 원가표에 있습니다. 세 가지를 순서대로 보겠습니다.</p>
+<h3 style="margin:34px 0 14px 0">첫 장: 해외 팹의 원가표</h3>
+<p style="margin:0 0 18px 0;line-height:1.85">3분기 매출총이익률은 66.4%로 전분기보다 1.3%포인트 내렸습니다. 회사는 2나노 초기 램프와 해외 팹을 원인으로 들었습니다 [3Q26 실적 콜]. 최고재무책임자 웬델 황은 2026년 해외 팹 마진 희석을 약 2%로 보고, 향후 몇 년 안에 3~4%포인트로 벌어진다고 말했습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">창업자 모리스 창은 12월 8일 HBR IdeaCast에서 애리조나의 단위 생산원가가 대만의 약 두 배라고 밝혔습니다. 3년 전보다는 줄었다고 덧붙였습니다 [HBR IdeaCast].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">숫자로 환산해 보겠습니다. 매출 2,300억 달러에 마진 희석 4%포인트를 적용하면 매출총이익 92억 달러가 사라집니다. 법인세율 20%를 적용하면 73억 6,000만 달러, ADR 한 주당 1.42달러입니다. 2027년 예상 주당순이익 23.42달러의 6.1%입니다 [추정/계산].</p>
+<h3 style="margin:34px 0 14px 0">둘째 장: 2나노와 감가상각</h3>
+<p style="margin:0 0 18px 0;line-height:1.85">2026년 설비투자 가이던스는 600억~640억 달러입니다. 2025년 409억 달러에서 47~57% 늘었고 회사는 2026~2028년 설비투자가 과거 3년보다 훨씬 크다고 밝혔습니다 [3Q26 실적 콜]. 모간스탠리는 2027년 830억 달러, 2028년 920억 달러를 추정합니다 [모간스탠리, 2026-10-30].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">감가상각은 뒤따라옵니다. 2025년 감가상각비는 6,881억 대만달러로 매출의 18.1%였습니다. 2021년 4,142억 대만달러에서 매년 늘었습니다 [SEC 20-F]. 2026년 설비투자 620억 달러를 5년 정액으로 나누면 매년 124억 달러가 더해집니다. 2025년 감가상각비 221억 달러의 56%에 해당합니다 [추정/계산].</p>
+<figure style="margin:0 0 10px 0"><img src="https://owen-yc.github.io/assets/images/09_chart-capex-20261216.png" alt="TSMC 설비투자와 감가상각비 추이. 설비투자가 2025년 1조 2,724억 대만달러에서 2026년 1조 9,700억 대만달러로 늘고 감가상각비는 6,881억 대만달러" loading="lazy" width="1240" style="width:100%;height:auto"><figcaption style="font-size:13px;color:#8a8a8a;line-height:1.6;margin-top:2px">설비투자와 감가상각비 추이 (자료: SEC 20-F·3Q26 실적 발표)</figcaption></figure>
+<h3 style="margin:34px 0 14px 0">셋째 장: 고객 78%와 설비투자 정점</h3>
+<p style="margin:0 0 18px 0;line-height:1.85">상위 10개 고객이 매출의 78%이고 1위 고객이 19%입니다 [SEC 20-F]. 11월 19일 발효된 미국 BIS 규정으로 TSMC는 중국 설계 고객의 16나노 이하 주문을 허가 없이 받지 않습니다 [로이터, 2026-11-19]. 중국 비중은 3분기 매출의 5%입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">그런데 11월 매출이 전월 대비 4.3% 줄면서 우려가 커졌습니다. 번스타인은 중국 16·14나노 중단 여파로 12월이 통상 계절성을 따르면 4분기 매출이 가이던스 중간값보다 2% 낮을 수 있다고 봤습니다 [마켓워치, 2026-12-11].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">더 큰 변수는 하이퍼스케일러 설비투자입니다. 2027년 증가율은 40~44%로 추정되지만 2028년에는 10% 안팎으로 꺾인다는 전망이 나옵니다 [JP모건·블룸버그 인텔리전스]. 골드만삭스는 2027년 1조 2,000억 달러에서 2028년 증가율이 12%로 둔화한다고 봤습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">JP모건 M&amp;A 책임자는 12월 14일 “내년에 최대 속도에 도달한다”고 말했습니다 [CNBC]. 12월 10일 Nscale이 웨스트버지니아 데이터센터 공사를 일시 중단하자 다음 날 대만 가중지수가 5.1% 빠졌고 TSMC도 4.5% 하락했습니다 [마켓워치]. 12월 3일 월스트리트저널은 오픈AI의 11월 연환산 매출이 내부 목표에 못 미쳤다고 보도했습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">주가가 35% 빠진 것은 이익 전망이 꺾여서가 아닙니다. 2027년 예상 주당순이익은 오히려 올라갔습니다. 고점의 예상 배수 20.8배가 13.5배로 내려온 것입니다 [자체 계산].</p>
+
+<h2 id="sec-7" style="margin:46px 0 18px 0">2027~2028년 시나리오: 643 / 459 / 199달러</h2>
+<p style="margin:0 0 18px 0;line-height:1.85">2026년 매출은 회사 가이던스대로 1,748억 달러로 잡았습니다. 발행주식은 259억 3,000만 주이고 ADR 1주가 보통주 5주입니다. 2028년 순이익률과 적용 배수로 세 갈래를 계산했습니다.</p>
+<figure style="margin:0 0 10px 0"><img src="https://owen-yc.github.io/assets/images/08_table-scenario-20261216.png" alt="TSMC 2027~2028년 시나리오 표. 낙관 타겟 643달러, 기본 459달러, 비관 199달러, 가중 440달러" loading="lazy" width="1240" style="width:100%;height:auto"><figcaption style="font-size:13px;color:#8a8a8a;line-height:1.6;margin-top:2px">2027~2028년 시나리오와 검산 (자료: 자체 계산)</figcaption></figure>
+<p style="margin:0 0 18px 0;line-height:1.85">낙관은 2027년 매출 2,412억 달러(38% 증가), 2028년 3,088억 달러(28% 증가), 순이익률 54%입니다. 2028년 ADR 주당순이익 32.15달러에 배수 20배를 적용해 643달러를 계산했습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">기본은 2027년 2,290억 달러(31% 증가), 2028년 2,748억 달러(20% 증가), 순이익률 51%입니다. 주당순이익 27.02달러에 17배를 적용하면 459달러입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">비관은 2027년 1,958억 달러(12% 증가), 2028년 1,997억 달러(2% 증가), 순이익률 43%입니다. 주당순이익 16.56달러에 12배를 적용하면 199달러입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">25 대 50 대 25의 가중치를 주면 440달러입니다. 12월 15일 종가보다 39% 높습니다 [추정/계산]. 컨센서스 2027년 주당순이익 23.42달러, 2028년 29.88달러는 기본과 낙관 사이에 있습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">시나리오가 틀리는 조건도 적어 둡니다. 낙관은 2027년 설비투자 축소나 고객 증설 둔화가 오면 무효입니다. 기본은 2027년 매출 성장률이 30% 안팎이고 매출총이익률이 63~67%에 머무는 경우입니다. 비관은 2028년 매출이 정체되고 해외 팹 희석이 4%포인트를 넘거나 고객 이탈이 생기는 경우입니다.</p>
+
+<h2 id="sec-8" style="margin:46px 0 18px 0">1월에 확인할 네 개의 숫자</h2>
+<p style="margin:0 0 18px 0;line-height:1.85"><strong>첫째는 12월 매출입니다.</strong> 1월 초에 나옵니다. 4분기 가이던스 하단에 맞추려면 12월 매출이 5,143억 대만달러, 상단에 맞추려면 5,779억 대만달러가 필요합니다 [자체 계산].</p>
+<p style="margin:0 0 18px 0;line-height:1.85"><strong>둘째는 4분기 실적입니다.</strong> 1월 중순에 나옵니다. 매출총이익률 가이던스 65~67%와 영업이익률 56.5~58.5%가 지켜지는지, 2027년 설비투자 가이던스가 얼마인지 확인하면 됩니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85"><strong>셋째는 해외 팹 희석입니다.</strong> 2026년 약 2%에서 2027년 3~4%포인트로 넓어지는지가 매출총이익률 설명에 숫자로 드러납니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85"><strong>넷째는 CoWoS와 HBM4, ABF 기판입니다.</strong> 2027년 부족분과 고객 설비투자 지침이 같이 나오면 시나리오의 매출 가정을 다시 잡아야 합니다.</p>
+<div style="margin:34px 0 22px 0;padding:20px 22px;background:#f8fafc;border-left:4px solid #0f172a;border-radius:0 12px 12px 0">
+<p style="margin:0 0 10px 0;font-weight:800;color:#0f172a">저라면 4분기 실적에서 매출보다 매출총이익률의 설명을 먼저 봅니다</p>
+<p style="margin:0 0 10px 0;line-height:1.85;color:#334155">매출총이익률이 가이던스 65~67% 안에 들어오면서 해외 팹 희석이 몇 퍼센트포인트인지 밝히면 2027년의 3~4%포인트가 숫자로 확인됩니다.</p>
+<p style="margin:0;line-height:1.85;color:#334155">반대로 13.5배만 보고 싸다고 판단하면 2028년 증설 도착과 가격 하락 위험을 놓칩니다. 실적이 좋아도 증설이 완공되는 해에는 가동률과 가격이 같은 방향으로 움직이지 않을 수 있습니다.</p>
+</div>
+
+<div style="margin:30px 0 10px 0;position:relative;width:100%;aspect-ratio:16/9;background:#0f172a;border-radius:12px;overflow:hidden">
+<iframe src="https://www.youtube.com/embed/CBT4_lFf7mQ" title="2027년 두 차례 가격 인상 준비 TSMC, AI 수요 우려 맞나? (IT의 신 이형수)" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe>
+</div>
+<p style="margin:0 0 22px 0;font-size:13px;color:#8a8a8a;line-height:1.6">TSMC의 2027년 가격 인상 준비와 AI 수요 논점을 짚은 영상입니다 (IT의 신 이형수, 2026-12-11)</p>
+
+<div style="margin:34px 0 18px 0;padding:20px 22px;border:1px solid #e3e8ef;border-radius:12px">
+<p style="margin:0 0 8px 0;font-weight:800;color:#0f172a">공시 원문과 점유율 표</p>
+<p style="margin:0 0 12px 0;line-height:1.8;color:#475569">수치는 직접 확인하실 수 있게 원문 주소를 남깁니다. 3분기 실적은 6-K, 고객 집중은 2025년 20-F, 점유율은 트렌드포스 보도자료입니다.</p>
+<p style="margin:0;line-height:1.9"><a href="https://www.sec.gov/Archives/edgar/data/1046179/000104617926000726/a3q26e_withguidancexfinal.htm" style="color:#0f5257;font-weight:700">3Q26 6-K 원문 (sec.gov로 이동)</a> · <a href="https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm" style="color:#0f5257;font-weight:700">2025 Form 20-F (sec.gov로 이동)</a> · <a href="https://www.trendforce.com/presscenter/news/20261210-13349.html" style="color:#0f5257;font-weight:700">트렌드포스 3Q26 보도자료 (trendforce.com으로 이동)</a></p>
+</div>
+<p style="margin:30px 0 14px 0;line-height:1.85;font-weight:700;color:#0f172a">1월 실적에서 무엇을 먼저 확인하시겠습니까? 댓글에 1번이나 2번만 남겨 주세요. 제가 보는 확인표를 답글로 정리해 두겠습니다. (1번: 해외 팹 마진 희석 / 2번: 2027년 설비투자 가이던스)</p>
+<p style="margin:0 0 18px 0;line-height:1.7;font-size:14px;color:#64748b">[출처: TSMC 3Q26 6-K(SEC EDGAR, 2026-10-15), TSMC 11월 매출 6-K(2026-12-10), TSMC 2025 Form 20-F(2026-04-16), TSMC 3Q26 실적 콜(2026-10-15), 트렌드포스 3Q26 파운드리 순위(2026-12-10), 트렌드포스 NVHBM 보도(2026-10-19), HBR IdeaCast(2026-12-08), 로이터(2026-11-19), 마켓워치(2026-12-11), CNBC(2026-12-14), 골드만삭스(2026-12-15), 모간스탠리(2026-10-30), KGI(2026-09-15), 인텔 3Q26 10-Q, SMIC 3Q26 실적 발표, 2026-12-16 확인]</p>
+<p style="margin:0 0 18px 0;line-height:1.85;font-size:15px;color:#555555">※ 이 글은 2026년 12월 16일까지 공개된 자료를 정리한 리서치 노트이고 특정 종목의 매수나 매도를 권하지 않습니다. 시나리오 숫자는 자체 모델로 계산한 값이라 실제와 달라질 수 있습니다.</p>
+]]></content:encoded>
+    </item>
     <item>
       <title>건강보험료율은 그대로인데 1월 급여에서 8,319원이 더 빠집니다</title>
       <link>https://owen-yc.github.io/posts/four-insurance-2027-paycheck-20261216/</link>
