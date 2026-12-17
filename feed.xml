@@ -5,8 +5,17 @@
   <link href="https://owen-yc.github.io/feed.xml" rel="self"/>
   <link href="https://owen-yc.github.io/"/>
   <id>https://owen-yc.github.io/</id>
-  <updated>2026-12-17T11:40:00+09:00</updated>
+  <updated>2026-12-17T21:58:00+09:00</updated>
   <author><name>Owen</name><uri>https://owen-yc.github.io/about/</uri></author>
+  <entry>
+    <title>미국주식 양도세 12월 30일 밤에 팔면 내년 세금입니다</title>
+    <link href="https://owen-yc.github.io/posts/us-stock-tax-deadline-20261217/"/>
+    <id>https://owen-yc.github.io/posts/us-stock-tax-deadline-20261217/</id>
+    <updated>2026-12-17T21:58:00+09:00</updated>
+    <published>2026-12-17T21:58:00+09:00</published>
+    <summary>2026년 미국주식 양도소득세는 12월 31일 결제분까지 들어갑니다. 미국 결제는 하루인데 국내 계좌는 이틀로 잡혀서 마지막 매도일은 현지 12월 29일이고, 토스증권은 한국시간 12월 30일 오전 9시 50분을 마감으로 적었습니다. 남은 정규장 8회 안에서 250만 원 공제와 22%를 어떻게 쓰는지 계산해 봤습니다.</summary>
+    <category term="MONEY·LIFE"/>
+  </entry>
   <entry>
     <title>애플이 마이크론에 건 11조 5,000억에 HBM은 한 톨도 없습니다</title>
     <link href="https://owen-yc.github.io/posts/apple-micron-8-5b-hbm-20261217/"/>
@@ -296,12 +305,12 @@
     <category term="MONEY·LIFE"/>
   </entry>
   <entry>
-    <title>미국주식 양도소득세 2026: 12월 30일 매도와 T+1 결제, 250만 원 공제</title>
+    <title>미국주식 양도소득세 2026: 12월 29일 매도와 T+2 결제, 250만 원 공제</title>
     <link href="https://owen-yc.github.io/posts/us-stock-tax-dec30-2026/"/>
     <id>https://owen-yc.github.io/posts/us-stock-tax-dec30-2026/</id>
-    <updated>2026-12-03T10:57:00+09:00</updated>
+    <updated>2026-12-17T21:58:00+09:00</updated>
     <published>2026-12-03T10:57:00+09:00</published>
-    <summary>양도소득세는 판 날이 아니라 결제된 날로 연도가 갈린다. 미국은 T+1이라 12월 30일 미장이 실질 마지노선이다. 250만 원 공제와 22%, 손익통산, 재매수 함정까지 숫자로 정리했다.</summary>
+    <summary>양도소득세는 판 날이 아니라 결제된 날로 연도가 갈린다. 미국 결제는 T+1인데 국내 계좌는 T+2로 잡혀서, 2026년 귀속 마지막 매도일은 현지 12월 29일이다. 250만 원 공제와 22%, 손익통산, 재매수 함정까지 숫자로 정리했다.</summary>
     <category term="GLOBAL MACRO"/>
   </entry>
   <entry>
