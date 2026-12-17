@@ -1645,7 +1645,9 @@ def build_post(p):
     raw = read(os.path.join("content", p["body"]))
     body_html, toc = add_heading_ids(raw)
     if p.get("faq"):
-        toc = toc + [("faq", "자주 묻는 질문")]
+        # 본문에 이미 '자주 묻는 질문' 절이 있으면 목차에 같은 이름이 두 번 들어가지 않게 한다.
+        if not any(strip_tags(t).strip() == "자주 묻는 질문" for _, t in toc):
+            toc = toc + [("faq", "자주 묻는 질문")]
     if revenue_on(p):
         if CAT_PARTNER.get(p["category"]):
             body_html = build_revenue_inline(p, body_html)
