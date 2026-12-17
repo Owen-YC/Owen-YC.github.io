@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>직장인 퀀트 백테스트 툴킷 | 내 전략이 통하는지 30분 만에 확인</title>
-<meta name="description" content="이동평균선·RSI 전략을 파이썬으로 직접 돌려보는 백테스트 툴킷. 백테스트 엔진 + 과매도 스크리너 + 검증 매뉴얼 PDF(27쪽). SPY·QQQ 실측 결과와 재현 명령어 수록. 수익 보장 없음, 대신 시간을 아껴드립니다.">
+<meta name="description" content="이동평균선·RSI 전략을 파이썬으로 직접 돌려보는 백테스트 툴킷. 백테스트 엔진 + 과매도 스크리너 + 함정 가이드 PDF(46쪽). SPY·QQQ 실측 결과와 재현 명령어 수록. 수익 보장 없음, 대신 시간을 아껴드립니다.">
 <meta name="keywords" content="백테스트, 퀀트, 파이썬, 주식, ETF, CAGR, MDD, 샤프지수, 과최적화, 생존자편향, 직장인 투자">
 <link rel="canonical" href="https://owen-yc.github.io/toolkit/">
 <meta name="author" content="Owen">
@@ -14,7 +14,7 @@
 <meta property="og:site_name" content="Owen Research">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:title" content="직장인 퀀트 백테스트 툴킷 | 그 전략, 진짜 통할까?">
-<meta property="og:description" content="백테스트 엔진 + 과매도 스크리너 + 검증 매뉴얼 PDF 27쪽. SPY·QQQ 실측 결과로 직접 확인하는 도구입니다.">
+<meta property="og:description" content="백테스트 엔진 + 과매도 스크리너 + 함정 가이드 PDF 46쪽. SPY·QQQ 실측 결과로 직접 확인하는 도구입니다.">
 <meta property="og:url" content="https://owen-yc.github.io/toolkit/">
 <meta property="og:image" content="https://owen-yc.github.io/toolkit/assets/og_toolkit.jpg">
 <meta property="og:image:width" content="1200">
@@ -189,16 +189,16 @@
       <h1>그 전략,<br><span class="gold">진짜 통할까?</span></h1>
       <p class="lead">유튜브에서 본 이동평균선 전략을 그대로 따라 해도 될까요. 백테스트로 30분 만에 확인하는 파이썬 도구와 함정 가이드입니다. 결과는 예쁘게 포장하지 않습니다.</p>
       <div class="chips">
-        <span class="chip">9장 · 부록 3종 · 27쪽</span>
+        <span class="chip">9장 · 부록 4종 · 46쪽</span>
         <span class="chip">실행 코드 2종</span>
         <span class="chip">SPY · QQQ 실측</span>
         <span class="chip">설치 20분</span>
       </div>
       <div class="actions">
-        <a class="btn btn-primary" href="https://kmong.com/gig/894187" target="_blank" rel="noopener" data-cta="hero-primary">크몽에서 구매하기</a>
+        <a class="btn btn-primary" href="#buy" data-cta="hero-primary">구매하기 ($29부터)</a>
         <a class="btn btn-ghost" href="#toc">목차부터 보기</a>
       </div>
-      <p class="hero-note">※ 한국어판 PDF(27쪽)와 실행 코드 2종은 크몽에서, 영문판은 Gumroad에서 구매하실 수 있습니다.</p>
+      <p class="hero-note">※ 영문판은 Gumroad에서 바로 구매하실 수 있습니다($29~$49). 한국어판은 준비하고 있습니다.</p>
     </div>
     <div class="cover">
       <img src="assets/01_cover.jpg" alt="직장인 퀀트 백테스트 툴킷 표지 — 그 전략, 진짜 통할까?" width="1600" height="1600">
@@ -266,13 +266,13 @@
       </div>
       <div class="card">
         <span class="num">03</span>
-        <h3>검증 매뉴얼 PDF</h3>
+        <h3>함정 가이드 PDF</h3>
         <ul>
-          <li>9장 본문 + 부록 3종, 27쪽</li>
+          <li>9장 본문 + 부록 4종, 46쪽</li>
           <li>생존자 편향 · 비용 · 낙폭 · 과최적화 · 실전 적용</li>
-          <li>모든 표에 재현 명령어와 검증 기록을 붙였습니다</li>
+          <li>모든 표에 재현 명령어를 붙였습니다</li>
         </ul>
-        <div class="file">Owen_Quant_Toolkit_Guide_v2.pdf</div>
+        <div class="file">Owen_Quant_Toolkit_Guide.pdf</div>
       </div>
     </div>
   </div>
@@ -291,12 +291,12 @@
           <tr><th>티커</th><th>규칙 CAGR</th><th>규칙 MDD</th><th>규칙 샤프</th><th>단순보유 CAGR</th><th>단순보유 MDD</th><th>단순보유 샤프</th></tr>
         </thead>
         <tbody>
-          <tr><td>SPY</td><td>6.57%</td><td class="down">-14.68%</td><td>0.68</td><td>13.97%</td><td>-33.72%</td><td>0.82</td></tr>
-          <tr><td>QQQ</td><td>11.42%</td><td class="down">-19.75%</td><td>0.96</td><td>18.38%</td><td>-35.12%</td><td>0.86</td></tr>
+          <tr><td>SPY</td><td>6.63%</td><td class="down">-14.68%</td><td>0.69</td><td>14.33%</td><td>-33.72%</td><td>0.84</td></tr>
+          <tr><td>QQQ</td><td>11.44%</td><td class="down">-19.75%</td><td>0.96</td><td>18.65%</td><td>-35.12%</td><td>0.87</td></tr>
         </tbody>
       </table>
     </div>
-    <p class="tnote">규칙: 종가 &gt; 200일선, 50일선 &gt; 200일선, RSI(14) ≤ 70, 목표 변동성 연 15%, 회전 1회 10bps. 기간 2016-01-04 ~ 2026-12-11. 누적수익률은 SPY 규칙 100.4% vs 단순보유 317.2%, QQQ 규칙 225.6% vs 531.1%입니다.</p>
+    <p class="tnote">규칙: 종가 &gt; 200일선, 50일선 &gt; 200일선, RSI(14) ≤ 70, 목표 변동성 연 15%, 회전 1회 10bps. 기간 2016-01-04 ~ 2026-12-04. 누적수익률은 SPY 규칙 101.4% vs 단순보유 330.7%, QQQ 규칙 225.6% vs 544.7%입니다.</p>
     <div class="callout">
       <strong>수익은 낮고, 낙폭은 절반.</strong> 이게 실패가 아니라 정상입니다. 시장에 63%만 노출되니 수익이 낮은 것은 당연하고, 대신 -33.7%였던 낙폭이 -14.7%로 줄었습니다. 이 거래가 본인에게 맞는지 판단하는 것이 백테스트를 돌리는 진짜 이유입니다.
     </div>
@@ -342,18 +342,18 @@
       <p class="sec-sub">읽는 순서를 세 갈래로 나눠 두었습니다. 30분 코스, 반나절 코스, 하루 코스.</p>
     </div>
     <div class="toc">
-      <div class="toc-item"><span class="no">1</span><span><span class="t">백테스트가 거짓말하는 다섯 경로</span><span class="d">생존자 편향, 미래 정보, 비용, 과최적화, 표본 하나</span></span></div>
-      <div class="toc-item"><span class="no">2</span><span><span class="t">실측 기준선: SPY와 QQQ, 10.9년</span><span class="d">규칙, 에쿼티 커브, 연도별 수익률, 3년 롤링</span></span></div>
-      <div class="toc-item"><span class="no">3</span><span><span class="t">30분 첫 실행</span><span class="d">설치, 첫 실행, 결과 파일, 손으로 확인하는 거래 한 건</span></span></div>
-      <div class="toc-item"><span class="no">4</span><span><span class="t">비용: 0과 50bps 사이</span><span class="d">회전율, 비용 민감도, 회계 검산, 리밸런싱 주기</span></span></div>
-      <div class="toc-item"><span class="no">5</span><span><span class="t">생존자 편향</span><span class="d">세 가지 형태, ETF 우회의 함정, 확인 절차</span></span></div>
-      <div class="toc-item"><span class="no">6</span><span><span class="t">낙폭과 회복</span><span class="d">회복의 산수, 실측 5대 구간, 계좌 금액</span></span></div>
-      <div class="toc-item"><span class="no">7</span><span><span class="t">과최적화</span><span class="d">12조합 격자, 워크포워드, 다중검정</span></span></div>
-      <div class="toc-item"><span class="no">8</span><span><span class="t">후보를 뽑는 스크리너</span><span class="d">상태 판정, 실행 결과, CSV 다루기</span></span></div>
-      <div class="toc-item"><span class="no">9</span><span><span class="t">실전 적용</span><span class="d">규칙 한 장, 20회 기록, 무효화 조건</span></span></div>
-      <div class="toc-item"><span class="no">+</span><span><span class="t">부록 A~C</span><span class="d">그림·표 목록 · 실행 환경과 검증 기록 · 고지</span></span></div>
+      <div class="toc-item"><span class="no">1</span><span><span class="t">백테스트는 왜 거짓말을 하는가</span><span class="d">좋아 보이는 결과의 정체, 세 가지 간극</span></span></div>
+      <div class="toc-item"><span class="no">2</span><span><span class="t">첫 백테스트 30분</span><span class="d">설치, 첫 실행, 결과표 읽는 법</span></span></div>
+      <div class="toc-item"><span class="no">3</span><span><span class="t">생존자 편향</span><span class="d">지수 교체, 티커 재사용, 확인 3가지</span></span></div>
+      <div class="toc-item"><span class="no">4</span><span><span class="t">비용을 넣지 않은 백테스트</span><span class="d">회전율, 세금, 비용 반영 실습</span></span></div>
+      <div class="toc-item"><span class="no">5</span><span><span class="t">최대낙폭(MDD) 관리</span><span class="d">회복의 산수, 변동성 타깃, 규칙 만들기</span></span></div>
+      <div class="toc-item"><span class="no">6</span><span><span class="t">과최적화</span><span class="d">민감도 표, 워크포워드, 아웃오브샘플</span></span></div>
+      <div class="toc-item"><span class="no">7</span><span><span class="t">전략을 비교하는 법</span><span class="d">같은 기간·비용·벤치마크, 샤프와 칼마</span></span></div>
+      <div class="toc-item"><span class="no">8</span><span><span class="t">스크리너 만들기</span><span class="d">RSI·200일선, 후보를 신호로 착각하지 않기</span></span></div>
+      <div class="toc-item"><span class="no">9</span><span><span class="t">실전 적용</span><span class="d">소액 검증 순서, 기록, 3개월 점검표</span></span></div>
+      <div class="toc-item"><span class="no">+</span><span><span class="t">부록 A~D</span><span class="d">명령어 모음 · 오류 20개 · 체크리스트 12항목 · 용어집</span></span></div>
     </div>
-    <p class="toc-foot">27쪽 · 표지와 목차 포함 · A4 PDF</p>
+    <p class="toc-foot">46쪽 · 표지와 목차 포함 · A4 PDF</p>
   </div>
 </section>
 
@@ -423,12 +423,10 @@
 <section class="alt" id="buy">
   <div class="wrap">
     <div class="box">
-      <span class="eyebrow" style="color:#e8a33d">Buy · 국내와 해외</span>
-      <h2>한국어판은 크몽에서, 영문판은 Gumroad에서</h2>
-      <p>한국어판은 27쪽 검증 매뉴얼과 파이썬 도구 2종으로 구성됩니다. 실측 결과와 검증 기록을 그대로 실었고, 표마다 재현 명령이 붙어 있습니다.
-      영문판은 54쪽 가이드와 도구 2종, 실행 예시로 구성됩니다. 세 가지 모두 내용은 같고, Early Bird $29는 수량 한정, Complete $39는 기본, Lab $49는 응원 가격입니다.</p>
+      <span class="eyebrow" style="color:#e8a33d">Buy · Gumroad</span>
+      <h2>영문판은 Gumroad에서 바로 구매하실 수 있습니다</h2>
+      <p>영문판은 54쪽 가이드와 파이썬 도구 2종, 실행 예시로 구성됩니다. 세 가지 모두 내용은 같고, Early Bird $29는 수량 한정, Complete $39는 기본, Lab $49는 응원 가격입니다. 결제하면 파일을 바로 내려받으실 수 있습니다. 이 페이지가 설명하는 한국어판은 준비하고 있어서 열리면 이 자리에 연결합니다.</p>
       <div class="actions">
-        <a class="btn btn-primary" href="https://kmong.com/gig/894187" target="_blank" rel="noopener" data-cta="buy-kmong">크몽에서 구매 (한국어판)</a>
         <a class="btn btn-primary" href="https://owenresearch.gumroad.com/l/backtest-toolkit-early" target="_blank" rel="noopener" data-cta="buy-early">Early Bird $29</a>
         <a class="btn btn-primary" href="https://owenresearch.gumroad.com/l/backtest-toolkit" target="_blank" rel="noopener" data-cta="buy-complete">Complete $39</a>
         <a class="btn btn-ghost" href="https://owenresearch.gumroad.com/l/backtest-toolkit-lab" target="_blank" rel="noopener" data-cta="buy-lab">Lab $49</a>
@@ -467,23 +465,10 @@
   "@type":"WebPage",
   "name":"직장인 퀀트 백테스트 툴킷",
   "url":"https://owen-yc.github.io/toolkit/",
-  "description":"백테스트 엔진, 과매도 스크리너, 검증 매뉴얼 PDF(27쪽)로 구성된 직장인용 퀀트 백테스트 도구. SPY·QQQ 2016~2026 실측 결과와 재현 명령어, 검증 기록 수록.",
+  "description":"백테스트 엔진, 과매도 스크리너, 함정 가이드 PDF로 구성된 직장인용 퀀트 백테스트 도구. SPY·QQQ 실측 결과와 재현 명령어 수록.",
   "inLanguage":"ko-KR",
   "author":{"@type":"Person","name":"Owen","url":"https://owen-yc.github.io/about/"},
   "publisher":{"@type":"Organization","name":"Owen Research","url":"https://owen-yc.github.io/"}
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context":"https://schema.org",
-  "@type":"Product",
-  "name":"직장인 퀀트 백테스트 툴킷",
-  "description":"백테스트 엔진 1종, 과매도 스크리너 1종, 검증 매뉴얼 PDF 27쪽. SPY·QQQ 2016-01-04 ~ 2026-12-11 실측과 검증 기록 수록.",
-  "brand":{"@type":"Brand","name":"Owen Research"},
-  "offers":[
-    {"@type":"Offer","url":"https://kmong.com/gig/894187","priceCurrency":"KRW","price":"29000","availability":"https://schema.org/InStock","name":"한국어판"},
-    {"@type":"Offer","url":"https://owenresearch.gumroad.com/l/backtest-toolkit","priceCurrency":"USD","price":"39","availability":"https://schema.org/InStock","name":"영문판"}
-  ]
 }
 </script>
 <script type="application/ld+json">

@@ -5,8 +5,17 @@
   <link href="https://owen-yc.github.io/feed.xml" rel="self"/>
   <link href="https://owen-yc.github.io/"/>
   <id>https://owen-yc.github.io/</id>
-  <updated>2026-12-16T22:44:00+09:00</updated>
+  <updated>2026-12-17T11:40:00+09:00</updated>
   <author><name>Owen</name><uri>https://owen-yc.github.io/about/</uri></author>
+  <entry>
+    <title>애플이 마이크론에 건 11조 5,000억에 HBM은 한 톨도 없습니다</title>
+    <link href="https://owen-yc.github.io/posts/apple-micron-8-5b-hbm-20261217/"/>
+    <id>https://owen-yc.github.io/posts/apple-micron-8-5b-hbm-20261217/</id>
+    <updated>2026-12-17T11:40:00+09:00</updated>
+    <published>2026-12-17T11:40:00+09:00</published>
+    <summary>애플과 마이크론이 85억 달러(약 11조 5,000억 원) 규모의 미국산 메모리 계약을 맺었습니다. 대상은 애플 자체 5G 모뎀에 들어가는 LPDDR5X이고, 생산은 버지니아주 매너서스의 1α 공정 라인에서 2028년에 시작합니다. 마이크론이 AI용으로 증설하는 아이다호와 뉴욕 팹은 이 계약에 들어 있지 않습니다. 같은 날 주가는 7.87% 올랐고, 오늘 밤 실적을 앞두고 옵션이 보는 변동폭은 14.1%에서 8.0%로 줄었습니다.</summary>
+    <category term="AI·SEMICON"/>
+  </entry>
   <entry>
     <title>TSMC 점유율 74%인데 주가는 35% 빠졌습니다, 시장이 본 세 장의 계산서</title>
     <link href="https://owen-yc.github.io/posts/tsmc-tsm-foundry-74-20261216/"/>
