@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 760" width="1240" height="760" font-family="Pretendard, Noto Sans KR, sans-serif">
+<rect width="1240" height="760" fill="#FFFFFF"/>
+<text x="40" y="52" font-size="33" font-weight="800" fill="#0F2136">집을 파는 해에 따라 양도세가 달라집니다</text>
+<text x="40" y="88" font-size="20" fill="#6E7884">취득 8억 → 양도 20억 · 1세대 1주택 · 보유 10년 · 지방소득세 포함 · 국회 의결안(2026-12-02) 기준</text>
+<line x1="40" y1="112" x2="1200" y2="112" stroke="#DEE4EC" stroke-width="2"/>
+<g>
+  <rect x="40" y="136" width="360" height="250" rx="14" fill="#EEF4FC"/>
+  <text x="64" y="176" font-size="20" font-weight="800" fill="#1C4E8C">2026년 · 2027년</text>
+  <text x="64" y="244" font-size="46" font-weight="900" fill="#0F2136">8,135만 원</text>
+  <text x="64" y="286" font-size="17" fill="#475569">공제율 48% (보유 40% + 거주 8%)</text>
+  <text x="64" y="316" font-size="17" fill="#475569">공제 한도 없음 · 기본공제 250만 원</text>
+  <text x="64" y="352" font-size="17" fill="#1C4E8C">거주 2년 · 양도차익 12억 기준</text>
+</g>
+<path d="M408 260 L440 260" stroke="#1C4E8C" stroke-width="3"/><path d="M434 251 L446 260 L434 269" fill="#1C4E8C"/>
+<g>
+  <rect x="448" y="136" width="360" height="250" rx="14" fill="#FEF7DC"/>
+  <text x="472" y="176" font-size="20" font-weight="800" fill="#8A6D1D">2028년</text>
+  <text x="472" y="244" font-size="46" font-weight="900" fill="#0F2136">1억 1,398만 원</text>
+  <text x="472" y="286" font-size="17" fill="#6B5A1F">공제율 32% (보유 20% + 거주 12%)</text>
+  <text x="472" y="316" font-size="17" fill="#6B5A1F">공제 한도 20억 원 신설</text>
+  <text x="472" y="352" font-size="17" fill="#8A6D1D">거주 2년 · 양도차익 12억 기준</text>
+</g>
+<path d="M816 260 L848 260" stroke="#0A8058" stroke-width="3"/><path d="M842 251 L854 260 L842 269" fill="#0A8058"/>
+<g>
+  <rect x="856" y="136" width="344" height="250" rx="14" fill="#F2F9F6"/>
+  <text x="880" y="176" font-size="20" font-weight="800" fill="#0A6B4A">2029년부터</text>
+  <text x="880" y="244" font-size="42" font-weight="900" fill="#0A8058">1억 4,777만 원</text>
+  <text x="880" y="286" font-size="17" fill="#0A6B4A">공제율 16% (거주 8% × 2년)</text>
+  <text x="880" y="316" font-size="17" fill="#0A6B4A">공제 한도 10억 원 · 보유 공제 폐지</text>
+  <text x="880" y="352" font-size="17" fill="#0A6B4A">거주 2년 · 양도차익 12억 기준</text>
+</g>
+<g>
+  <rect x="40" y="410" width="560" height="150" rx="14" fill="#F7F9FC" stroke="#E3E8EF"/>
+  <text x="64" y="448" font-size="19" font-weight="800" fill="#0F2136">10년 거주한 1주택은 세금이 줄어듭니다</text>
+  <text x="64" y="490" font-size="17" fill="#475569">2026년 1,901만 원 → 2027년 1,241만 원</text>
+  <text x="64" y="526" font-size="24" font-weight="900" fill="#1C4E8C">기본공제 250만 → 2,500만 원 (2027년부터)</text>
+</g>
+<g>
+  <rect x="620" y="410" width="580" height="150" rx="14" fill="#F7F9FC" stroke="#E3E8EF"/>
+  <text x="644" y="448" font-size="19" font-weight="800" fill="#0F2136">다주택 (조정대상지역 · 2주택 · 차익 5억)</text>
+  <text x="644" y="490" font-size="17" fill="#475569">2026년 2억 9,982만 → 2027년 2억 1,773만 원</text>
+  <text x="644" y="526" font-size="24" font-weight="900" fill="#0A8058">2027년이 가장 낮고 2029년에 원래대로</text>
+</g>
+<g>
+  <rect x="40" y="580" width="1160" height="140" rx="14" fill="#0F2137"/>
+  <text x="64" y="618" font-size="15" font-weight="800" fill="#E9C46A">2027년에 바뀌는 것</text>
+  <text x="64" y="656" font-size="21" font-weight="800" fill="#FFFFFF">장기보유특별공제 개편은 2028년 양도분부터입니다. 2027년에는 현행 공제율 그대로에</text>
+  <text x="64" y="690" font-size="21" font-weight="800" fill="#FFFFFF">기본공제 2,500만 원과 다주택 중과 완화가 먼저 들어옵니다.</text>
+</g>
+</svg>
