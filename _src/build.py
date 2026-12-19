@@ -21,7 +21,7 @@ from email.utils import format_datetime
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "output")
 BASE = "https://owen-yc.github.io"
-ASSET_V = "20261213a"
+ASSET_V = "20261219a"
 SITE = "Owen Research"
 AUTHOR = "Owen"
 AUTHOR_ROLE = "Global Macro · AI/Semicon Supply Chain · Wealth"
@@ -42,6 +42,9 @@ GUMROAD_KIT = "https://owenresearch.gumroad.com/l/backtest-toolkit"          # $
 GUMROAD_KIT_EARLY = "https://owenresearch.gumroad.com/l/backtest-toolkit-early"  # $29 Early Bird
 COUPANG_SEMI = "https://link.coupang.com/a/jbbKnjwRBk"                        # 반도체 밸류체인 투자
 DBDB_MOVE = "https://dbdbdeep.com/ma/link.php?lncd=S00280362TC06113258G"      # 모두이사 CPA 18,000원
+KMONG_KIT = "https://kmong.com/gig/894187"                                    # 크몽 1호 · 직장인 퀀트 백테스트 툴킷(한국어판)
+YT_KR = "https://www.youtube.com/@OwenResearchKR"                             # 유튜브 한국 채널
+YT_GLOBAL = "https://www.youtube.com/@OwenResearchGlobal"                     # 유튜브 글로벌 채널
 
 # 카테고리별 제휴 분기. 그 카테고리에 실제로 맞는 링크만 둔다(money-life는 제휴 없음).
 CAT_PARTNER = {
@@ -93,7 +96,7 @@ POSTS = [
         category="analyst",
         date="2026-12-19T20:05:00+09:00",
         updated="2026-12-19T23:38:00+09:00",
-        hero="01_thumb-asml-20261219.png",
+        hero="01_thumb-asml-20261219.webp",
         hero_alt="ASML 매출은 36% 늘었는데 주가는 6월 고점 대비 28% 빠졌다는 표지",
         og="og-asml-20261219.jpg",
         body="asml20261219.html",
@@ -122,7 +125,7 @@ POSTS = [
         category="real-estate",
         date="2026-12-19T13:24:00+09:00",
         updated="2026-12-19T13:24:00+09:00",
-        hero="01_thumb-yangdo-20261219.png",
+        hero="01_thumb-yangdo-20261219.webp",
         hero_alt="2027년에 집을 팔면 양도세 8,135만 원, 2029년엔 1억 4,777만 원이 된다는 표지",
         og="og-yangdo-20261219.jpg",
         body="yangdo20261219.html",
@@ -139,7 +142,6 @@ POSTS = [
             ("2026년에 이미 판 집도 완화 세율을 받을 수 있나요?",
              "2026년 5월 10일부터 12월 31일 사이에 양도한 대상 주택을 2027년 1월 1일 이후 예정신고하거나 확정신고하면 +5%p(3주택 이상 +10%p)를 적용합니다. 5월 10일에서 10월 31일 양도분은 2027년 5월 확정신고에서, 11월과 12월 양도분은 2027년 예정신고에서 정산합니다."),
         ],
-        no_cta=True,
         related=[("jongbuse-2026-14eok-20261212", "종부세 14억 원과 2027년 기준"),
                  ("us-stock-tax-deadline-20261217", "미국주식 양도세 12월 29일 마감"),
                  ("jeonse-loan-2027-one-house-20261214", "전세대출 2027년 1월 제한")],
@@ -152,7 +154,7 @@ POSTS = [
         category="analyst",
         date="2026-12-18T19:56:00+09:00",
         updated="2026-12-18T19:56:00+09:00",
-        hero="01_thumb-nvda-20261218.png",
+        hero="01_thumb-nvda-20261218.webp",
         hero_alt="엔비디아 3분기 매출 103% 성장과 주가 43% 하락, 9개월 순이익 중 255억 달러가 주식 평가이익이라는 표지",
         og="og-nvda-20261218.jpg",
         body="nvda20261218.html",
@@ -181,7 +183,7 @@ POSTS = [
         category="money-life",
         date="2026-12-18T10:31:00+09:00",
         updated="2026-12-18T10:31:00+09:00",
-        hero="01_thumb-cheongyak-20261218.png",
+        hero="01_thumb-cheongyak-20261218.webp",
         hero_alt="청약통장 300만 원의 40%인 120만 원이 소득공제되고 실제로 줄어드는 세금은 19만 8,000원이라는 표지",
         og="og-cheongyak-20261218.jpg",
         body="cheongyak20261218.html",
@@ -210,7 +212,7 @@ POSTS = [
         category="money-life",
         date="2026-12-17T21:58:00+09:00",
         updated="2026-12-17T21:58:00+09:00",
-        hero="01_thumb-ustaxloss-20261217.png",
+        hero="01_thumb-ustaxloss-20261217.webp",
         hero_alt="2026년 12월 달력에 29일과 30일이 표시된 책상과 미국주식 거래 화면",
         og="og-ustaxloss-20261217.jpg",
         body="ustaxloss20261217.html",
@@ -233,7 +235,7 @@ POSTS = [
         category="ai-semicon",
         date="2026-12-17T11:40:00+09:00",
         updated="2026-12-17T11:40:00+09:00",
-        hero="01_thumb-apple-micron-20261217.png",
+        hero="01_thumb-apple-micron-20261217.webp",
         hero_alt="애플과 마이크론의 미국산 메모리 85억 달러 계약과 HBM이 빠졌다는 점을 정리한 표지",
         og="og-apple-micron-20261217.jpg",
         body="applemu20261217.html",
@@ -262,7 +264,7 @@ POSTS = [
         category="analyst",
         date="2026-12-16T22:44:00+09:00",
         updated="2026-12-16T22:44:00+09:00",
-        hero="01_thumb-tsmc-20261216.png",
+        hero="01_thumb-tsmc-20261216.webp",
         hero_alt="TSMC 3분기 파운드리 점유율 74%와 10월 고점 대비 35% 빠진 주가를 비교한 표지",
         og="og-tsmc-20261216.jpg",
         body="tsmc20261216.html",
@@ -290,7 +292,7 @@ POSTS = [
         category="money-life",
         date="2026-12-16T12:10:00+09:00",
         updated="2026-12-16T12:10:00+09:00",
-        hero="01_thumb-social-20261216.png",
+        hero="01_thumb-social-20261216.webp",
         hero_alt="2027년 1월 급여명세서에서 달라지는 네 항목. 건강보험료는 그대로인데 8,319원이 더 빠진다",
         og="og-4insure-20261216.jpg",
         body="social2027.html",
@@ -318,7 +320,7 @@ POSTS = [
         category="analyst",
         date="2026-12-15T16:55:00+09:00",
         updated="2026-12-15T16:55:00+09:00",
-        hero="01_thumb-orcl-20261215.png",
+        hero="01_thumb-orcl-20261215.webp",
         hero_alt="오라클 2분기 매출 38% 증가와 244억 달러 잉여현금흐름 적자를 비교한 표지",
         og="og-orcl-20261215.jpg",
         body="orcl20261215.html",
@@ -346,7 +348,7 @@ POSTS = [
         category="money-life",
         date="2026-12-15T09:50:00+09:00",
         updated="2026-12-15T12:00:50+09:00",
-        hero="01_thumb-yearend-premium-20261215.png",
+        hero="01_thumb-yearend-premium-20261215.webp",
         hero_alt="연말정산 미리보기만 18일 종료. IRP 납입 마감은 금융사·계좌별.",
         og="og-yearend-premium-20261215.jpg",
         body="yearendpremium20261215.html",
@@ -373,7 +375,7 @@ POSTS = [
         category="analyst",
         date="2026-12-14T17:30:00+09:00",
         updated="2026-12-14T17:30:00+09:00",
-        hero="01_thumb-mu20261214.png",
+        hero="01_thumb-mu20261214.webp",
         hero_alt="마이크론 실적 D-3 표지. 매출 1,331억 달러와 총이익률 86%를 앞세운 카드로 매출은 3배가 됐지만 비트 출하는 25%만 늘었다는 문구",
         og="og-mu20261214.jpg",
         body="mu20261214.html",
@@ -400,7 +402,7 @@ POSTS = [
         category="real-estate",
         date="2026-12-14T09:30:00+09:00",
         updated="2026-12-14T09:30:00+09:00",
-        hero="01_thumb-jeonse-20261214.png",
+        hero="01_thumb-jeonse-20261214.webp",
         hero_alt="전세대출 마감이 12월 31일이 아니라 만기 두 달 전이라는 표지, 2027년 1월 1일 비거주 1주택자 보증 제한과 보증비율 80에서 70퍼센트",
         og="og-jeonse-20261214.jpg",
         body="jeonse20261214.html",
@@ -427,7 +429,7 @@ POSTS = [
         category="analyst",
         date="2026-12-13T15:20:00+09:00",
         updated="2026-12-13T15:20:00+09:00",
-        hero="01_thumb-orcl-20261213.png",
+        hero="01_thumb-orcl-20261213.webp",
         hero_alt="오라클 2분기 실적 발표를 앞두고 1,691억 달러 빚과 6,640억 달러 수주잔고를 비교한 카드",
         og="og-orcl-20261213.jpg",
         body="orcl20261213.html",
@@ -454,7 +456,7 @@ POSTS = [
         category="money-life",
         date="2026-12-13T09:40:00+09:00",
         updated="2026-12-13T09:40:00+09:00",
-        hero="01_thumb-yearend-20261213.png",
+        hero="01_thumb-yearend-20261213.webp",
         hero_alt="결정세액 0원이면 연금저축 900만 원을 넣어도 환급은 0원이라는 세액공제 한도 카드",
         og="og-yearend-20261213.jpg",
         body="yearend20261213.html",
@@ -468,7 +470,6 @@ POSTS = [
             ("결정세액은 어디서 확인하나요?",
              "작년 원천징수영수증 아래쪽 결정세액 칸과 홈택스 연말정산 미리보기의 예상세액입니다. 미리보기는 2026년 10월 28일부터 12월 18일까지 열리고 세액공제 반영 납입은 12월 31일까지입니다."),
         ],
-        no_cta=True,
         related=[("pension-irp-isa-20261206", "연금저축 900만 원과 ISA 3,000만 원, 198만 원의 구조"),
                  ("gohyang-donation-card-25-20261211", "고향사랑기부 10만 원과 카드 25% 문턱")],
     ),
@@ -480,7 +481,7 @@ POSTS = [
         category="analyst",
         date="2026-12-12T14:35:00+09:00",
         updated="2026-12-12T14:35:00+09:00",
-        hero="01_thumb-crwv-20261212.png",
+        hero="01_thumb-crwv-20261212.webp",
         hero_alt="코어위브 매출 13조 원과 부채 88조 원, 고점 대비 70퍼센트 하락을 정리한 리서치 카드",
         og="og-crwv-20261212.jpg",
         body="crwv20261212.html",
@@ -496,7 +497,6 @@ POSTS = [
             ("오라클과 무엇이 다른가요?",
              "오라클은 영업이익률 34.3%에 순이익 187억 달러로 본업이 현금을 만듭니다. 코어위브는 영업이익률 6%이고 이자가 영업이익의 네 배입니다. 같은 AI 인프라지만 한쪽은 현금창출, 다른 쪽은 레버리지입니다."),
         ],
-        no_cta=True,
         related=[("oracle-orcl-lease-288b-20261206", "오라클 6,640억 잔고와 380조 원 리스"),
                  ("nvidia-10q-delay-20261206", "엔비디아 10-Q가 늦어진 이유와 AI 크레딧")],
     ),
@@ -508,7 +508,7 @@ POSTS = [
         category="real-estate",
         date="2026-12-12T10:20:00+09:00",
         updated="2026-12-12T13:30:00+09:00",
-        hero="01_thumb-jongbu-20261212.png",
+        hero="01_thumb-jongbu-20261212.webp",
         hero_alt="공시가 26억 원에서 같은 과세표준 8억 4천만 원: 70% 가정",
         og="og-jongbu-20261212.jpg",
         body="jongbu20261212.html",
@@ -524,7 +524,6 @@ POSTS = [
             ("분납하면 이자가 붙나요?",
              "붙지 않습니다. 분납 기간 6개월 동안 이자상당가산액이 부과되지 않습니다. 다만 12월 15일까지 분납 신청을 먼저 해야 하고, 신청 없이 일부만 내면 나머지는 미납으로 남습니다."),
         ],
-        no_cta=True,
         related=[("seoul-life-first-home-loan-20261208", "실제 대출 한도는 3억 5,932만 원, DSR로 다시 계산"),
                  ("yearend-rent-tax-credit-20261209", "월세 187만 원에 연금 198만 원, 12월 31일까지 385만 원")],
     ),
@@ -536,7 +535,7 @@ POSTS = [
         category="analyst",
         date="2026-12-11T15:40:00+09:00",
         updated="2026-12-11T15:40:00+09:00",
-        hero="01_thumb-skhynix-20261211.png",
+        hero="01_thumb-skhynix-20261211.webp",
         hero_alt="SK하이닉스 3분기 영업이익 83조 3,338억, 자사주 매입 89.5% 소진, 주가 8% 하락 리서치 카드",
         og="og-skhynix-20261211.jpg",
         body="skhynix20261211.html",
@@ -563,7 +562,7 @@ POSTS = [
         category="money-life",
         date="2026-12-11T10:40:00+09:00",
         updated="2026-12-12T13:30:00+09:00",
-        hero="01_thumb-gohyang-20261211.png",
+        hero="01_thumb-gohyang-20261211.webp",
         hero_alt="10만 원 기부: 세액공제와 비현금 답례품을 구분한 계산",
         og="og-gohyang-20261211.jpg",
         body="gohyang20261211.html",
@@ -579,7 +578,6 @@ POSTS = [
             ("12월 18일이 지나면 아무것도 못 하나요?",
              "12월 18일은 국세청 연말정산 미리보기가 닫히는 날입니다. 2026년 귀속을 가르는 날은 12월 31일이라, 12월 19일 이후에 쓴 카드와 낸 기부도 2026년 몫으로 잡힙니다. 미리보기로 결정세액과 남은 한도를 확인한 뒤 12월 19일부터 31일까지 배분하시면 됩니다."),
         ],
-        no_cta=True,
         related=[("yearend-rent-tax-credit-20261209", "월세 187만 원에 연금 198만 원, 12월 31일까지 385만 원"),
                  ("year-end-preview-2026", "연말정산 미리보기, 환급액 뒤집는 2주 순서")],
     ),
@@ -591,7 +589,7 @@ POSTS = [
         category="analyst",
         date="2026-12-10T14:45:00+09:00",
         updated="2026-12-10T14:45:00+09:00",
-        hero="01_thumb-samsung-20261210.png",
+        hero="01_thumb-samsung-20261210.webp",
         hero_alt="삼성전자 3분기 영업이익 107.4조 중 106.5조가 메모리, 19조 냉각 인수 리서치 카드",
         og="og-samsung-electronics-20261210.jpg",
         body="samsung20261210.html",
@@ -618,7 +616,7 @@ POSTS = [
         category="real-estate",
         date="2026-12-10T10:20:00+09:00",
         updated="2026-12-10T10:20:00+09:00",
-        hero="01_thumb-seoul-jupjup-20261210.png",
+        hero="01_thumb-seoul-jupjup-20261210.webp",
         hero_alt="서울 줍줍 두 건 푸르지오 1세대와 천왕역 12차 18세대, 계약금 1억과 두 달 뒤 잔금 8억 4,416만 원 리서치 카드",
         og="og-seoul-jupjup-20261210.jpg",
         body="jupjup20261210.html",
@@ -645,7 +643,7 @@ POSTS = [
         category="analyst",
         date="2026-12-09T19:20:00+09:00",
         updated="2026-12-09T19:20:00+09:00",
-        hero="01_thumb-hanmi20261209.png",
+        hero="01_thumb-hanmi20261209.webp",
         hero_alt="한미반도체 3분기 매출채권 2,005억, 영업이익 908억과 영업현금흐름 335억 리서치 카드",
         og="og-hanmi-semicon-20261209.jpg",
         body="hanmi20261209.html",
@@ -672,7 +670,7 @@ POSTS = [
         category="money-life",
         date="2026-12-09T10:50:00+09:00",
         updated="2026-12-09T10:50:00+09:00",
-        hero="01_thumb-yearend20261209.png",
+        hero="01_thumb-yearend20261209.webp",
         hero_alt="월세 187만 원과 연금 198만 원, 12월 31일 전에 두 개만 챙기면 385만 원 리서치 카드",
         og="og-yearend-20261209.jpg",
         body="yearend20261209.html",
@@ -688,7 +686,6 @@ POSTS = [
             ("내년에 한도가 1,400만 원으로 오른다는데 지금 계산에 넣어도 되나요?",
              "아닙니다. 12월 2일 본회의를 통과한 개정안은 2027년 1월 1일 시행이고, 부칙이 시행 전에 지급한 월세에 종전 규정을 적용하도록 했습니다. 2026년에 낸 월세로 받는 이번 연말정산은 연 1,000만 원, 최대 187만 원 기준입니다."),
         ],
-        no_cta=True,
         related=[("wolse-tax-credit-20261205", "월세 1,200만 원 내도 환급은 187만 원"),
                  ("pension-irp-isa-20261206", "연금저축 900만 + ISA 300만, 198만 원의 구조")],
     ),
@@ -700,7 +697,7 @@ POSTS = [
         category="analyst",
         date="2026-12-08T15:40:00+09:00",
         updated="2026-12-08T15:40:00+09:00",
-        hero="01_thumb-tsla20261208.png",
+        hero="01_thumb-tsla20261208.webp",
         hero_alt="테슬라 하루 221조 원 증발, 종가 368.12달러, 영업이익률 2.6% 리서치 카드",
         og="og-tesla-tsla-fcf-20261208.jpg",
         body="tsla20261208.html",
@@ -727,7 +724,7 @@ POSTS = [
         category="real-estate",
         date="2026-12-08T10:30:00+09:00",
         updated="2026-12-08T10:30:00+09:00",
-        hero="01_thumb-re20261208.png",
+        hero="01_thumb-re20261208.webp",
         hero_alt="서울 집합건물 매수 48.2%가 생애최초, 노원구 11월 73.9%, 연봉 8,000만 실제 한도 3억 5,932만 리서치 카드",
         og="og-seoul-life-first-home-loan-20261208.jpg",
         body="re20261208.html",
@@ -754,7 +751,7 @@ POSTS = [
         category="analyst",
         date="2026-12-07T15:40:00+09:00",
         updated="2026-12-07T15:40:00+09:00",
-        hero="01_thumb-mu20261207.png",
+        hero="01_thumb-mu20261207.webp",
         hero_alt="마이크론 6월 고점 대비 41% 하락, 2027년 물량 75% 계약과 계약잔고 1,340억 달러 리서치 카드",
         og="og-mu20261207.jpg",
         body="mu20261207.html",
@@ -781,7 +778,7 @@ POSTS = [
         category="ai-semicon",
         date="2026-12-06T19:45:00+09:00",
         updated="2026-12-06T19:45:00+09:00",
-        hero="01_thumb-nvda20261206.png",
+        hero="01_thumb-nvda20261206.webp",
         hero_alt="엔비디아 고점 대비 42% 하락, 20년 만의 10-Q 지연 리서치 카드",
         og="og-nvda-20261206.jpg",
         body="nvda20261206.html",
@@ -808,7 +805,7 @@ POSTS = [
         category="analyst",
         date="2026-12-06T15:30:00+09:00",
         updated="2026-12-06T15:30:00+09:00",
-        hero="01_thumb-orcl20261206.png",
+        hero="01_thumb-orcl20261206.webp",
         hero_alt="오라클 52주 고점 대비 61% 하락, 장부 밖 리스 380조 원 리서치 카드",
         og="og-orcl-20261206.jpg",
         body="orcl20261206.html",
@@ -835,7 +832,7 @@ POSTS = [
         category="global-macro",
         date="2026-12-05T21:40:00+09:00",
         updated="2026-12-05T21:40:00+09:00",
-        hero="01_thumb-crypto20261205.png",
+        hero="01_thumb-crypto20261205.webp",
         hero_alt="비트코인 17% 급락과 양자컴퓨터 해킹 루머, 실제 해킹 0건 팩트체크 카드",
         og="og-crypto-20261205.jpg",
         body="crypto20261205.html",
@@ -862,7 +859,7 @@ POSTS = [
         category="analyst",
         date="2026-12-05T17:20:00+09:00",
         updated="2026-12-05T17:20:00+09:00",
-        hero="01_thumb-avgo20261205b.png",
+        hero="01_thumb-avgo20261205b.webp",
         hero_alt="브로드컴 AI 매출 4배인데 총이익률 73%, 12월 10일 실적 D-4 카드",
         og="og-avgo-20261205b.jpg",
         body="avgo20261205.html",
@@ -887,7 +884,7 @@ POSTS = [
         category="global-macro",
         date="2026-12-02T23:40:00+09:00",
         updated="2026-12-03T09:00:00+09:00",
-        hero="hero-notice.jpg",
+        hero="hero-notice.webp",
         hero_alt="NOTICE · SERIES HUB. 오웬 리서치 시리즈 안내 썸네일",
         og="og-notice.jpg",
         body="notice.html",
@@ -916,7 +913,7 @@ POSTS = [
         category="money-life",
         date="2026-12-02T23:05:00+09:00",
         updated="2026-12-02T23:05:00+09:00",
-        hero="hero-tax.jpg",
+        hero="hero-tax.webp",
         hero_alt="12월 연말정산 148만 원 환급 절세 4계명 썸네일",
         og="og-tax.jpg",
         body="tax.html",
@@ -945,7 +942,7 @@ POSTS = [
         category="global-macro",
         date="2026-12-02T21:20:00+09:00",
         updated="2026-12-02T21:20:00+09:00",
-        hero="hero-semicon.jpg",
+        hero="hero-semicon.webp",
         hero_alt="미 국채 5%와 반도체 급등을 다룬 리서치 노트 썸네일",
         og="og-macro.jpg",
         body="macro.html",
@@ -972,7 +969,7 @@ POSTS = [
         category="money-life",
         date="2026-12-03T10:54:00+09:00",
         updated="2026-12-03T10:54:00+09:00",
-        hero="cover-ria.png",
+        hero="cover-ria.webp",
         hero_alt="RIA 12월 31일 종료, 5,000만 원 감면 마지막 계산 썸네일",
         og="og-ria.jpg",
         body="ria2026.html",
@@ -994,7 +991,7 @@ POSTS = [
         category="global-macro",
         date="2026-12-03T10:57:00+09:00",
         updated="2026-12-17T21:58:00+09:00",
-        hero="cover-ustax.png",
+        hero="cover-ustax.webp",
         hero_alt="미국주식 12월 29일 매도와 결제일 기준 양도세 썸네일",
         og="og-ustax.jpg",
         body="ustax2026.html",
@@ -1016,7 +1013,7 @@ POSTS = [
         category="money-life",
         date="2026-12-03T11:01:00+09:00",
         updated="2026-12-03T11:01:00+09:00",
-        hero="cover-yearend.png",
+        hero="cover-yearend.webp",
         hero_alt="연말정산 미리보기 12월 18일 마감 캘린더 썸네일",
         og="og-yearend.jpg",
         body="yearend2026.html",
@@ -1038,7 +1035,7 @@ POSTS = [
         category="analyst",
         date="2026-12-03T15:55:00+09:00",
         updated="2026-12-03T15:55:00+09:00",
-        hero="01_cover-hde.png",
+        hero="01_cover-hde.webp",
         hero_alt="HD현대일렉트릭 수주잔고 88억 달러와 북미 신규수주 -40.9% 리서치 카드",
         og="og-hde.jpg",
         body="hdelectric267260.html",
@@ -1063,7 +1060,7 @@ POSTS = [
         category="ai-semicon",
         date="2026-12-03T20:10:00+09:00",
         updated="2026-12-03T20:10:00+09:00",
-        hero="01_ai-margin-cover.png",
+        hero="01_ai-margin-cover.webp",
         hero_alt="젠슨 황 청문회 전야, 엔비디아 4분기 마진 71%와 마이크론 87% 비교 카드",
         og="og-ai-margin.jpg",
         body="aimargin2026.html",
@@ -1088,7 +1085,7 @@ POSTS = [
         category="real-estate",
         date="2026-12-04T11:05:00+09:00",
         updated="2026-12-04T11:05:00+09:00",
-        hero="01_thumb-jupjup.png",
+        hero="01_thumb-jupjup.webp",
         hero_alt="청량리 롯데캐슬 하이루체 줍줍 계약금 8,414만 원과 30일 뒤 잔금 7억 5,724만 원 카드",
         og="og-jupjup.jpg",
         body="jupjup20261204.html",
@@ -1115,7 +1112,7 @@ POSTS = [
         category="analyst",
         date="2026-12-04T14:45:00+09:00",
         updated="2026-12-04T14:45:00+09:00",
-        hero="01_thumb-semco.png",
+        hero="01_thumb-semco.webp",
         hero_alt="삼성전기 3분기 영업이익 6,910억과 잉여현금흐름 2,435억, 52주 고점 대비 -59% 카드",
         og="og-semco.jpg",
         body="semco009150.html",
@@ -1142,7 +1139,7 @@ POSTS = [
         category="global-macro",
         date="2026-12-04T17:20:00+09:00",
         updated="2026-12-04T17:20:00+09:00",
-        hero="01_thumb-kospi-nfp-macro20261204.png",
+        hero="01_thumb-kospi-nfp-macro20261204.webp",
         hero_alt="코스피 5,241.55 -5.01%, 오전 +2.98%에서 뒤집힌 하루와 비차익 프로그램 1조 2,920억 매도 카드",
         og="og-kospi-nfp.jpg",
         body="kospi_nfp_20261204.html",
@@ -1169,7 +1166,7 @@ POSTS = [
         category="money-life",
         date="2026-12-05T10:30:00+09:00",
         updated="2026-12-05T10:30:00+09:00",
-        hero="01_thumb-wolse-20261205.png",
+        hero="01_thumb-wolse-20261205.webp",
         hero_alt="월세 1,200만 원의 실제 환급 187만 원, 12월 31일 집 사면 0원 카드",
         og="og-wolse-20261205.jpg",
         body="wolse20261205.html",
@@ -1185,7 +1182,6 @@ POSTS = [
             ("집주인 동의나 확정일자가 필요한가요?",
              "둘 다 필요하지 않습니다. 계좌이체 내역이나 무통장입금증처럼 월세를 지급했다는 증빙만 있으면 임대인 협조 없이 신청할 수 있습니다. 확정일자는 보증금 보호를 위한 장치이고 월세 세액공제 요건은 아닙니다."),
         ],
-        no_cta=True,
         related=[("year-end-preview-2026", "12월 18일 마감, 환급액을 바꾸는 순서"),
                  ("cheongnyangni-jupjup-20261204", "12월 31일이 걸린 청약통장 소득공제")],
     ),
@@ -1197,7 +1193,7 @@ POSTS = [
         category="money-life",
         date="2026-12-06T10:00:00+09:00",
         updated="2026-12-06T10:00:00+09:00",
-        hero="01_thumb-pension-20261206.png",
+        hero="01_thumb-pension-20261206.webp",
         hero_alt="연금저축 900만 원과 ISA 전환 300만 원으로 198만 원 환급, 12월 31일 지나면 0원 카드",
         og="og-pension-20261206.jpg",
         body="pension20261206.html",
@@ -1213,7 +1209,6 @@ POSTS = [
             ("중도에 해지하면 세금을 얼마나 토해내나요?",
              "세액공제를 받은 납입액에 기타소득세 16.5%(지방소득세 포함)가 붙고 분리과세로 종결됩니다. 13.2% 구간에서 900만 원을 넣어 118만 8,000원을 돌려받은 경우, 해지하면 148만 5,000원을 내게 되어 29만 7,000원을 더 부담합니다. 천재지변, 사망, 해외이주, 질병, 파산 같은 사유는 연금소득으로 보아 5%나 4%, 3%가 적용됩니다."),
         ],
-        no_cta=True,
         related=[("wolse-tax-credit-20261205", "12월 31일이 기준인 월세 세액공제 187만 원"),
                  ("year-end-preview-2026", "12월 18일 마감, 환급액을 바꾸는 순서")],
     ),
@@ -1298,7 +1293,7 @@ def _img_file(name):
 
 
 def _raw_dims(path, name):
-    """PNG·JPEG·SVG 헤더에서 (width, height)만 읽는다. 외부 라이브러리 없이 동작."""
+    """PNG·JPEG·WebP·SVG 헤더에서 (width, height)만 읽는다. 외부 라이브러리 없이 동작."""
     ext = name.rsplit(".", 1)[-1].lower()
     try:
         if ext == "svg":
@@ -1314,6 +1309,16 @@ def _raw_dims(path, name):
             b = f.read(65536)
         if b[:8] == b"\x89PNG\r\n\x1a\n" and len(b) >= 24:
             return struct.unpack(">II", b[16:24])
+        if ext == "webp" and b[:4] == b"RIFF" and b[8:12] == b"WEBP":
+            chunk = b[12:16]
+            if chunk == b"VP8X" and len(b) >= 30:
+                return 1 + int.from_bytes(b[24:27], "little"), 1 + int.from_bytes(b[27:30], "little")
+            if chunk == b"VP8 " and len(b) >= 30:
+                return struct.unpack("<H", b[26:28])[0] & 0x3FFF, struct.unpack("<H", b[28:30])[0] & 0x3FFF
+            if chunk == b"VP8L" and len(b) >= 25:
+                bits = int.from_bytes(b[21:25], "little")
+                return (bits & 0x3FFF) + 1, ((bits >> 14) & 0x3FFF) + 1
+            return None
         if b[:2] == b"\xff\xd8":
             i = 2
             while i + 9 < len(b):
@@ -1348,6 +1353,18 @@ def img_dims(name):
     return _DIMS[name]
 
 
+def webp_name(name):
+    """같은 이름의 .webp가 assets/images에 있으면 그 이름을, 없으면 원본 이름을 돌려준다."""
+    if not name:
+        return name
+    base, ext = os.path.splitext(name)
+    if ext.lower() in (".png", ".jpg", ".jpeg"):
+        cand = base + ".webp"
+        if _img_file(cand):
+            return cand
+    return name
+
+
 _AFF_HOSTS = ("link.coupang.com/", "dbdbdeep.com/", "bestmore.net/")
 
 
@@ -1374,7 +1391,7 @@ def fix_affiliate_links(html_text):
 
 
 def enhance_media(html_text, prioritize_first=False):
-    """본문 이미지에 실제 width/height·decoding 보강. 첫 본문 이미지는 LCP용으로 eager+fetchpriority=high."""
+    """본문 이미지에 WebP 전환·실제 width/height·decoding 보강. 첫 본문 이미지는 eager."""
     state = {"first": prioritize_first}
 
     def img_repl(m):
@@ -1383,6 +1400,10 @@ def enhance_media(html_text, prioritize_first=False):
         name = _asset_name(sm.group(1)) if sm else None
         new = tag
         if name:
+            wname = webp_name(name)
+            if wname != name:
+                new = new.replace(sm.group(0), f'src="/assets/images/{wname}"', 1)
+                name = wname
             d = img_dims(name)
             if d:
                 w, h = d
@@ -1465,14 +1486,14 @@ def insert_mid_ad(body_html):
     return "".join(parts[:cut]) + AD_MID + "".join(parts[cut:])
 
 
-# ------------------------------------------------- 수익화 배너 (2026-12-13 신규)
-# no_cta 로 표시된 글과 안내 글(notice-2026)은 편집 판단상 배너를 넣지 않는다.
+# ------------------------------------------------- 수익화 배너 (2026-12-13 신규, 2026-12-19 크몽·Gumroad·유튜브 통일)
+# 안내 글(notice-2026)만 배너를 넣지 않는다. 고단가 키워드 글(세금·반도체·미국주식·청약/부동산)도 같은 블록을 쓴다.
 def revenue_on(p):
-    return not p.get("no_cta") and p["slug"] != "notice-2026"
+    return p["slug"] != "notice-2026"
 
 
 def build_revenue_inline(p, body_html):
-    """본문 중간 수익화 박스. 무료 자료 + 유료 툴킷 + 카테고리 제휴 1개."""
+    """본문 중간 수익화 박스. 무료 자료 + 퀀트 툴킷(크몽·Gumroad) + 카테고리 제휴 1개 + 유튜브 두 채널."""
     partner = CAT_PARTNER.get(p["category"])
     if partner and partner["href"] in body_html:
         partner = None  # 본문에 이미 같은 제휴 링크가 있으면 중복 노출하지 않는다
@@ -1483,12 +1504,16 @@ def build_revenue_inline(p, body_html):
         <span class="revbox__desc">AI 신용 리스크를 12개 지표 순서로 확인하는 영문 3쪽 PDF입니다.</span>
         <span class="revbox__go">Gumroad에서 받기 <span class="revbox__arrow">→</span></span>
       </a>'''
-    paid_item = f'''<a class="revbox__item" href="/toolkit/">
+    paid_item = f'''<div class="revbox__item">
         <span class="revbox__tag">유료</span>
         <span class="revbox__title">직장인 퀀트 백테스트 툴킷</span>
-        <span class="revbox__desc">데이터 준비부터 성과표까지 30분에 돌리는 46쪽 가이드와 코드입니다.</span>
-        <span class="revbox__go">구성과 가격 보기 <span class="revbox__arrow">→</span></span>
-      </a>'''
+        <span class="revbox__desc">데이터 준비부터 성과표까지 30분에 돌리는 46쪽 가이드와 실행 코드입니다. 한국어판은 크몽, 영문판은 Gumroad에서 판매합니다.</span>
+        <span class="revbox__gos">
+          <a class="revbox__go" href="{KMONG_KIT}" target="_blank" rel="noopener">크몽 한국어판 <span class="revbox__arrow">→</span></a>
+          <a class="revbox__go" href="{GUMROAD_KIT}" target="_blank" rel="noopener">Gumroad 영문판 $39 <span class="revbox__arrow">→</span></a>
+          <a class="revbox__go" href="/toolkit/">구성·가격 <span class="revbox__arrow">→</span></a>
+        </span>
+      </div>'''
 
     partner_html = ""
     if partner:
@@ -1498,16 +1523,23 @@ def build_revenue_inline(p, body_html):
       <a class="revbox__pl" href="{partner["href"]}" target="_blank" rel="sponsored nofollow noopener">{partner["label"]} <span class="revbox__arrow">→</span> <span class="revbox__site">{partner["site"]}</span></a>
     </div>'''
 
+    channel_html = f'''<div class="revbox__channels">
+      <span class="revbox__ck">YouTube</span>
+      <a href="{YT_KR}" target="_blank" rel="noopener">@OwenResearchKR (한국)</a>
+      <a href="{YT_GLOBAL}" target="_blank" rel="noopener">@OwenResearchGlobal (Global)</a>
+    </div>'''
+
     module = f'''<aside class="revbox" aria-label="이 글과 함께 보는 자료">
   <div class="revbox__head">
     <span class="revbox__kicker">자료 · 제휴</span>
-    <p class="revbox__lead">이 글의 숫자를 직접 확인해 보시겠다면, 같은 기준으로 만든 자료 두 개를 쓰고 있습니다.</p>
+    <p class="revbox__lead">이 글의 숫자를 직접 확인해 보시겠다면, 같은 기준으로 만든 자료와 영상 채널을 함께 두었습니다.</p>
   </div>
   <div class="revbox__grid">
       {free_item}
       {paid_item}
   </div>
     {partner_html}
+    {channel_html}
   <p class="revbox__disc">제휴 링크와 자체 자료 판매 링크가 포함되어 있습니다. 링크를 통해 구매·가입하셔도 이용 가격은 달라지지 않습니다.</p>
 </aside>'''
 
@@ -1518,16 +1550,20 @@ def build_revenue_inline(p, body_html):
 
 
 def build_revenue_footer():
-    """본문 하단(결론 뒤) 수익화 배너. 무료 리드마그넷 + 툴킷 + 스폰서 안내."""
+    """본문 하단(결론 뒤) 수익화 배너. 무료 리드마그넷 + 퀀트 툴킷(크몽·Gumroad) + 유튜브 + 스폰서 안내."""
     return f'''<aside class="revfoot" aria-label="자료 안내">
   <div class="revfoot__body">
     <span class="revfoot__kicker">받아 두실 것</span>
     <p class="revfoot__title">글에서 쓴 숫자를 매달 같은 순서로 확인하시려면</p>
-    <p class="revfoot__text">무료 체크리스트로 점검하고, 직접 계산까지 하실 때는 툴킷을 씁니다. 영문판은 Gumroad에서 바로 구매하실 수 있습니다.</p>
+    <p class="revfoot__text">무료 체크리스트로 점검하고, 직접 계산까지 하실 때는 퀀트 툴킷을 씁니다. 한국어판은 크몽, 영문판은 Gumroad에서 바로 받으실 수 있고, 같은 주제의 영상은 유튜브 두 채널에 올립니다.</p>
   </div>
   <div class="revfoot__actions">
     <a class="revfoot__btn revfoot__btn--primary" href="{GUMROAD_FREE}" target="_blank" rel="noopener">무료 체크리스트 받기</a>
-    <a class="revfoot__btn" href="/toolkit/">툴킷 구성 보기</a>
+    <a class="revfoot__btn" href="{KMONG_KIT}" target="_blank" rel="noopener">크몽에서 한국어판 보기</a>
+    <a class="revfoot__btn" href="{GUMROAD_KIT}" target="_blank" rel="noopener">Gumroad 영문판 $39</a>
+    <a class="revfoot__btn" href="/toolkit/">툴킷 구성·가격</a>
+    <a class="revfoot__btn" href="{YT_KR}" target="_blank" rel="noopener">유튜브 @OwenResearchKR</a>
+    <a class="revfoot__btn" href="{YT_GLOBAL}" target="_blank" rel="noopener">YouTube @OwenResearchGlobal</a>
   </div>
   <p class="revfoot__meta">광고·스폰서십 문의는 <a href="/sponsor/">제휴·광고 안내</a>에 정리해 두었습니다.</p>
 </aside>'''
@@ -1548,11 +1584,36 @@ def build_faq_box(p):
 </section>'''
 
 
+def _related_picks(p):
+    """관련 글 3편: 편집 지정(related) 우선, 부족하면 같은 카테고리 최신 글로 채운다."""
+    picks = []
+    seen = {p["slug"]}
+    for slug, why in (p.get("related") or []):
+        q = POST_MAP.get(slug)
+        if q and q["slug"] not in seen:
+            picks.append((q, why))
+            seen.add(q["slug"])
+        if len(picks) >= 3:
+            break
+    for q in POSTS:
+        if len(picks) >= 3:
+            break
+        if q["category"] == p["category"] and q["slug"] not in seen:
+            picks.append((q, f"{CAT_MAP[q['category']][0]} 섹션의 최근 리서치"))
+            seen.add(q["slug"])
+    for q in POSTS:
+        if len(picks) >= 3:
+            break
+        if q["slug"] not in seen:
+            picks.append((q, "최근 발행한 리서치"))
+            seen.add(q["slug"])
+    return picks, seen
+
+
 def build_related(p):
-    others = p.get("related") or [(q["slug"], q["summary"]) for q in POSTS if q["slug"] != p["slug"]]
+    picks, seen = _related_picks(p)
     cards = ""
-    for slug, why in others[:2]:
-        q = POST_MAP[slug]
+    for q, why in picks:
         rt = reading_time(read(os.path.join("content", q["body"])))
         cards += f'''<a class="rel__card" href="/posts/{q['slug']}/">
     <span class="rel__cat">{CAT_MAP[q['category']][0]}</span>
@@ -1562,15 +1623,21 @@ def build_related(p):
   </a>'''
     cat_key = p["category"]
     cat_name, cat_desc, _ = CAT_MAP[cat_key]
+    cat_count = sum(1 for q in POSTS if q["category"] == cat_key)
     cards += f'''<a class="rel__card rel__card--hub" href="/category/{cat_key}/">
     <span class="rel__cat">SECTION</span>
-    <span class="rel__title">{cat_name} 전체 글</span>
+    <span class="rel__title">{cat_name} 전체 글 {cat_count}편</span>
     <span class="rel__why">{html.escape(cat_desc)}</span>
     <span class="rel__meta">카테고리로 모아 보기 →</span>
   </a>'''
+    more = [q for q in POSTS if q["category"] == cat_key and q["slug"] not in seen][:3]
+    more_html = ""
+    if more:
+        links = " · ".join(f'<a href="/posts/{q["slug"]}/">{html.escape(q["nav_title"])}</a>' for q in more)
+        more_html = f'''\n  <p class="rel__more"><span>{cat_name} 더 읽기</span> {links} · <a href="/category/{cat_key}/">{cat_name} 전체 →</a></p>'''
     return f'''<section class="rel" aria-labelledby="rel-title">
   <h2 class="rel__title" id="rel-title">함께 읽으면 좋은 글</h2>
-  <div class="rel__grid">{cards}</div>
+  <div class="rel__grid">{cards}</div>{more_html}
 </section>'''
 
 
@@ -1641,6 +1708,8 @@ FOOTER = f"""<footer class="site-footer">
         <ul>
           <li><a href="{NAVER_BLOG}" target="_blank" rel="noopener">네이버 블로그</a></li>
           <li><a href="{GITHUB_URL}" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="{YT_KR}" target="_blank" rel="noopener">유튜브 @OwenResearchKR</a></li>
+          <li><a href="{YT_GLOBAL}" target="_blank" rel="noopener">YouTube @OwenResearchGlobal</a></li>
           <li><a href="{TV_AFF}" target="_blank" rel="sponsored nofollow noopener">트레이딩뷰 (제휴)</a></li>
           <li><a href="/sponsor/">제휴·광고 문의</a></li>
           <li><a href="/privacy/">개인정보처리방침</a></li>
@@ -1655,10 +1724,28 @@ FOOTER = f"""<footer class="site-footer">
     </div>
     <p class="footer-legal"><a href="/privacy/">개인정보처리방침</a><span>·</span><a href="/sponsor/">스폰서·협업</a><span>·</span><a href="/about/">소개</a><span>·</span><a href="/feed.xml">RSS</a></p>
     <p class="footer-disclaimer">본 사이트의 모든 글은 개인의 학습·리서치 기록이며 투자 권유가 아닙니다. 언급된 종목·수치는 작성 시점 기준이고 이후 달라질 수 있습니다. 투자 판단과 그 결과는 투자자 본인에게 있습니다.</p>
-    <p class="footer-disclaimer">제휴 고지: 이 사이트는 트레이딩뷰(TradingView) 파트너 프로그램과 쿠팡 파트너스, 디비디비딥 제휴 프로그램에 참여하고 있으며, 제휴 링크를 통한 구매·가입 시 일정 수수료를 지급받습니다. 링크를 통한 이용 가격은 달라지지 않습니다. 자세한 내용은 <a href="/privacy/" style="color:#94a3b8">개인정보처리방침</a>에 정리했습니다.</p>
+    <p class="footer-disclaimer">제휴 고지: 이 사이트는 트레이딩뷰(TradingView) 파트너 프로그램과 쿠팡 파트너스, 디비디비딥 제휴 프로그램에 참여하고 있으며, 크몽·Gumroad에서 자체 자료를 판매합니다. 제휴 링크를 통한 구매·가입 시 일정 수수료를 지급받습니다. 링크를 통한 이용 가격은 달라지지 않습니다. 자세한 내용은 <a href="/privacy/" style="color:#94a3b8">개인정보처리방침</a>에 정리했습니다.</p>
   </div>
 </footer>
 <script src="/assets/js/main.js?v={ASSET_V}" defer></script>"""
+
+
+def finalize_html(html_text):
+    """전 페이지 공통: <img> src를 WebP로 바꾸고, loading/decoding 누락을 보강한다."""
+    def img_repl(m):
+        tag = m.group(0)
+        sm = re.search(r'src="([^"]+)"', tag)
+        name = _asset_name(sm.group(1)) if sm else None
+        if name:
+            wn = webp_name(name)
+            if wn != name:
+                tag = tag.replace(sm.group(0), f'src="/assets/images/{wn}"', 1)
+        if not re.search(r"\bloading=", tag):
+            tag = tag.replace("<img", '<img loading="lazy"', 1)
+        if not re.search(r"\bdecoding=", tag):
+            tag = tag.replace("<img", '<img decoding="async"', 1)
+        return tag
+    return re.sub(r"<img\b[^>]*>", img_repl, html_text)
 
 
 def page(title, description, path, body, active="", og="og-default.jpg", og_type="website",
@@ -1673,7 +1760,7 @@ def page(title, description, path, body, active="", og="og-default.jpg", og_type
                        json.dumps(node, ensure_ascii=False, separators=(",", ":")) + "</script>"
                        for node in data)
     kw = f'\n<meta name="keywords" content="{html.escape(keywords)}">' if keywords else ""
-    return f"""<!DOCTYPE html>
+    return finalize_html(f"""<!DOCTYPE html>
 <html lang="ko">
 <head>
 <meta charset="utf-8">
@@ -1725,17 +1812,18 @@ def page(title, description, path, body, active="", og="og-default.jpg", og_type
 {FOOTER}
 </body>
 </html>
-"""
+""")
 
 
 def post_card(p, eager=False):
     cat = CAT_MAP[p["category"]][0]
     rt = reading_time(read(os.path.join("content", p["body"])))
     badge = '<span class="badge-notice">NOTICE</span>' if p.get("notice") else ""
-    w, h = img_dims(p["hero"]) or (800, 800)
+    hero_img = webp_name(p["hero"])
+    w, h = img_dims(hero_img) or (800, 800)
     img_loading = 'loading="eager" fetchpriority="high"' if eager else 'loading="lazy"'
     return f"""<a class="card" href="/posts/{p['slug']}/">
-  <div class="card__media"><img src="/assets/images/{p['hero']}" alt="{html.escape(p['hero_alt'])}" {img_loading} width="{w}" height="{h}"></div>
+  <div class="card__media"><img src="/assets/images/{hero_img}" alt="{html.escape(p['hero_alt'])}" {img_loading} decoding="async" width="{w}" height="{h}"></div>
   <div class="card__body">
     <span class="card__cat"><i></i>{cat}</span>
     <h3 class="card__title">{html.escape(p['title'])}</h3>
@@ -1758,7 +1846,8 @@ def build_home():
   <p class="cat-tile__desc">{desc}</p>
   <span class="cat-tile__count">{n}편의 노트 →</span>
 </a>"""
-    fw, fh = img_dims(featured["hero"]) or (800, 800)
+    fw, fh = img_dims(webp_name(featured["hero"])) or (800, 800)
+    featured_img = webp_name(featured["hero"])
 
     body = f"""<section class="hero">
   <div class="wrap hero__inner">
@@ -1801,7 +1890,7 @@ def build_home():
       </div>
     </div>
     <a class="featured" href="/posts/{featured['slug']}/">
-      <div class="featured__media"><img src="/assets/images/{featured['hero']}" alt="{html.escape(featured['hero_alt'])}" width="{fw}" height="{fh}"></div>
+      <div class="featured__media"><img src="/assets/images/{featured_img}" alt="{html.escape(featured['hero_alt'])}" width="{fw}" height="{fh}" loading="lazy" decoding="async"></div>
       <div class="featured__body">
         <span class="card__cat"><i></i>NOTICE · SERIES HUB</span>
         <h3 class="featured__title">{html.escape(featured['nav_title'])}</h3>
@@ -1929,8 +2018,7 @@ def build_post(p):
         if not any(strip_tags(t).strip() == "자주 묻는 질문" for _, t in toc):
             toc = toc + [("faq", "자주 묻는 질문")]
     if revenue_on(p):
-        if CAT_PARTNER.get(p["category"]):
-            body_html = build_revenue_inline(p, body_html)
+        body_html = build_revenue_inline(p, body_html)
         rev_footer = build_revenue_footer()
     else:
         rev_footer = ""
@@ -1984,7 +2072,7 @@ def build_post(p):
 
     AFF_NOTE = p.get("aff_note") or ("이 글에는 제휴 링크가 포함되어 있으며, 링크를 통한 구매나 신청 시 일정 수수료를 지급받습니다. 이용 조건과 비용은 달라지지 않습니다."
                 if p.get("no_cta") else
-                ("이 글에는 트레이딩뷰·쿠팡 파트너스·디비디비딥 제휴 링크와 자체 자료 판매 링크가 포함되어 있습니다. 링크를 통해 구매·신청하셔도 이용 가격은 달라지지 않습니다."
+                ("이 글에는 트레이딩뷰·쿠팡 파트너스·디비디비딥 제휴 링크와 크몽·Gumroad 등 자체 자료 판매 링크, 유튜브 채널 링크가 포함되어 있습니다. 링크를 통해 구매·신청하셔도 이용 가격은 달라지지 않습니다."
                  if revenue_on(p) else
                  "이 글에는 트레이딩뷰(TradingView) 제휴 링크가 포함되어 있으며, 링크를 통한 유료 가입 시 일정 수수료를 지급받습니다. 이용 가격은 달라지지 않습니다."))
 
