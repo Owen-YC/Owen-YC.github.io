@@ -14,7 +14,7 @@ v3 (2026-12-03) 추가
  - 트레이딩뷰 제휴 CTA + 표시광고법 고지
  - IndexNow 키 파일 발행
 """
-import os, re, html, json, shutil
+import os, re, html, json, shutil, struct
 from datetime import datetime, timezone, timedelta
 from email.utils import format_datetime
 
@@ -1201,6 +1201,163 @@ def rfc822(iso):
     return format_datetime(datetime.fromisoformat(iso))
 
 
+# ---------------------------------------------------------------- media helpers
+# 로컬(127.0.0.1) 미리보기 트래픽이 AdSense·GA4 집계에 섞이지 않도록 운영 도메인에서만 로드한다.
+# 2026-12-19: AdSense 자동 광고 + GA4(G-1EP7489XVQ). 조건 밖(로컬)에서는 스크립트를 만들지 않는다.
+TRACKING_SNIPPET = '''<script>
+(function(){
+  if (location.hostname !== 'owen-yc.github.io') return;
+  var d=document, ad=d.createElement('script');
+  ad.async=true; ad.crossOrigin='anonymous';
+  ad.src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5651900488317668';
+  d.head.appendChild(ad);
+  var g=d.createElement('script'); g.async=true;
+  g.src='https://www.googletagmanager.com/gtag/js?id=G-1EP7489XVQ';
+  d.head.appendChild(g);
+  window.dataLayer=window.dataLayer||[];
+  window.gtag=function(){window.dataLayer.push(arguments);};
+  gtag('js', new Date()); gtag('config', 'G-1EP7489XVQ');
+})();
+</script>'''
+
+ROBOTS_INDEX = "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+GOOGLEBOT_INDEX = "index, follow, max-image-preview:large, max-snippet:-1"
+
+
+def _asset_name(src):
+    m = re.search(r"/assets/images/([^\"'?#]+)", src or "")
+    return m.group(1) if m else None
+
+
+def _img_file(name):
+    for base in (os.path.join(ROOT, "..", "assets", "images"),
+                 os.path.join(ROOT, "static", "assets", "images")):
+        p = os.path.join(base, name)
+        if os.path.exists(p):
+            return p
+    return None
+
+
+def _raw_dims(path, name):
+    """PNG·JPEG·SVG 헤더에서 (width, height)만 읽는다. 외부 라이브러리 없이 동작."""
+    ext = name.rsplit(".", 1)[-1].lower()
+    try:
+        if ext == "svg":
+            head = open(path, encoding="utf-8", errors="replace").read(4096)
+            m = re.search(r'viewBox="\s*[-\d.]+[\s,]+[-\d.]+[\s,]+([\d.]+)[\s,]+([\d.]+)\s*"', head)
+            if m:
+                return int(round(float(m.group(1)))), int(round(float(m.group(2))))
+            m = re.search(r'\bwidth="([\d.]+)(?:px)?"[^>]*\bheight="([\d.]+)', head)
+            if m:
+                return int(round(float(m.group(1)))), int(round(float(m.group(2))))
+            return None
+        with open(path, "rb") as f:
+            b = f.read(65536)
+        if b[:8] == b"\x89PNG\r\n\x1a\n" and len(b) >= 24:
+            return struct.unpack(">II", b[16:24])
+        if b[:2] == b"\xff\xd8":
+            i = 2
+            while i + 9 < len(b):
+                if b[i] != 0xFF:
+                    i += 1
+                    continue
+                marker = b[i + 1]
+                if marker == 0xFF:
+                    i += 1
+                    continue
+                if marker in (0xC0, 0xC1, 0xC2, 0xC3, 0xC5, 0xC6, 0xC7, 0xC9, 0xCA, 0xCB, 0xCD, 0xCE, 0xCF):
+                    h, w = struct.unpack(">HH", b[i + 5:i + 9])
+                    return w, h
+                if marker in (0xD8, 0xD9) or 0xD0 <= marker <= 0xD7:
+                    i += 2
+                    continue
+                seg = struct.unpack(">H", b[i + 2:i + 4])[0]
+                i += 2 + seg
+    except Exception:
+        return None
+    return None
+
+
+_DIMS = {}
+
+
+def img_dims(name):
+    """assets/images 파일명 → (width, height). 파일이 없으면 None."""
+    if name not in _DIMS:
+        p = _img_file(name)
+        _DIMS[name] = _raw_dims(p, name) if p else None
+    return _DIMS[name]
+
+
+_AFF_HOSTS = ("link.coupang.com/", "dbdbdeep.com/", "bestmore.net/")
+
+
+def _is_affiliate_href(href):
+    return ("aff_id=1176684" in href) or any(h in href for h in _AFF_HOSTS)
+
+
+def fix_affiliate_links(html_text):
+    """본문 제휴 링크에 rel=\"sponsored nofollow noopener\"를 보장한다 (2026-12-19 전수 점검)."""
+    def repl(m):
+        tag = m.group(0)
+        hm = re.search(r'href="([^"]+)"', tag)
+        if not hm or not _is_affiliate_href(hm.group(1)):
+            return tag
+        relm = re.search(r'\brel="([^"]*)"', tag)
+        if relm:
+            tokens = relm.group(1).split()
+            for t in ("sponsored", "nofollow", "noopener"):
+                if t not in tokens:
+                    tokens.append(t)
+            return tag[:relm.start()] + 'rel="' + " ".join(tokens) + '"' + tag[relm.end():]
+        return tag[:-1] + ' rel="sponsored nofollow noopener">'
+    return re.sub(r"<a\b[^>]*>", repl, html_text)
+
+
+def enhance_media(html_text, prioritize_first=False):
+    """본문 이미지에 실제 width/height·decoding 보강. 첫 본문 이미지는 LCP용으로 eager+fetchpriority=high."""
+    state = {"first": prioritize_first}
+
+    def img_repl(m):
+        tag = m.group(0)
+        sm = re.search(r'src="([^"]+)"', tag)
+        name = _asset_name(sm.group(1)) if sm else None
+        new = tag
+        if name:
+            d = img_dims(name)
+            if d:
+                w, h = d
+                add = ""
+                if not re.search(r"\bwidth=", new):
+                    add += f' width="{w}"'
+                if not re.search(r"\bheight=", new):
+                    add += f' height="{h}"'
+                if add:
+                    new = new.replace("<img", "<img" + add, 1)
+        if not re.search(r"\bdecoding=", new):
+            new = new.replace("<img", '<img decoding="async"', 1)
+        if state["first"] and name:
+            # 글 페이지의 LCP는 제목/리드 문단(글자)이라 이미지에 priority를 주지 않는다.
+            # 첫 본문 이미지만 eager로 두고 나머지는 lazy를 유지한다.
+            state["first"] = False
+            new = re.sub(r'\sloading="[^"]*"', "", new)
+            if not re.search(r"\bloading=", new):
+                new = new.replace("<img", '<img loading="eager"', 1)
+        elif not re.search(r"\bloading=", new):
+            new = new.replace("<img", '<img loading="lazy"', 1)
+        return new
+
+    out = re.sub(r"<img\b[^>]*>", img_repl, html_text)
+
+    def ifr_repl(m):
+        tag = m.group(0)
+        if "loading=" not in tag:
+            tag = tag.replace("<iframe", '<iframe loading="lazy"', 1)
+        return tag
+
+    return re.sub(r"<iframe\b[^>]*>", ifr_repl, out)
+
+
 # ---------------------------------------------------------------- body helpers
 def add_heading_ids(body):
     """h2마다 sec-N id 부여 + TOC 반환"""
@@ -1446,7 +1603,8 @@ FOOTER = f"""<footer class="site-footer">
 
 
 def page(title, description, path, body, active="", og="og-default.jpg", og_type="website",
-         extra_head="", jsonld=None, keywords="", article_meta=""):
+         extra_head="", jsonld=None, keywords="", article_meta="",
+         robots=ROBOTS_INDEX, googlebot=GOOGLEBOT_INDEX):
     canonical = BASE + path
     og_url = f"{BASE}/assets/images/{og}"
     ld = ""
@@ -1467,8 +1625,8 @@ def page(title, description, path, body, active="", og="og-default.jpg", og_type
 <link rel="alternate" hreflang="ko-KR" href="{canonical}">
 <link rel="alternate" hreflang="x-default" href="{canonical}">
 <meta name="author" content="Owen">
-<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-<meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="robots" content="{robots}">
+<meta name="googlebot" content="{googlebot}">
 <meta name="theme-color" content="#0f172a">
 <meta property="og:type" content="{og_type}">
 <meta property="og:site_name" content="{SITE}">
@@ -1496,9 +1654,7 @@ def page(title, description, path, body, active="", og="og-default.jpg", og_type
 <meta name="google-site-verification" content="2Pl3ad7CPvpgrVinwBqh-pzr6mOvsdpL43MWLqXJ1Eo" />
 <meta name="naver-site-verification" content="57b816941fe70c7ab2275f8553a9a2671ac0565d" />
 {extra_head}
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5651900488317668" crossorigin="anonymous"></script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-1EP7489XVQ"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-1EP7489XVQ');</script>
+{TRACKING_SNIPPET}
 {ld}
 </head>
 <body>
@@ -1513,12 +1669,14 @@ def page(title, description, path, body, active="", og="og-default.jpg", og_type
 """
 
 
-def post_card(p):
+def post_card(p, eager=False):
     cat = CAT_MAP[p["category"]][0]
     rt = reading_time(read(os.path.join("content", p["body"])))
     badge = '<span class="badge-notice">NOTICE</span>' if p.get("notice") else ""
+    w, h = img_dims(p["hero"]) or (800, 800)
+    img_loading = 'loading="eager" fetchpriority="high"' if eager else 'loading="lazy"'
     return f"""<a class="card" href="/posts/{p['slug']}/">
-  <div class="card__media"><img src="/assets/images/{p['hero']}" alt="{html.escape(p['hero_alt'])}" loading="lazy" width="800" height="800"></div>
+  <div class="card__media"><img src="/assets/images/{p['hero']}" alt="{html.escape(p['hero_alt'])}" {img_loading} width="{w}" height="{h}"></div>
   <div class="card__body">
     <span class="card__cat"><i></i>{cat}</span>
     <h3 class="card__title">{html.escape(p['title'])}</h3>
@@ -1541,6 +1699,7 @@ def build_home():
   <p class="cat-tile__desc">{desc}</p>
   <span class="cat-tile__count">{n}편의 노트 →</span>
 </a>"""
+    fw, fh = img_dims(featured["hero"]) or (800, 800)
 
     body = f"""<section class="hero">
   <div class="wrap hero__inner">
@@ -1552,7 +1711,7 @@ def build_home():
         <span>Global Macro</span><span>AI / Semicon SCM</span><span>Asset &amp; Tax</span>
       </div>
       <div class="hero__actions">
-        <a class="btn btn--primary" href="/posts/us-treasury-5pct-semiconductor/">최신 리서치 노트 읽기</a>
+        <a class="btn btn--primary" href="/posts/{POSTS[0]['slug']}/">최신 리서치 노트 읽기</a>
         <a class="btn btn--ghost" href="/posts/notice-2026/">블로그 안내 보기</a>
       </div>
     </div>
@@ -1583,7 +1742,7 @@ def build_home():
       </div>
     </div>
     <a class="featured" href="/posts/{featured['slug']}/">
-      <div class="featured__media"><img src="/assets/images/{featured['hero']}" alt="{html.escape(featured['hero_alt'])}" width="800" height="800"></div>
+      <div class="featured__media"><img src="/assets/images/{featured['hero']}" alt="{html.escape(featured['hero_alt'])}" width="{fw}" height="{fh}"></div>
       <div class="featured__body">
         <span class="card__cat"><i></i>NOTICE · SERIES HUB</span>
         <h3 class="featured__title">{html.escape(featured['nav_title'])}</h3>
@@ -1704,6 +1863,8 @@ AD_BOTTOM = '''<div class="ad-slot ad-slot--article" data-ad-slot="article-botto
 def build_post(p):
     raw = read(os.path.join("content", p["body"]))
     body_html, toc = add_heading_ids(raw)
+    body_html = fix_affiliate_links(body_html)
+    body_html = enhance_media(body_html, prioritize_first=True)
     if p.get("faq"):
         # 본문에 이미 '자주 묻는 질문' 절이 있으면 목차에 같은 이름이 두 번 들어가지 않게 한다.
         if not any(strip_tags(t).strip() == "자주 묻는 질문" for _, t in toc):
@@ -1893,7 +2054,7 @@ def build_post(p):
 def build_category(key):
     name, desc, long = CAT_MAP[key]
     items = [p for p in POSTS if p["category"] == key]
-    cards = "\n".join(post_card(p) for p in items)
+    cards = "\n".join(post_card(p, eager=(i < 3)) for i, p in enumerate(items))
     if items:
         inner = f'<div class="grid grid--3">{cards}</div>'
     else:
@@ -2093,7 +2254,7 @@ def build_privacy():
     <div style="margin-top:26px">
       <span class="article-cat">PRIVACY</span>
       <h1 class="article-title" style="font-size:clamp(28px,3.4vw,38px);margin-top:12px">개인정보처리방침</h1>
-      <p class="article-dek" style="margin-top:16px">Owen Research(owen-yc.github.io)가 어떤 정보를 다루고, 광고·제휴 도구가 무엇을 기록하며, 방문자가 그것을 어떻게 거부할 수 있는지 정리했습니다. 시행일은 2026년 12월 13일입니다.</p>
+      <p class="article-dek" style="margin-top:16px">Owen Research(owen-yc.github.io)가 어떤 정보를 다루고, 광고·제휴·통계 도구가 무엇을 기록하며, 방문자가 그것을 어떻게 거부할 수 있는지 정리했습니다. 시행일은 2026년 12월 19일입니다.</p>
     </div>
 
     <div class="article-body" style="margin-top:40px;max-width:none">
@@ -2124,7 +2285,9 @@ def build_privacy():
       </ul>
 
       <h2>5. 통계</h2>
-      <p>방문 규모는 Google Search Console과 네이버 서치어드바이저가 집계한 검색 노출·유입 자료로 확인합니다. 별도의 방문자 추적 스크립트를 직접 설치하지는 않았습니다.</p>
+      <p>이 사이트는 Google Analytics 4(측정 ID G-1EP7489XVQ)로 페이지 조회수, 유입 경로, 기기·브라우저 종류, 대략적인 체류 시간 같은 이용 통계를 집계합니다. Google Analytics는 쿠키(_ga 등)로 방문을 구분하며, IP 주소는 Google이 수집한 뒤 저장 전에 마스킹합니다.</p>
+      <p>통계 수집을 원하지 않으시면 브라우저의 추적 방지 기능이나 Google 애널리틱스 차단 브라우저 부가기능으로 막으실 수 있습니다. 검색 노출·유입 자료는 Google Search Console과 네이버 서치어드바이저에서도 확인합니다.</p>
+      <p>통계와 광고 스크립트는 운영 도메인(owen-yc.github.io)에서만 실행되며, 로컬 미리보기에서는 실행되지 않습니다.</p>
 
       <h2>6. 보관과 삭제, 방문자의 권리</h2>
       <ul>
@@ -2142,7 +2305,7 @@ def build_privacy():
       </ul>
 
       <h2>8. 방침 변경</h2>
-      <p>이 방침이 바뀌면 이 페이지에 바뀐 내용과 시행일을 함께 적습니다. 시행일은 2026년 12월 13일입니다.</p>
+      <p>이 방침이 바뀌면 이 페이지에 바뀐 내용과 시행일을 함께 적습니다. 시행일은 2026년 12월 19일입니다.</p>
 
       <p style="margin-top:2em"><a class="btn btn--ghost" href="/sponsor/">제휴·광고 안내 보기</a> <a class="btn btn--ghost" href="/about/">사이트 소개</a></p>
     </div>
@@ -2157,7 +2320,7 @@ def build_privacy():
             {"@type": "ListItem", "position": 2, "name": "개인정보처리방침", "item": BASE + "/privacy/"}]},
     ]
     return page("개인정보처리방침 | Owen Research",
-                "Owen Research 개인정보처리방침. Google·제3자 광고 쿠키와 DART 쿠키 고지, 맞춤 광고 거부 경로(adssettings.google.com, aboutads.info), 쿠팡 파트너스·링크프라이스·트레이딩뷰·디비디비딥·Gumroad 제휴, 이메일 처리와 문의처.",
+                "Owen Research 개인정보처리방침. Google·제3자 광고 쿠키와 DART 쿠키 고지, Google Analytics 4(G-1EP7489XVQ) 통계와 거부 방법, 맞춤 광고 거부 경로(adssettings.google.com, aboutads.info), 쿠팡 파트너스·링크프라이스·트레이딩뷰·디비디비딥·Gumroad 제휴, 이메일 처리와 문의처.",
                 "/privacy/", body, active="", jsonld=jsonld,
                 keywords="개인정보처리방침, 쿠키, 맞춤 광고 거부, 제휴 고지")
 
@@ -2171,7 +2334,8 @@ def build_404():
     <a class="btn btn--primary" href="/">홈으로</a>
   </div>
 </section>"""
-    return page(f"페이지를 찾을 수 없습니다 | {SITE}", "404", "/404.html", body)
+    return page(f"페이지를 찾을 수 없습니다 | {SITE}", "404", "/404.html", body,
+                robots="noindex, follow", googlebot="noindex, follow")
 
 
 # ---------------------------------------------------------------- llms.txt (GEO)
@@ -2351,6 +2515,8 @@ def build_rss():
     for p in POSTS:
         raw = read(os.path.join("content", p["body"]))
         body_html, _ = add_heading_ids(raw)
+        body_html = fix_affiliate_links(body_html)
+        body_html = enhance_media(body_html, prioritize_first=False)
         body_html = body_html.replace('src="/assets/', f'src="{BASE}/assets/')
         body_html = body_html.replace('href="/', f'href="{BASE}/')
         url = f"{BASE}/posts/{p['slug']}/"

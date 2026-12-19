@@ -126,6 +126,8 @@
 
   /* inside */
   .inside{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:start}
+  .inside>*{min-width:0}
+  .fileswrap{overflow-x:auto;max-width:100%}
   @media (max-width:900px){.inside{grid-template-columns:1fr;gap:34px}}
   .files{width:100%;border-collapse:collapse;font-size:14px}
   .files th{text-align:left;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);
@@ -219,8 +221,17 @@
   .free .free-art img{width:100%;height:auto;display:block;border-radius:10px;border:1px solid var(--line2)}
   .free .micro{margin-top:10px}
 </style>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-1EP7489XVQ"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-1EP7489XVQ');</script>
+<script>
+(function(){
+  if (location.hostname !== 'owen-yc.github.io') return;
+  var g=document.createElement('script'); g.async=true;
+  g.src='https://www.googletagmanager.com/gtag/js?id=G-1EP7489XVQ';
+  document.head.appendChild(g);
+  window.dataLayer=window.dataLayer||[];
+  window.gtag=function(){window.dataLayer.push(arguments);};
+  gtag('js', new Date()); gtag('config', 'G-1EP7489XVQ');
+})();
+</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -362,6 +373,7 @@
       </div>
     </div>
     <div class="inside">
+      <div class="fileswrap">
       <table class="files">
         <thead><tr><th>File</th><th>Size</th></tr></thead>
         <tbody>
@@ -373,6 +385,7 @@
           <tr><td>README_HOW_TO_USE.txt<small>Three steps to a first result, plus the usual fixes</small></td><td>1 page</td></tr>
         </tbody>
       </table>
+      </div>
       <div>
         <h3 style="font-size:22px;margin-bottom:10px">Built to be checked</h3>
         <p style="color:var(--muted);font-size:14.5px;margin:0 0 16px">The engine ships with a self-test that proves its own arithmetic with no market data involved:</p>
