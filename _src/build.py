@@ -21,7 +21,7 @@ from email.utils import format_datetime
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "output")
 BASE = "https://owen-yc.github.io"
-ASSET_V = "20261219a"
+ASSET_V = "20261220a"
 SITE = "Owen Research"
 AUTHOR = "Owen"
 AUTHOR_ROLE = "Global Macro · AI/Semicon Supply Chain · Wealth"
@@ -450,8 +450,8 @@ POSTS = [
     ),
     dict(
         slug="yearend-credit-limit-20261213",
-        title="🧾 연금저축 900만 원, 148만 원이 아닌 이유",
-        nav_title="🧾 연금저축 900만 원, 148만 원이 아닌 이유",
+        title="연금저축 900만 원 세액공제, 148만 원이 아닌 이유 (결정세액 계산)",
+        nav_title="연금저축 900만 원 세액공제, 148만 원이 아닌 이유",
         dek="2026년 귀속 연금저축·IRP 세액공제의 실제 한도는 그해 결정세액입니다. 다른 공제를 반영한 남은 세금이 50만 원이면 303만 원, 0원이면 0원입니다. 미리보기는 12월 18일, 납입은 12월 31일까지입니다.",
         category="money-life",
         date="2026-12-13T09:40:00+09:00",
@@ -1216,6 +1216,583 @@ POSTS = [
 POST_MAP = {p["slug"]: p for p in POSTS}
 POSTS.sort(key=lambda p: p["date"], reverse=True)
 
+
+# ============================================================ 2026-12-20 SEO·내부링크·임베드·CTA 정비
+# - 세금·연말정산·부동산 글 CTA를 /tax-kit/ 준비 페이지와 무료 체크리스트로 정리한다.
+# - 42편 전체에 같은 클러스터의 문맥 내부링크 2~3개를 본문 하단에 넣는다.
+# - 중복 글 2편은 canonical을 최신판으로 돌리고, 대표 허브 글(Pillar) 3편을 명시한다.
+TAX_CLUSTER_CATS = {"money-life", "real-estate"}
+TAX_CLUSTER_SLUGS = {"us-stock-tax-dec30-2026"}  # GLOBAL MACRO에 분류된 세금 글도 같은 세금 CTA를 쓴다
+TAX_KIT_PATH = "/tax-kit/"
+TAX_CHECKLIST_PATH = "/tax-kit/#checklist"
+
+# 구버전 중복 글: canonical을 최신판으로 넘기고 본문 상단에 최신판 안내를 띄운다.
+DEPRECATED_POSTS = {
+    "year-end-preview-2026": {
+        "canonical": "/posts/yearend-preview-2026-d3-20261215/",
+        "href": "/posts/yearend-preview-2026-d3-20261215/",
+        "badge": "2026-12-15 최신판",
+        "text": "이 글은 2026년 12월 3일 발행한 기본편입니다. 12월 18일 미리보기 종료, IRP 납입 마감 시각, 12월 31일까지 남은 절세 순서는 최신판에서 이어집니다.",
+        "link_label": "연말정산 미리보기 12월 18일 종료, IRP 입금은 12월 31일까지",
+    },
+    "us-stock-tax-dec30-2026": {
+        "canonical": "/posts/us-stock-tax-deadline-20261217/",
+        "href": "/posts/us-stock-tax-deadline-20261217/",
+        "badge": "2026-12-17 최신판",
+        "text": "이 글은 2026년 12월 3일 발행한 기본 개념편입니다. 12월 17일 정정한 마지막 매도일(현지 12월 29일)과 증권사별 마감 시각은 최신판에서 확인하세요.",
+        "link_label": "미국주식 양도세 12월 29일 마감, 12월 30일 밤 팔면 2027년 세금",
+    },
+}
+
+# 대표 허브 글(Pillar): 본문 상단에 허브 안내와 순서형 읽기 모듈을 넣는다.
+PILLAR_MODULES = {
+    "year-end-tax-2026": {
+        "label": "MONEY·LIFE 대표 허브 · 2026 연말정산·절세",
+        "note": "이 글은 MONEY·LIFE 세금·연말정산 클러스터의 대표 허브 글입니다. 아래 순서로 읽으면 2026년 연말정산 절세 4계명에서 2027년 양도세 변경까지 한 번에 이어집니다.",
+        "items": [
+            ("pension-irp-isa-20261206", "연금저축·IRP·ISA 한도와 198만 원 구조"),
+            ("yearend-credit-limit-20261213", "연금저축 900만 원, 148만 원이 아닌 이유"),
+            ("yearend-preview-2026-d3-20261215", "연말정산 미리보기 12월 18일 종료와 IRP 입금"),
+            ("wolse-tax-credit-20261205", "월세세액공제 187만 원 조건과 2027년 한도"),
+            ("yearend-rent-tax-credit-20261209", "월세 187만 + 연금 198만 = 385만 원"),
+            ("cheongyak-savings-deduction-20261218", "청약통장 소득공제 120만 원의 실제 값"),
+            ("gohyang-donation-card-25-20261211", "고향사랑기부 10만 원과 카드 25% 문턱"),
+            ("four-insurance-2027-paycheck-20261216", "2027년 4대보험, 1월 급여에서 8,319원"),
+            ("us-stock-tax-deadline-20261217", "미국주식 양도세 12월 29일 마감"),
+            ("ria-2026-12-31", "RIA 12월 31일 종료와 50% 공제"),
+        ],
+    },
+    "capital-gains-tax-2027-residence-20261219": {
+        "label": "REAL ESTATE 대표 허브 · 부동산 세금·대출",
+        "note": "이 글은 REAL ESTATE 부동산 세금·대출 클러스터의 대표 허브 글입니다. 양도세 개정부터 종부세, 전세대출, 생애최초 대출, 서울 줍줍까지 아래 순서로 이어집니다.",
+        "items": [
+            ("jongbuse-2026-14eok-20261212", "종부세 12월 15일 납부 마감과 14억 공제"),
+            ("jeonse-loan-2027-one-house-20261214", "1주택자 전세대출 2027년 제한과 마감일"),
+            ("seoul-life-first-home-loan-20261208", "생애최초 서울 아파트 대출 한도 계산"),
+            ("seoul-jupjup-prugio-moa-20261210", "서울 줍줍 1세대 vs 18세대 잔금 계산"),
+            ("cheongnyangni-jupjup-20261204", "청량리 줍줍 44,669대 1과 잔금 계산"),
+        ],
+    },
+    "us-stock-tax-deadline-20261217": {
+        "label": "MONEY·LIFE 대표 허브 · 해외주식 양도세·RIA",
+        "note": "이 글은 해외주식 양도세·RIA 클러스터의 대표 허브 글입니다. 12월 29일 마감 계산에서 RIA 50% 공제와 연말 연금계좌 정리로 이어집니다.",
+        "items": [
+            ("ria-2026-12-31", "RIA 12월 31일 종료와 50% 공제 계산"),
+            ("pension-irp-isa-20261206", "연금저축·IRP·ISA 198만 원 구조"),
+            ("yearend-preview-2026-d3-20261215", "연말정산 미리보기 12월 18일 종료"),
+            ("yearend-credit-limit-20261213", "연금저축 900만 원, 148만 원이 아닌 이유"),
+        ],
+    },
+}
+
+# 세금·연말정산·부동산 글 메타 타이틀·디스크립션 (중복 키워드 카니벌라이제이션 정비)
+META_OVERRIDES = {
+    "year-end-tax-2026": {
+        "meta_title": "2026 연말정산 총정리 | 절세 4계명과 최신 글 모음",
+        "meta_desc": "2026년 귀속 연말정산 절세 4계명과 최신 글을 모은 대표 허브입니다. 연금저축·IRP·ISA, 월세세액공제, 청약통장, 고향사랑기부, 4대보험, 미국주식 양도세까지 순서대로 연결했습니다.",
+    },
+    "year-end-preview-2026": {
+        "meta_title": "연말정산 미리보기 기본편: 환급액 계산 4단계 (12월 3일 기준)",
+        "meta_desc": "연말정산 미리보기 환급액을 바꾸는 네 가지 스위치를 기본 개념부터 정리한 12월 3일 발행 글입니다. 12월 18일 종료와 IRP 입금 마감 등 최신 일정은 12월 15일 최신판에서 확인하세요.",
+    },
+    "yearend-preview-2026-d3-20261215": {
+        "meta_title": "연말정산 미리보기 12월 18일 종료, IRP 입금은 12월 31일까지",
+        "meta_desc": "12월 18일은 홈택스 연말정산 미리보기 종료일입니다. IRP·연금저축 납입은 12월 31일까지, 금융사별 처리 시각을 확인해야 합니다. 148만 5,000원은 조건을 충족했을 때의 최대 절세액입니다.",
+    },
+    "pension-irp-isa-20261206": {
+        "meta_title": "연금저축 900만·IRP 300만·ISA 300만, 세액공제 198만 원 총정리",
+        "meta_desc": "연금저축 600만 원과 IRP 300만 원으로 148만 5,000원, 만기 ISA 3,000만 원을 60일 안에 옮기면 49만 5,000원이 더해 198만 원이 되는 계좌별 한도와 납입 순서를 정리했습니다.",
+    },
+    "yearend-credit-limit-20261213": {
+        "meta_title": "연금저축 900만 원 세액공제, 148만 원이 아닌 이유 (결정세액 계산)",
+        "meta_desc": "연금저축·IRP 세액공제는 결정세액 안에서만 돌려받습니다. 남은 세금이 50만 원이면 최대 303만 원, 0원이면 0원입니다. 세액공제 법정 순서와 실제 환급액 계산을 정리했습니다.",
+    },
+    "wolse-tax-credit-20261205": {
+        "meta_title": "월세세액공제 187만 원 환급 조건과 2027년 1,400만 원 한도",
+        "meta_desc": "2026년 귀속 월세세액공제는 연 1,000만 원 한도에 15~17%입니다. 12월 31일 현재 무주택 세대주 요건과 소득 구간별 실제 환급액, 2027년 한도 1,400만 원 개정안을 계산했습니다.",
+    },
+    "yearend-rent-tax-credit-20261209": {
+        "meta_title": "월세세액공제 187만 원 + 연금 198만 원, 12월 31일 전 385만 원 챙기는 법",
+        "meta_desc": "월세 85만 원이면 월세세액공제 187만 원, 연금저축·IRP·ISA를 채우면 198만 원이 더해집니다. 12월 31일까지 챙겨야 하는 세액공제와 필요한 서류 3장을 정리했습니다.",
+    },
+    "cheongyak-savings-deduction-20261218": {
+        "meta_title": "청약통장 소득공제 120만 원, 무주택확인서 없으면 0원",
+        "meta_desc": "청약통장에 300만 원을 넣으면 120만 원 소득공제, 실제 절세액은 16.5% 구간에서 19만 8,000원입니다. 무주택확인서 제출 기한(2027년 2월 28일)과 5년 내 해지 추징까지 계산했습니다.",
+    },
+    "gohyang-donation-card-25-20261211": {
+        "meta_title": "고향사랑기부 10만 원 세액공제·답례품과 카드 25% 문턱 계산",
+        "meta_desc": "고향사랑기부 10만 원은 세액공제로 최대 약 10만 원, 답례품은 별도로 최대 3만 원 상당입니다. 신용카드 소득공제 25% 문턱과 체크카드 전환 계산을 정리했습니다.",
+    },
+    "four-insurance-2027-paycheck-20261216": {
+        "meta_title": "2027년 4대보험: 월급 300만 원이면 8,319원 더 빠집니다",
+        "meta_desc": "2027년 1월 국민연금 요율 10%, 장기요양보험료율 0.9994%로 근로자 부담은 월 8,319원 늘어납니다. 건강보험료율 동결과 미확정 고용보험 2.0%까지 급여명세서 3줄로 정리했습니다.",
+    },
+    "us-stock-tax-deadline-20261217": {
+        "meta_title": "미국주식 양도세 12월 29일 마감, 12월 30일 밤 팔면 2027년 세금",
+        "meta_desc": "2026년 미국주식 양도세 마지막 매도일은 현지 12월 29일입니다. 국내 결제일 T+2 기준, 기본공제 250만 원과 22% 세율, 손실 통산과 증권사별 마감 시각을 계산했습니다.",
+    },
+    "us-stock-tax-dec30-2026": {
+        "meta_title": "미국주식 양도소득세 기본 계산: 250만 원 공제·손익통산·T+2 결제",
+        "meta_desc": "미국주식 양도소득세 기본 개념과 250만 원 공제, 22% 세율, 손익통산 계산을 정리한 12월 3일 발행 기본편입니다. 2026년 12월 마감 일정과 증권사별 마감 시각은 최신판에서 확인하세요.",
+    },
+    "ria-2026-12-31": {
+        "meta_title": "RIA 2026년 12월 31일 종료, 해외주식 양도세 50% 공제 계산",
+        "meta_desc": "국내시장복귀계좌(RIA)는 2026년 12월 31일 종료됩니다. 5,000만 원 한도 50% 공제와 2025년 12월 23일 이전 매수분 요건, 결제일 기준과 RIA 밖 재매수 시 공제율 축소를 계산했습니다.",
+    },
+    "capital-gains-tax-2027-residence-20261219": {
+        "meta_title": "2027년 양도세 개정: 거주 10년 기본공제 2,500만 원, 2028년 장특공제",
+        "meta_desc": "2027년 양도세는 기본공제 2,500만 원과 다주택 중과 완화부터 바뀌고, 장기거주 소득공제 개편은 2028년 양도분부터입니다. 취득 8억·양도 20억 예시로 2026~2029년 세금을 계산했습니다.",
+    },
+    "jongbuse-2026-14eok-20261212": {
+        "meta_title": "종부세 12월 15일 납부 마감, 공시가 26억과 2027년 14억 공제",
+        "meta_desc": "2026년 종부세 납부·분납 신청은 12월 15일까지입니다. 공시가 26억 원과 2027년 실거주 1주택 14억 원 공제, 공정시장가액비율 70%를 가정해 과세표준을 비교했습니다.",
+    },
+    "jeonse-loan-2027-one-house-20261214": {
+        "meta_title": "1주택자 전세대출 2027년 제한, 만기 2월이면 12월 16일 마감",
+        "meta_desc": "2027년 1월 1일부터 수도권·규제지역 아파트를 세 주고 실거주한 적 없는 1주택자의 전세대출 보증이 제한됩니다. 묵시적 갱신 만기 2027년 2월이면 마감은 12월 16일, 예외 다섯 가지를 정리했습니다.",
+    },
+    "seoul-life-first-home-loan-20261208": {
+        "meta_title": "생애최초 서울 아파트 대출 한도 3억 5,932만 원, 연봉 8,000만 계산",
+        "meta_desc": "서울 집합건물 매매의 48.2%가 생애최초 매수입니다. 노원구 65.5%, 주담대 금리 5.116% 기준으로 연봉 8,000만 원의 DSR 한도 3억 5,932만 원과 6억 아파트 필요 현금을 계산했습니다.",
+    },
+    "seoul-jupjup-prugio-moa-20261210": {
+        "meta_title": "서울 줍줍 1세대 vs 18세대: 서울대벤처타운역 푸르지오·천왕역 모아엘가 잔금 계산",
+        "meta_desc": "서울대벤처타운역 푸르지오 1세대와 천왕역 모아엘가 트레뷰 18세대를 비교했습니다. 계약금 1억 뒤 잔금 8억 4,416만 원, LTV 40% 기준 필요 현금과 당첨 시 잃는 것을 계산했습니다.",
+    },
+    "cheongnyangni-jupjup-20261204": {
+        "meta_title": "청량리 줍줍 44,669대 1: 계약금 8,414만 원과 30일 뒤 잔금 7억 5,724만 원",
+        "meta_desc": "청량리 롯데캐슬 하이루체 무순위청약에 44,669명이 몰렸습니다. 계약금 8,414만 원과 30일 뒤 잔금 7억 5,724만 원, LTV 40% 기준 필요 현금 5억 2,153만 원을 계산했습니다.",
+    },
+}
+
+# 본문 문맥 내부링크: 글마다 같은 클러스터의 관련 글 2~3개 (앵커 12~25자 + 한 줄 이유)
+CONTEXT_LINKS = {
+    # 허브 A: MONEY·LIFE 연말정산·절세
+    "year-end-tax-2026": [
+        ("pension-irp-isa-20261206", "연금저축·IRP·ISA 198만 원 구조", "계좌별 세액공제 한도와 ISA 만기 전환 계산"),
+        ("us-stock-tax-deadline-20261217", "미국주식 양도세 12월 29일 마감", "12월 29일 전 손익통산과 결제일 기준"),
+        ("cheongyak-savings-deduction-20261218", "청약통장 소득공제 120만 원의 실제 값", "청약통장 40% 소득공제와 무주택확인서"),
+    ],
+    "pension-irp-isa-20261206": [
+        ("yearend-credit-limit-20261213", "연금저축 900만 원, 148만 원이 아닌 이유", "결정세액에 따라 달라지는 실제 환급액"),
+        ("cheongyak-savings-deduction-20261218", "청약통장 소득공제 120만 원 공제", "연 300만 원 한도와 무주택확인서 제출"),
+        ("yearend-preview-2026-d3-20261215", "연말정산 미리보기 18일 종료와 IRP 입금", "12월 18일 종료일과 금융사별 납입 마감"),
+    ],
+    "yearend-credit-limit-20261213": [
+        ("yearend-preview-2026-d3-20261215", "연말정산 미리보기 12월 18일 종료", "남은 세금과 IRP 입금 마감 시각"),
+        ("cheongyak-savings-deduction-20261218", "청약통장 소득공제 120만 원 공제", "소득공제와 세액공제의 차이"),
+        ("wolse-tax-credit-20261205", "월세세액공제 187만 원과 12월 31일 기준", "월세 1,000만 원 한도와 무주택 세대주 요건"),
+    ],
+    "yearend-preview-2026-d3-20261215": [
+        ("cheongyak-savings-deduction-20261218", "청약통장 소득공제 120만 원 공제", "12월 31일 입금 기준과 무주택확인서"),
+        ("us-stock-tax-deadline-20261217", "미국주식 양도세 12월 29일 마감", "연말 결제일과 해외주식 손익통산"),
+        ("year-end-tax-2026", "2026 연말정산 총정리 (절세 허브)", "연말정산 절세 4계명과 최신 글 모음"),
+    ],
+    "wolse-tax-credit-20261205": [
+        ("yearend-rent-tax-credit-20261209", "월세 187만 원과 연금 198만 원 385만 원", "월세세액공제와 연금 세액공제 합산"),
+        ("cheongyak-savings-deduction-20261218", "청약통장 소득공제 120만 원 공제", "무주택 세대주가 챙기는 또 다른 소득공제"),
+        ("yearend-preview-2026-d3-20261215", "연말정산 미리보기 12월 18일 종료", "12월 31일 전에 남은 절세 순서"),
+    ],
+    "yearend-rent-tax-credit-20261209": [
+        ("pension-irp-isa-20261206", "연금저축·IRP·ISA 198만 원 구조", "연금계좌 세액공제 900만 원 한도"),
+        ("cheongyak-savings-deduction-20261218", "청약통장 소득공제 120만 원의 실제 값", "연 300만 원 한도와 해지 추징 조건"),
+        ("wolse-tax-credit-20261205", "월세세액공제 187만 원과 12월 31일 기준", "월세세액공제 조건과 2027년 한도"),
+    ],
+    "cheongyak-savings-deduction-20261218": [
+        ("yearend-preview-2026-d3-20261215", "연말정산 미리보기 12월 18일 종료", "12월 31일 입금과 연말정산 일정"),
+        ("seoul-life-first-home-loan-20261208", "생애최초 서울 아파트 대출 한도 3억 5,932만", "청약통장 10년과 서울 내 집 마련 계산"),
+        ("yearend-credit-limit-20261213", "연금저축 900만 원 세액공제의 실제 값", "소득공제와 세액공제 구간별 절세액"),
+    ],
+    "gohyang-donation-card-25-20261211": [
+        ("yearend-preview-2026-d3-20261215", "연말정산 미리보기 12월 18일 종료", "12월 31일 기준 공제 요건과 남은 순서"),
+        ("pension-irp-isa-20261206", "연금저축·IRP·ISA 198만 원 구조", "세액공제와 소득공제를 함께 보는 법"),
+        ("four-insurance-2027-paycheck-20261216", "2027년 4대보험 1월 급여 8,319원", "연말정산 뒤 1월 급여에서 달라지는 것"),
+    ],
+    "four-insurance-2027-paycheck-20261216": [
+        ("yearend-preview-2026-d3-20261215", "연말정산 미리보기 12월 18일 종료", "12월 31일까지 남은 절세 순서"),
+        ("pension-irp-isa-20261206", "연금저축·IRP·ISA 198만 원 구조", "연금보험료와 세액공제 한도 정리"),
+        ("yearend-credit-limit-20261213", "연금저축 900만 원, 148만 원이 아닌 이유", "결정세액과 세액공제의 실제 환급액"),
+    ],
+    "ria-2026-12-31": [
+        ("us-stock-tax-deadline-20261217", "미국주식 양도세 12월 29일 마감", "12월 29일 매도와 250만 원 공제"),
+        ("pension-irp-isa-20261206", "연금저축·IRP·ISA 198만 원 구조", "연말 계좌 정리와 연금계좌 세액공제"),
+        ("yearend-credit-limit-20261213", "연금저축 900만 원 세액공제의 실제 값", "결정세액 기준 실제 환급액 계산"),
+    ],
+    "us-stock-tax-deadline-20261217": [
+        ("pension-irp-isa-20261206", "연금저축·IRP·ISA 198만 원 구조", "연말 세액공제 12월 31일 마감"),
+        ("capital-gains-tax-2027-residence-20261219", "2027년 양도세 8,135만 원 계산 예시", "주택과 해외주식을 함께 보는 양도세"),
+        ("cheongyak-savings-deduction-20261218", "청약통장 소득공제 120만 원의 실제 값", "연말정산 소득공제와 무주택확인서"),
+    ],
+    "year-end-preview-2026": [
+        ("yearend-preview-2026-d3-20261215", "연말정산 미리보기 최신 일정과 IRP 입금 마감", "12월 15일 기준 최신 일정과 마감 시각"),
+        ("year-end-tax-2026", "2026 연말정산 총정리 (절세 허브)", "절세 4계명과 최신 글 모음"),
+        ("pension-irp-isa-20261206", "연금저축·IRP·ISA 198만 원 구조", "연금계좌 세액공제 한도와 납입 순서"),
+    ],
+    "us-stock-tax-dec30-2026": [
+        ("us-stock-tax-deadline-20261217", "미국주식 양도세 12월 29일 마감 최신판", "12월 17일 정정한 마감일과 증권사 공지"),
+        ("ria-2026-12-31", "RIA 12월 31일 종료와 50% 공제", "결제일 기준과 재매수 공제율 축소"),
+        ("year-end-tax-2026", "2026 연말정산 총정리 (절세 허브)", "연말정산 절세 4계명과 최신 글 모음"),
+    ],
+    # 허브 B: REAL ESTATE 부동산 세금·대출
+    "capital-gains-tax-2027-residence-20261219": [
+        ("seoul-life-first-home-loan-20261208", "생애최초 서울 아파트 대출 한도 3억 5,932만", "서울 내 집 마련과 DSR 한도 계산"),
+        ("cheongyak-savings-deduction-20261218", "청약통장 소득공제 120만 원 공제", "무주택확인서와 연말정산 소득공제"),
+        ("seoul-jupjup-prugio-moa-20261210", "서울 줍줍 1세대와 18세대 잔금 계산", "무순위청약 잔금과 필요 현금"),
+    ],
+    "jongbuse-2026-14eok-20261212": [
+        ("capital-gains-tax-2027-residence-20261219", "2027년 양도세 개정과 8,135만 원 계산", "기본공제 2,500만 원과 장기거주 소득공제"),
+        ("jeonse-loan-2027-one-house-20261214", "1주택자 전세대출 2027년 보증비율 70%", "비거주 1주택자 전세대출 제한과 마감"),
+        ("seoul-jupjup-prugio-moa-20261210", "서울 줍줍 1세대와 18세대 잔금 계산", "서울 무순위청약 필요 현금 비교"),
+    ],
+    "jeonse-loan-2027-one-house-20261214": [
+        ("capital-gains-tax-2027-residence-20261219", "2027년 양도세 개정과 기본공제 2,500만 원", "1주택자 양도세 개정과 계산 예시"),
+        ("cheongyak-savings-deduction-20261218", "청약통장 소득공제 120만 원 공제", "주택청약 소득공제와 무주택확인서"),
+        ("seoul-jupjup-prugio-moa-20261210", "서울 줍줍 잔금 8억 4,416만 원 계산", "서울 무순위청약 필요 현금과 대출"),
+    ],
+    "seoul-life-first-home-loan-20261208": [
+        ("cheongyak-savings-deduction-20261218", "청약통장 소득공제 120만 원 공제", "청약통장 10년과 연말정산 소득공제"),
+        ("seoul-jupjup-prugio-moa-20261210", "서울 줍줍 1세대와 18세대 잔금 계산", "서울 무순위청약 잔금과 필요 현금"),
+        ("jeonse-loan-2027-one-house-20261214", "1주택자 전세대출 2027년 보증비율 70%", "1주택자 전세대출 제한과 마감일"),
+    ],
+    "seoul-jupjup-prugio-moa-20261210": [
+        ("cheongnyangni-jupjup-20261204", "청량리 줍줍 44,669대 1과 잔금 계산", "청량리 줍줍 계약금과 잔금 계산"),
+        ("seoul-life-first-home-loan-20261208", "생애최초 서울 아파트 대출 한도 3억 5,932만", "서울 아파트 매수와 DSR 한도"),
+        ("capital-gains-tax-2027-residence-20261219", "2027년 양도세 개정과 양도세 계산 예시", "당첨 뒤 나중에 팔 때 양도세"),
+    ],
+    "cheongnyangni-jupjup-20261204": [
+        ("seoul-jupjup-prugio-moa-20261210", "서울 줍줍 1세대와 18세대 잔금 계산", "서울대벤처타운역·천왕역 줍줍 비교"),
+        ("cheongyak-savings-deduction-20261218", "청약통장 소득공제 120만 원 공제", "청약통장 유지·해지 판단과 소득공제"),
+        ("seoul-life-first-home-loan-20261208", "생애최초 서울 아파트 대출 한도 3억 5,932만", "서울 생애최초 매수와 필요 현금"),
+    ],
+    # 허브 C: 반도체·AI·미국주식 (analyst + ai-semicon)
+    "asml-euv-monopoly-20261219": [
+        ("tsmc-tsm-foundry-74-20261216", "TSMC 점유율 74%와 주가 35% 하락", "파운드리 대장의 설비투자와 마진"),
+        ("nvidia-q3-fy27-earnings-quality-20261218", "엔비디아 순이익 1,833억 달러의 이익의 질", "AI 가속기 수요와 255억 달러 평가이익"),
+        ("samsung-electronics-modexus-20261210", "삼성전자 107조 영업이익과 19조 냉각 인수", "메모리·파운드리 경쟁 구도"),
+    ],
+    "nvidia-q3-fy27-earnings-quality-20261218": [
+        ("tsmc-tsm-foundry-74-20261216", "TSMC 74% 점유율과 2나노 설비투자", "CoWoS·HBM4 공급망 병목"),
+        ("oracle-orcl-q2fy27-fcf-20261215", "오라클 매출 38%와 244억 달러 적자", "AI 데이터센터 설비투자와 현금흐름"),
+        ("nvidia-10q-delay-20261206", "엔비디아 10-Q 지연과 매출채권 107조", "매출채권·재고·보증 구조 점검"),
+    ],
+    "tsmc-tsm-foundry-74-20261216": [
+        ("asml-euv-monopoly-20261219", "ASML 매출 36%와 주가 -28%의 이유", "노광장비·EUV 공급망과 계약부채"),
+        ("nvidia-q3-fy27-earnings-quality-20261218", "엔비디아 1,833억 달러 중 255억 달러", "AI 가속기 수요와 이익의 질"),
+        ("oracle-orcl-q2fy27-fcf-20261215", "오라클 244억 달러 적자와 설비투자", "AI 인프라 설비투자 조달 구조"),
+    ],
+    "oracle-orcl-q2fy27-fcf-20261215": [
+        ("oracle-orcl-q2fy27-preview-20261213", "오라클 14일 밤, 잔고보다 빚 1,691억 달러", "실적 발표 전 5년 CDS 406bp와 빚"),
+        ("oracle-orcl-lease-288b-20261206", "오라클 6,640억 잔고와 380조 원 리스", "장부 밖 리스와 수주잔고의 반대편"),
+        ("coreweave-crwv-40-20261212", "코어위브 매출 13조와 빚 88조", "AI 데이터센터 현금흐름과 조달"),
+    ],
+    "micron-mu-q1fy27-price-driven-20261214": [
+        ("nvidia-q3-fy27-earnings-quality-20261218", "엔비디아 이익의 질 255억 달러", "HBM4 수요와 AI 가속기 이익"),
+        ("samsung-electronics-modexus-20261210", "삼성전자 107조와 메모리 슈퍼사이클", "메모리 3사 실적과 가격 사이클"),
+        ("ai-margin-memory-20261203", "AI 마진 엔비디아 71% vs 메모리 87%", "AI 이익이 메모리로 옮겨가는 구조"),
+    ],
+    "oracle-orcl-q2fy27-preview-20261213": [
+        ("oracle-orcl-q2fy27-fcf-20261215", "오라클 2분기 실적과 244억 달러 적자", "실적 발표 결과와 잉여현금흐름"),
+        ("nvidia-q3-fy27-earnings-quality-20261218", "엔비디아 1,833억 달러 이익의 질", "AI 인프라 고객의 투자 여력"),
+        ("tsmc-tsm-foundry-74-20261216", "TSMC 74% 점유율과 설비투자", "AI 칩 생산능력과 감가상각"),
+    ],
+    "coreweave-crwv-40-20261212": [
+        ("oracle-orcl-q2fy27-fcf-20261215", "오라클 244억 달러 적자와 1,100억 달러", "AI 인프라 조달 구조 비교"),
+        ("nvidia-q3-fy27-earnings-quality-20261218", "엔비디아 255억 달러 평가이익", "AI 크레딧과 공급망 보증 구조"),
+        ("ai-margin-memory-20261203", "AI 이익이 반도체 안에서 옮겨간 자리", "AI 밸류체인 마진 이동"),
+    ],
+    "sk-hynix-000660-buyback-20261211": [
+        ("tsmc-tsm-foundry-74-20261216", "TSMC 74%와 주가 35% 하락", "AI 반도체 대장의 밸류에이션 비교"),
+        ("micron-mu-q1fy27-price-driven-20261214", "마이크론 매출 3배와 비트 25%", "메모리 가격 사이클과 실적 비교"),
+        ("us-stock-tax-deadline-20261217", "미국주식 양도세 12월 29일 마감", "보유 주식 연말 손익통산 점검"),
+    ],
+    "samsung-electronics-modexus-20261210": [
+        ("sk-hynix-000660-buyback-20261211", "SK하이닉스 83조와 자사주 20조 소진", "메모리 영업이익률과 수급 비교"),
+        ("tsmc-tsm-foundry-74-20261216", "TSMC 74% 점유율과 2나노 설비투자", "파운드리 경쟁과 설비투자"),
+        ("us-stock-tax-deadline-20261217", "미국주식 양도세 12월 29일 마감", "보유 주식 연말 손익통산 점검"),
+    ],
+    "hanmi-semicon-20261209": [
+        ("sk-hynix-000660-buyback-20261211", "SK하이닉스 HBM4와 자사주 20조", "HBM4 고객과 TC본더 수요"),
+        ("samsung-electronics-modexus-20261210", "삼성전자 107조 영업이익과 HBM4", "메모리 3사 HBM 투자 구조"),
+        ("nvidia-q3-fy27-earnings-quality-20261218", "엔비디아 베라루빈과 HBM4 576개", "AI 가속기 HBM 탑재량"),
+    ],
+    "tesla-tsla-fcf-20261208": [
+        ("nvidia-q3-fy27-earnings-quality-20261218", "엔비디아 3분기 이익의 질", "AI·테크 기업의 자본지출과 평가이익"),
+        ("broadcom-avgo-20261205", "브로드컴 AI 매출 4배와 총이익률 73%", "AI 매출 성장과 마진 구조"),
+        ("ai-margin-memory-20261203", "AI 마진 엔비디아 71% vs 메모리 87%", "AI 밸류체인 마진 이동"),
+    ],
+    "micron-mu-2028-contract-20261207": [
+        ("micron-mu-q1fy27-price-driven-20261214", "마이크론 매출 3배와 비트 25%", "가격이 만든 실적과 다음 사이클"),
+        ("hanmi-semicon-20261209", "한미반도체 TC본더와 HBM", "HBM 장비 공급망과 현금흐름"),
+        ("ai-margin-memory-20261203", "AI 마진 엔비디아 71% vs 메모리 87%", "AI 이익이 메모리로 옮겨가는 구조"),
+    ],
+    "oracle-orcl-lease-288b-20261206": [
+        ("oracle-orcl-q2fy27-preview-20261213", "오라클 1,691억 달러 빚과 CDS 406bp", "실적 발표 전 조달 구조와 신용위험"),
+        ("oracle-orcl-q2fy27-fcf-20261215", "오라클 244억 달러 적자와 설비투자", "실적 발표 뒤 잉여현금흐름"),
+        ("coreweave-crwv-40-20261212", "코어위브 매출 13조와 빚 88조", "AI 데이터센터 현금흐름 비교"),
+    ],
+    "broadcom-avgo-20261205": [
+        ("nvidia-q3-fy27-earnings-quality-20261218", "엔비디아 1,833억 달러 이익의 질", "AI 가속기 경쟁과 이익의 질"),
+        ("tsmc-tsm-foundry-74-20261216", "TSMC 74%와 CoWoS 병목", "커스텀 ASIC 생산과 파운드리"),
+        ("ai-margin-memory-20261203", "AI 마진 엔비디아 71% vs 메모리 87%", "AI 반도체 밸류체인 마진 구조"),
+    ],
+    "semco-009150-3q26": [
+        ("samsung-electronics-modexus-20261210", "삼성전자 107조 영업이익과 메모리", "삼성그룹 반도체·부품 실적 비교"),
+        ("nvidia-q3-fy27-earnings-quality-20261218", "엔비디아 베라루빈과 HBM4", "AI 서버 부품 수요와 HBM4"),
+        ("tsmc-tsm-foundry-74-20261216", "TSMC 74%와 2나노 설비투자", "AI 칩 생산능력과 감가상각"),
+    ],
+    "hdelectric-267260-3q26": [
+        ("samsung-electronics-modexus-20261210", "삼성전자 19조 냉각 인수와 데이터센터", "AI 데이터센터 냉각·전력 수요"),
+        ("semco-009150-3q26", "삼성전기 이익 1조와 남은 현금 2,435억", "AI 서버 부품과 잉여현금흐름"),
+        ("coreweave-crwv-40-20261212", "코어위브 매출 13조와 AI 데이터센터", "AI 데이터센터 증설과 설비투자"),
+    ],
+    "apple-micron-8-5b-hbm-20261217": [
+        ("micron-mu-q1fy27-price-driven-20261214", "마이크론 매출 3배와 비트 25%", "마이크론 실적 발표와 메모리 가격"),
+        ("nvidia-q3-fy27-earnings-quality-20261218", "엔비디아 1,833억 달러 이익의 질", "메모리 수요와 AI 가속기"),
+        ("samsung-electronics-modexus-20261210", "삼성전자 107조와 HBM4", "메모리 3사 HBM4 경쟁"),
+    ],
+    "nvidia-10q-delay-20261206": [
+        ("nvidia-q3-fy27-earnings-quality-20261218", "엔비디아 3분기 이익의 질 255억 달러", "10-Q 제출 뒤 확인된 실적과 평가이익"),
+        ("oracle-orcl-lease-288b-20261206", "오라클 6,640억 잔고와 380조 원 리스", "AI 크레딧과 데이터센터 조달"),
+        ("coreweave-crwv-40-20261212", "코어위브 매출 13조와 빚 88조", "AI 인프라 현금흐름과 부채"),
+    ],
+    "ai-margin-memory-20261203": [
+        ("nvidia-q3-fy27-earnings-quality-20261218", "엔비디아 3분기 이익의 질", "AI 이익이 어디로 옮겨가는지"),
+        ("micron-mu-q1fy27-price-driven-20261214", "마이크론 매출 3배와 비트 25%", "메모리 마진과 가격 사이클"),
+        ("broadcom-avgo-20261205", "브로드컴 AI 매출 4배와 총이익률 73%", "AI 매출과 원가 구조"),
+    ],
+    # GLOBAL MACRO
+    "us-treasury-5pct-semiconductor": [
+        ("ai-margin-memory-20261203", "AI 마진 엔비디아 71% vs 메모리 87%", "금리와 AI 반도체 이익 구조"),
+        ("kospi-crash-nfp-20261204", "코스피 -5.01%와 외국인 수급", "금리·고용보고서와 국내 수급"),
+        ("bitcoin-quantum-panic-20261205", "비트코인 -17%와 12월 FOMC", "위험자산과 금리 인상 확률"),
+    ],
+    "kospi-crash-nfp-20261204": [
+        ("us-treasury-5pct-semiconductor", "미 국채 5%와 반도체 반등의 연결고리", "텀 프리미엄과 반도체 지수"),
+        ("bitcoin-quantum-panic-20261205", "비트코인 -17%와 12월 FOMC", "위험자산 수급과 금리 인상 확률"),
+        ("ai-margin-memory-20261203", "AI 마진 엔비디아 71% vs 메모리 87%", "AI 반도체 실적과 수급"),
+    ],
+    "bitcoin-quantum-panic-20261205": [
+        ("us-treasury-5pct-semiconductor", "미 국채 5%와 반도체 반등의 연결고리", "금리와 위험자산의 연결"),
+        ("us-stock-tax-deadline-20261217", "미국주식 양도세 12월 29일 마감", "미국 위험자산과 연말 절세"),
+        ("nvidia-10q-delay-20261206", "엔비디아 10-Q 지연과 AI 크레딧", "AI 크레딧과 시장 위험 선호"),
+    ],
+    "notice-2026": [
+        ("capital-gains-tax-2027-residence-20261219", "2027년 양도세 개정과 양도세 계산 예시", "REAL ESTATE 대표 글"),
+        ("cheongyak-savings-deduction-20261218", "청약통장 소득공제 120만 원 공제", "MONEY·LIFE 최신 절세 글"),
+        ("tsmc-tsm-foundry-74-20261216", "TSMC 74%와 주가 35% 하락", "애널리스트 종목분석 최신 글"),
+    ],
+}
+
+# related 카드 보강/교체 (구버전 중복 글 제외, 카드 3개 고정)
+RELATED_OVERRIDES = {
+    "us-stock-tax-deadline-20261217": [
+        ("ria-2026-12-31", "RIA 50% 공제와 재매수 순서"),
+        ("pension-irp-isa-20261206", "연금계좌 12월 31일 마감과 세액공제 구조"),
+        ("yearend-credit-limit-20261213", "연금저축 900만 원, 결정세액과 공제 한도"),
+    ],
+    "gohyang-donation-card-25-20261211": [
+        ("yearend-rent-tax-credit-20261209", "월세 187만 원에 연금 198만 원, 12월 31일까지 385만 원"),
+        ("yearend-preview-2026-d3-20261215", "연말정산 미리보기 12월 18일 종료와 IRP 입금"),
+        ("pension-irp-isa-20261206", "연금저축 900만 원과 ISA 3,000만 원, 198만 원의 구조"),
+    ],
+    "pension-irp-isa-20261206": [
+        ("wolse-tax-credit-20261205", "12월 31일이 기준인 월세 세액공제 187만 원"),
+        ("yearend-credit-limit-20261213", "연금저축 900만 원, 148만 원이 아닌 이유"),
+        ("yearend-preview-2026-d3-20261215", "연말정산 미리보기 12월 18일 종료와 IRP 입금"),
+    ],
+    "wolse-tax-credit-20261205": [
+        ("yearend-rent-tax-credit-20261209", "월세 187만 원에 연금 198만 원, 12월 31일까지 385만 원"),
+        ("cheongyak-savings-deduction-20261218", "청약통장 120만 원 공제의 실제 값"),
+        ("yearend-preview-2026-d3-20261215", "연말정산 미리보기 12월 18일 종료와 IRP 입금"),
+    ],
+    "cheongnyangni-jupjup-20261204": [
+        ("seoul-jupjup-prugio-moa-20261210", "서울 줍줍 1세대 vs 18세대 잔금 계산"),
+        ("seoul-life-first-home-loan-20261208", "서울 생애최초 대출 한도 3억 5,932만"),
+        ("cheongyak-savings-deduction-20261218", "청약통장 120만 원 공제의 실제 값"),
+    ],
+    "ria-2026-12-31": [
+        ("us-stock-tax-deadline-20261217", "미국주식 양도세 12월 29일 마감"),
+        ("pension-irp-isa-20261206", "연금저축 900만 원과 ISA 3,000만 원, 198만 원의 구조"),
+        ("yearend-credit-limit-20261213", "연금저축 900만 원, 148만 원이 아닌 이유"),
+    ],
+    "yearend-preview-2026-d3-20261215": [
+        ("yearend-credit-limit-20261213", "연금저축 900만 원, 결정세액과 실제 환급"),
+        ("cheongyak-savings-deduction-20261218", "청약통장 120만 원 공제의 실제 값"),
+        ("us-stock-tax-deadline-20261217", "미국주식 양도세 12월 29일 마감"),
+    ],
+    "yearend-credit-limit-20261213": [
+        ("pension-irp-isa-20261206", "연금저축 900만 원과 ISA 3,000만 원, 198만 원의 구조"),
+        ("cheongyak-savings-deduction-20261218", "청약통장 120만 원 공제의 실제 값"),
+        ("yearend-preview-2026-d3-20261215", "연말정산 미리보기 12월 18일 종료와 IRP 입금"),
+    ],
+    "jongbuse-2026-14eok-20261212": [
+        ("capital-gains-tax-2027-residence-20261219", "2027년 양도세 개정과 계산 예시"),
+        ("seoul-life-first-home-loan-20261208", "서울 생애최초 대출 한도 3억 5,932만"),
+        ("jeonse-loan-2027-one-house-20261214", "1주택자 전세대출 2027년 제한"),
+    ],
+    "jeonse-loan-2027-one-house-20261214": [
+        ("capital-gains-tax-2027-residence-20261219", "2027년 양도세 개정과 계산 예시"),
+        ("seoul-life-first-home-loan-20261208", "서울 생애최초 대출 한도 3억 5,932만"),
+        ("cheongyak-savings-deduction-20261218", "청약통장 120만 원 공제의 실제 값"),
+    ],
+    "seoul-life-first-home-loan-20261208": [
+        ("capital-gains-tax-2027-residence-20261219", "2027년 양도세 개정과 계산 예시"),
+        ("cheongnyangni-jupjup-20261204", "청량리 줍줍 계약금 8,414만과 잔금 7억 5,724만"),
+        ("jeonse-loan-2027-one-house-20261214", "1주택자 전세대출 2027년 제한"),
+    ],
+    "seoul-jupjup-prugio-moa-20261210": [
+        ("capital-gains-tax-2027-residence-20261219", "2027년 양도세 개정과 계산 예시"),
+        ("seoul-life-first-home-loan-20261208", "서울 생애최초 대출 한도 3억 5,932만"),
+        ("cheongnyangni-jupjup-20261204", "청량리 줍줍 계약금 8,414만과 잔금 7억 5,724만"),
+    ],
+    "yearend-rent-tax-credit-20261209": [
+        ("wolse-tax-credit-20261205", "월세 1,200만 원 내도 환급은 187만 원"),
+        ("pension-irp-isa-20261206", "연금저축 900만 + ISA 300만, 198만 원의 구조"),
+        ("cheongyak-savings-deduction-20261218", "청약통장 120만 원 공제의 실제 값"),
+    ],
+    "year-end-tax-2026": [
+        ("yearend-credit-limit-20261213", "연금저축 900만 원, 148만 원이 아닌 이유"),
+        ("yearend-preview-2026-d3-20261215", "연말정산 미리보기 12월 18일 종료와 IRP 입금"),
+        ("us-stock-tax-deadline-20261217", "미국주식 양도세 12월 29일 마감"),
+    ],
+    "year-end-preview-2026": [
+        ("yearend-preview-2026-d3-20261215", "연말정산 미리보기 12월 18일 종료와 IRP 입금"),
+        ("year-end-tax-2026", "2026 연말정산 총정리 (절세 허브)"),
+        ("pension-irp-isa-20261206", "연금저축 900만 원과 ISA 3,000만 원, 198만 원의 구조"),
+    ],
+    "us-stock-tax-dec30-2026": [
+        ("us-stock-tax-deadline-20261217", "미국주식 양도세 12월 29일 마감 최신판"),
+        ("ria-2026-12-31", "RIA 50% 공제와 결제일 함정"),
+        ("year-end-tax-2026", "2026 연말정산 총정리 (절세 허브)"),
+    ],
+    "apple-micron-8-5b-hbm-20261217": [
+        ("micron-mu-q1fy27-price-driven-20261214", "마이크론 매출 3배와 비트 25%"),
+        ("nvidia-q3-fy27-earnings-quality-20261218", "엔비디아 1,833억 달러 중 255억 달러"),
+        ("hanmi-semicon-20261209", "한미반도체 908억과 335억"),
+    ],
+    "broadcom-avgo-20261205": [
+        ("nvidia-q3-fy27-earnings-quality-20261218", "엔비디아 1,833억 달러 중 255억 달러"),
+        ("tsmc-tsm-foundry-74-20261216", "TSMC 74%와 -35%: 세 장의 계산서"),
+        ("ai-margin-memory-20261203", "AI 이익이 반도체 안에서 옮겨간 자리"),
+    ],
+}
+
+# 카테고리 허브 페이지 상단 "이 순서로 읽으면 됩니다" 모듈
+CAT_READING_PATHS = {
+    "money-life": {
+        "title": "세금·연말정산, 이 순서로 읽으면 됩니다",
+        "lead": "대표 허브 글에서 시작해 연금계좌, 월세, 청약통장, 해외주식 양도세까지 이어지는 순서입니다.",
+        "items": [
+            ("year-end-tax-2026", "2026 연말정산 총정리 (대표 허브)"),
+            ("pension-irp-isa-20261206", "연금저축·IRP·ISA 198만 원 구조"),
+            ("yearend-credit-limit-20261213", "연금저축 900만 원, 148만 원이 아닌 이유"),
+            ("yearend-preview-2026-d3-20261215", "연말정산 미리보기 12월 18일 종료"),
+            ("us-stock-tax-deadline-20261217", "미국주식 양도세 12월 29일 마감"),
+        ],
+    },
+    "real-estate": {
+        "title": "부동산 세금·대출, 이 순서로 읽으면 됩니다",
+        "lead": "2027년 양도세 개정에서 시작해 종부세, 전세대출, 생애최초 대출, 서울 줍줍으로 이어집니다.",
+        "items": [
+            ("capital-gains-tax-2027-residence-20261219", "2027년 양도세 개정 (대표 허브)"),
+            ("jongbuse-2026-14eok-20261212", "종부세 12월 15일 마감과 공시가 26억"),
+            ("jeonse-loan-2027-one-house-20261214", "1주택자 전세대출 2027년 제한"),
+            ("seoul-life-first-home-loan-20261208", "생애최초 서울 아파트 대출 한도"),
+            ("seoul-jupjup-prugio-moa-20261210", "서울 줍줍 1세대 vs 18세대"),
+        ],
+    },
+    "global-macro": {
+        "title": "금리·수급, 이 순서로 읽으면 됩니다",
+        "lead": "금리와 반도체의 연결에서 시작해 국내 수급, 해외주식 절세, 비트코인까지 이어집니다.",
+        "items": [
+            ("us-treasury-5pct-semiconductor", "미 국채 5%와 반도체 반등의 연결고리"),
+            ("kospi-crash-nfp-20261204", "코스피 -5.01%와 외국인 수급"),
+            ("us-stock-tax-deadline-20261217", "미국주식 양도세 12월 29일 마감"),
+            ("ria-2026-12-31", "RIA 12월 31일 종료와 50% 공제"),
+            ("bitcoin-quantum-panic-20261205", "비트코인 -17%와 12월 FOMC"),
+        ],
+    },
+    "ai-semicon": {
+        "title": "AI 반도체 공급망, 이 순서로 읽으면 됩니다",
+        "lead": "AI 이익의 이동에서 시작해 엔비디아 10-Q, 애플-마이크론 계약까지 이어집니다.",
+        "items": [
+            ("ai-margin-memory-20261203", "AI 마진 엔비디아 71% vs 메모리 87%"),
+            ("nvidia-10q-delay-20261206", "엔비디아 10-Q 지연과 12월 9일 마감"),
+            ("apple-micron-8-5b-hbm-20261217", "애플 11조 5,000억과 빠진 HBM"),
+        ],
+    },
+    "analyst": {
+        "title": "종목분석, 이 순서로 읽으면 됩니다",
+        "lead": "AI 반도체 대장주에서 시작해 파운드리, 메모리, 전력기기까지 이어집니다.",
+        "items": [
+            ("asml-euv-monopoly-20261219", "ASML 매출 36%와 주가 -28%"),
+            ("tsmc-tsm-foundry-74-20261216", "TSMC 74%와 주가 35% 하락"),
+            ("nvidia-q3-fy27-earnings-quality-20261218", "엔비디아 1,833억 달러 중 255억 달러"),
+            ("micron-mu-q1fy27-price-driven-20261214", "마이크론 매출 3배와 비트 25%"),
+            ("sk-hynix-000660-buyback-20261211", "SK하이닉스 83조와 자사주 20조"),
+        ],
+    },
+}
+
+
+def is_tax_cluster(p):
+    return p["category"] in TAX_CLUSTER_CATS or p["slug"] in TAX_CLUSTER_SLUGS
+
+
+def build_banner_html(slug):
+    """구버전 중복 글 상단에 최신판 안내 배너를 붙인다."""
+    info = DEPRECATED_POSTS.get(slug)
+    if not info:
+        return ""
+    return (f'<div class="post-banner" style="margin:0 0 26px;padding:16px 18px;border:1px solid #e3e8ef;'
+            f'border-left:4px solid #c2701a;border-radius:10px;background:#fffaf0">'
+            f'<p style="margin:0 0 6px;font-size:12px;font-weight:800;letter-spacing:.08em;color:#8a5a12">{info["badge"]}</p>'
+            f'<p style="margin:0;font-size:15px;line-height:1.75;color:#334155">{info["text"]} '
+            f'<a href="{info["href"]}" style="font-weight:700">{info["link_label"]}</a></p></div>')
+
+
+def build_pillar_html(slug):
+    """대표 허브 글(Pillar) 안내와 순서형 읽기 모듈."""
+    info = PILLAR_MODULES.get(slug)
+    if not info:
+        return ""
+    lis = "".join(
+        f'<li><a href="/posts/{t}/">{html.escape(label)}</a></li>' for t, label in info["items"])
+    return (f'<div class="pillar-module" style="margin:0 0 28px;padding:18px 20px;border:1px solid #e3e8ef;border-radius:12px;background:#f7f9fc">'
+            f'<p style="margin:0 0 6px;font-size:11px;font-weight:800;letter-spacing:.1em;color:#8a5a12">{html.escape(info["label"])}</p>'
+            f'<p style="margin:0 0 10px;font-size:15px;line-height:1.75;color:#334155">{html.escape(info["note"])}</p>'
+            f'<ol style="margin:0;padding-left:20px;font-size:14.5px;line-height:1.95;color:#1d4ed8">{lis}</ol></div>')
+
+
+def build_context_links_html(p):
+    """본문 하단 문맥 내부링크 상자 (같은 클러스터 관련 글 2~3개)."""
+    items = CONTEXT_LINKS.get(p["slug"]) or []
+    if not items:
+        return ""
+    rows = ""
+    for target, anchor, why in items:
+        q = POST_MAP.get(target)
+        if not q:
+            continue
+        rows += (f'<li><a href="/posts/{target}/" style="font-weight:700">{html.escape(anchor)}</a>'
+                 f'<span>{html.escape(why)}</span></li>')
+    if not rows:
+        return ""
+    return (f'<aside class="ctx" aria-label="이 글과 이어지는 글">'
+            f'<p class="ctx__label">이 글과 이어서 읽으면 좋은 글</p>'
+            f'<ul class="ctx__list">{rows}</ul></aside>')
+
+
+def _related_source(p):
+    if p["slug"] in RELATED_OVERRIDES:
+        return RELATED_OVERRIDES[p["slug"]]
+    pairs = []
+    for slug, why in (p.get("related") or []):
+        if slug in DEPRECATED_POSTS and p["slug"] not in DEPRECATED_POSTS:
+            continue
+        pairs.append((slug, why))
+    return pairs
+
 FILE_LABEL = {"global-macro": "GLOBAL MACRO", "ai-semicon": "AI·SEMICON", "analyst": "애널리스트 종목분석",
               "real-estate": "REAL ESTATE", "money-life": "MONEY·LIFE"}
 
@@ -1492,19 +2069,48 @@ def revenue_on(p):
     return p["slug"] != "notice-2026"
 
 
+TAX_AFF_NOTE = ("이 글에는 제휴 링크와 무료 세금 체크리스트·출시 준비 중 자료 안내 링크, "
+                "유튜브 채널 링크가 포함되어 있습니다. 링크를 통해 구매·가입하셔도 이용 가격은 달라지지 않습니다.")
+
+
 def build_revenue_inline(p, body_html):
-    """본문 중간 수익화 박스. 무료 자료 + 퀀트 툴킷(크몽·Gumroad) + 카테고리 제휴 1개 + 유튜브 두 채널."""
+    """본문 중간 수익화 박스.
+    세금·연말정산/부동산 클러스터는 /tax-kit/ 준비 페이지와 무료 체크리스트를,
+    종목분석·반도체·매크로 글은 퀀트 툴킷(크몽 1호·Gumroad)을 노출한다."""
     partner = CAT_PARTNER.get(p["category"])
     if partner and partner["href"] in body_html:
         partner = None  # 본문에 이미 같은 제휴 링크가 있으면 중복 노출하지 않는다
 
-    free_item = f'''<a class="revbox__item" href="{GUMROAD_FREE}" target="_blank" rel="noopener">
+    is_tax = is_tax_cluster(p)
+    if is_tax:
+        hub_path = ("/posts/capital-gains-tax-2027-residence-20261219/"
+                    if p["category"] == "real-estate" else "/posts/year-end-tax-2026/")
+        hub_label = "부동산 세금·대출 허브" if p["category"] == "real-estate" else "연말정산 총정리 허브"
+        free_item = f'''<a class="revbox__item" href="{TAX_CHECKLIST_PATH}">
+        <span class="revbox__tag">무료</span>
+        <span class="revbox__title">양도세 절세 체크리스트 13항목</span>
+        <span class="revbox__desc">2026년 12월 29일 전 해외주식 7항목과 2027년 주택 양도세 6항목을 한 장으로 정리했습니다.</span>
+        <span class="revbox__go">무료 체크리스트 바로 보기 <span class="revbox__arrow">→</span></span>
+      </a>'''
+        paid_item = f'''<div class="revbox__item">
+        <span class="revbox__tag">출시 준비 중</span>
+        <span class="revbox__title">양도세 절세 시뮬레이터</span>
+        <span class="revbox__desc">2027 주택 개정안과 2026 미국주식 양도세를 내 숫자로 계산하는 가이드 12쪽·시뮬레이터·Python 계산기입니다. 지금은 출시 준비 중이며 판매 링크는 아직 없습니다.</span>
+        <span class="revbox__gos">
+          <a class="revbox__go" href="{TAX_KIT_PATH}">구성·준비 현황 보기 <span class="revbox__arrow">→</span></a>
+          <a class="revbox__go" href="{hub_path}">{hub_label} <span class="revbox__arrow">→</span></a>
+        </span>
+      </div>'''
+        lead = "이 글의 숫자를 직접 확인해 보시겠다면, 같은 기준으로 정리한 세금 체크리스트와 준비 중인 자료, 영상 채널을 함께 두었습니다."
+        disc = "제휴 링크와 무료 체크리스트·출시 준비 중 자료 안내 링크가 포함되어 있습니다. 링크를 통해 구매·가입하셔도 이용 가격은 달라지지 않습니다."
+    else:
+        free_item = f'''<a class="revbox__item" href="{GUMROAD_FREE}" target="_blank" rel="noopener">
         <span class="revbox__tag">무료</span>
         <span class="revbox__title">2026 AI 크레딧·공시 체크리스트</span>
         <span class="revbox__desc">AI 신용 리스크를 12개 지표 순서로 확인하는 영문 3쪽 PDF입니다.</span>
         <span class="revbox__go">Gumroad에서 받기 <span class="revbox__arrow">→</span></span>
       </a>'''
-    paid_item = f'''<div class="revbox__item">
+        paid_item = f'''<div class="revbox__item">
         <span class="revbox__tag">유료</span>
         <span class="revbox__title">직장인 퀀트 백테스트 툴킷</span>
         <span class="revbox__desc">데이터 준비부터 성과표까지 30분에 돌리는 46쪽 가이드와 실행 코드입니다. 한국어판은 크몽, 영문판은 Gumroad에서 판매합니다.</span>
@@ -1514,6 +2120,8 @@ def build_revenue_inline(p, body_html):
           <a class="revbox__go" href="/toolkit/">구성·가격 <span class="revbox__arrow">→</span></a>
         </span>
       </div>'''
+        lead = "이 글의 숫자를 직접 확인해 보시겠다면, 같은 기준으로 만든 자료와 영상 채널을 함께 두었습니다."
+        disc = "제휴 링크와 자체 자료 판매 링크가 포함되어 있습니다. 링크를 통해 구매·가입하셔도 이용 가격은 달라지지 않습니다."
 
     partner_html = ""
     if partner:
@@ -1532,7 +2140,7 @@ def build_revenue_inline(p, body_html):
     module = f'''<aside class="revbox" aria-label="이 글과 함께 보는 자료">
   <div class="revbox__head">
     <span class="revbox__kicker">자료 · 제휴</span>
-    <p class="revbox__lead">이 글의 숫자를 직접 확인해 보시겠다면, 같은 기준으로 만든 자료와 영상 채널을 함께 두었습니다.</p>
+    <p class="revbox__lead">{lead}</p>
   </div>
   <div class="revbox__grid">
       {free_item}
@@ -1540,7 +2148,7 @@ def build_revenue_inline(p, body_html):
   </div>
     {partner_html}
     {channel_html}
-  <p class="revbox__disc">제휴 링크와 자체 자료 판매 링크가 포함되어 있습니다. 링크를 통해 구매·가입하셔도 이용 가격은 달라지지 않습니다.</p>
+  <p class="revbox__disc">{disc}</p>
 </aside>'''
 
     parts = re.split(r'(?=<h2 id="sec-)', body_html)
@@ -1549,8 +2157,27 @@ def build_revenue_inline(p, body_html):
     return body_html + module
 
 
-def build_revenue_footer():
-    """본문 하단(결론 뒤) 수익화 배너. 무료 리드마그넷 + 퀀트 툴킷(크몽·Gumroad) + 유튜브 + 스폰서 안내."""
+def build_revenue_footer(p):
+    """본문 하단(결론 뒤) 수익화 배너. 세금·부동산 클러스터는 /tax-kit/와 무료 체크리스트로 분기한다."""
+    if is_tax_cluster(p):
+        hub_path = ("/posts/capital-gains-tax-2027-residence-20261219/"
+                    if p["category"] == "real-estate" else "/posts/year-end-tax-2026/")
+        hub_label = "부동산 세금·대출 허브" if p["category"] == "real-estate" else "연말정산 총정리 허브"
+        return f'''<aside class="revfoot" aria-label="자료 안내">
+  <div class="revfoot__body">
+    <span class="revfoot__kicker">받아 두실 것</span>
+    <p class="revfoot__title">세금 계산은 숫자를 직접 넣어 봐야 남습니다</p>
+    <p class="revfoot__text">양도세 절세 체크리스트 13항목은 지금 무료로 볼 수 있습니다. 2026~2029년 주택 양도세와 2026년 미국주식 양도세를 비교하는 시뮬레이터는 출시 준비 중이며, 판매 링크는 아직 없습니다. 같은 주제의 영상은 유튜브 두 채널에 올립니다.</p>
+  </div>
+  <div class="revfoot__actions">
+    <a class="revfoot__btn revfoot__btn--primary" href="{TAX_KIT_PATH}">양도세 절세 키트 (출시 준비 중)</a>
+    <a class="revfoot__btn" href="{TAX_CHECKLIST_PATH}">무료 세금 체크리스트 13항목</a>
+    <a class="revfoot__btn" href="{hub_path}">{hub_label}</a>
+    <a class="revfoot__btn" href="{YT_KR}" target="_blank" rel="noopener">유튜브 @OwenResearchKR</a>
+    <a class="revfoot__btn" href="{YT_GLOBAL}" target="_blank" rel="noopener">YouTube @OwenResearchGlobal</a>
+  </div>
+  <p class="revfoot__meta">광고·스폰서십 문의는 <a href="/sponsor/">제휴·광고 안내</a>에 정리해 두었습니다.</p>
+</aside>'''
     return f'''<aside class="revfoot" aria-label="자료 안내">
   <div class="revfoot__body">
     <span class="revfoot__kicker">받아 두실 것</span>
@@ -1588,7 +2215,7 @@ def _related_picks(p):
     """관련 글 3편: 편집 지정(related) 우선, 부족하면 같은 카테고리 최신 글로 채운다."""
     picks = []
     seen = {p["slug"]}
-    for slug, why in (p.get("related") or []):
+    for slug, why in _related_source(p):
         q = POST_MAP.get(slug)
         if q and q["slug"] not in seen:
             picks.append((q, why))
@@ -1598,12 +2225,16 @@ def _related_picks(p):
     for q in POSTS:
         if len(picks) >= 3:
             break
+        if q["slug"] in DEPRECATED_POSTS:
+            continue
         if q["category"] == p["category"] and q["slug"] not in seen:
             picks.append((q, f"{CAT_MAP[q['category']][0]} 섹션의 최근 리서치"))
             seen.add(q["slug"])
     for q in POSTS:
         if len(picks) >= 3:
             break
+        if q["slug"] in DEPRECATED_POSTS:
+            continue
         if q["slug"] not in seen:
             picks.append((q, "최근 발행한 리서치"))
             seen.add(q["slug"])
@@ -1630,7 +2261,7 @@ def build_related(p):
     <span class="rel__why">{html.escape(cat_desc)}</span>
     <span class="rel__meta">카테고리로 모아 보기 →</span>
   </a>'''
-    more = [q for q in POSTS if q["category"] == cat_key and q["slug"] not in seen][:3]
+    more = [q for q in POSTS if q["category"] == cat_key and q["slug"] not in seen and q["slug"] not in DEPRECATED_POSTS][:3]
     more_html = ""
     if more:
         links = " · ".join(f'<a href="/posts/{q["slug"]}/">{html.escape(q["nav_title"])}</a>' for q in more)
@@ -1701,6 +2332,7 @@ FOOTER = f"""<footer class="site-footer">
           <li><a href="/category/real-estate/">REAL ESTATE</a></li>
           <li><a href="/category/money-life/">MONEY·LIFE</a></li>
           <li><a href="/posts/year-end-tax-2026/">연말정산 4계명</a></li>
+          <li><a href="/tax-kit/">양도세 절세 키트 (준비 중)</a></li>
         </ul>
       </div>
       <div class="footer-col">
@@ -1750,8 +2382,9 @@ def finalize_html(html_text):
 
 def page(title, description, path, body, active="", og="og-default.jpg", og_type="website",
          extra_head="", jsonld=None, keywords="", article_meta="",
-         robots=ROBOTS_INDEX, googlebot=GOOGLEBOT_INDEX):
-    canonical = BASE + path
+         robots=ROBOTS_INDEX, googlebot=GOOGLEBOT_INDEX, canonical_path=None):
+    canonical = BASE + (canonical_path or path)
+    own_url = BASE + path
     og_url = f"{BASE}/assets/images/{og}"
     ld = ""
     if jsonld:
@@ -1779,7 +2412,7 @@ def page(title, description, path, body, active="", og="og-default.jpg", og_type
 <meta property="og:locale" content="ko_KR">
 <meta property="og:title" content="{html.escape(title)}">
 <meta property="og:description" content="{html.escape(description)}">
-<meta property="og:url" content="{canonical}">
+<meta property="og:url" content="{own_url}">
 <meta property="og:image" content="{og_url}">
 <meta property="og:image:secure_url" content="{og_url}">
 <meta property="og:image:type" content="image/jpeg">
@@ -2013,17 +2646,30 @@ def build_post(p):
     body_html, toc = add_heading_ids(raw)
     body_html = fix_affiliate_links(body_html)
     body_html = enhance_media(body_html, prioritize_first=True)
+    banner_html = build_banner_html(p["slug"])
+    pillar_html = build_pillar_html(p["slug"])
+    if banner_html:
+        body_html = banner_html + body_html
+    if pillar_html:
+        parts0 = re.split(r'(?=<h2 id="sec-)', body_html, maxsplit=1)
+        if len(parts0) == 2:
+            body_html = parts0[0] + pillar_html + parts0[1]
+        else:
+            body_html = pillar_html + body_html
     if p.get("faq"):
         # 본문에 이미 '자주 묻는 질문' 절이 있으면 목차에 같은 이름이 두 번 들어가지 않게 한다.
         if not any(strip_tags(t).strip() == "자주 묻는 질문" for _, t in toc):
             toc = toc + [("faq", "자주 묻는 질문")]
     if revenue_on(p):
         body_html = build_revenue_inline(p, body_html)
-        rev_footer = build_revenue_footer()
+        rev_footer = build_revenue_footer(p)
     else:
         rev_footer = ""
         if not p.get("no_cta") and "aff_id=1176684" not in body_html:
             body_html = insert_cta(body_html)
+    ctx_html = build_context_links_html(p)
+    if ctx_html:
+        body_html = body_html + ctx_html
     body_html = insert_mid_ad(body_html)
     rt = reading_time(raw)
     wc = word_count(raw)
@@ -2070,7 +2716,7 @@ def build_post(p):
                                        "acceptedAnswer": {"@type": "Answer", "text": a}}
                                       for q, a in p["faq"]]})
 
-    AFF_NOTE = p.get("aff_note") or ("이 글에는 제휴 링크가 포함되어 있으며, 링크를 통한 구매나 신청 시 일정 수수료를 지급받습니다. 이용 조건과 비용은 달라지지 않습니다."
+    AFF_NOTE = TAX_AFF_NOTE if is_tax_cluster(p) else p.get("aff_note") or ("이 글에는 제휴 링크가 포함되어 있으며, 링크를 통한 구매나 신청 시 일정 수수료를 지급받습니다. 이용 조건과 비용은 달라지지 않습니다."
                 if p.get("no_cta") else
                 ("이 글에는 트레이딩뷰·쿠팡 파트너스·디비디비딥 제휴 링크와 크몽·Gumroad 등 자체 자료 판매 링크, 유튜브 채널 링크가 포함되어 있습니다. 링크를 통해 구매·신청하셔도 이용 가격은 달라지지 않습니다."
                  if revenue_on(p) else
@@ -2191,7 +2837,11 @@ def build_post(p):
   <nav class="pn" aria-label="이전·다음 글">{prev_next}</nav>
 </div>"""
 
-    return page(f"{p['nav_title']} | {SITE}", p["dek"], path=f"/posts/{p['slug']}/",
+    mo = META_OVERRIDES.get(p["slug"], {})
+    meta_title = mo.get("meta_title") or f"{p['nav_title']} | {SITE}"
+    meta_desc = mo.get("meta_desc") or p["dek"]
+    canonical_path = DEPRECATED_POSTS.get(p["slug"], {}).get("canonical")
+    return page(meta_title, meta_desc, path=f"/posts/{p['slug']}/", canonical_path=canonical_path,
                 body=body, active=cat_key, og=p["og"], og_type="article",
                 jsonld=jsonld, keywords=", ".join(p["tags"] + [cat_name]),
                 article_meta=article_meta)
@@ -2202,6 +2852,17 @@ def build_category(key):
     name, desc, long = CAT_MAP[key]
     items = [p for p in POSTS if p["category"] == key]
     cards = "\n".join(post_card(p, eager=(i < 3)) for i, p in enumerate(items))
+    path_info = CAT_READING_PATHS.get(key)
+    path_html = ""
+    if path_info:
+        path_lis = "".join(
+            f'<li><a href="/posts/{s}/">{html.escape(label)}</a></li>' for s, label in path_info["items"])
+        path_html = f'''<nav class="cat-path" aria-label="이 순서로 읽으면 됩니다">
+      <p class="cat-path__kicker">Reading Order · 이 순서로 읽으면 됩니다</p>
+      <h2 class="cat-path__title">{html.escape(path_info["title"])}</h2>
+      <p class="cat-path__lead">{html.escape(path_info["lead"])}</p>
+      <ol class="cat-path__list">{path_lis}</ol>
+    </nav>'''
     if items:
         inner = f'<div class="grid grid--3">{cards}</div>'
     else:
@@ -2218,6 +2879,7 @@ def build_category(key):
       <h1 class="article-title" style="font-size:clamp(30px,3.6vw,42px)">{name}</h1>
       <p class="article-dek">{long}</p>
     </div>
+    {path_html}
     <div style="margin-top:40px">{inner}</div>
     <div class="ad-slot" data-ad-slot="category-bottom"><span class="ad-slot__label">Advertisement</span><!-- AdSense Ready : 카테고리 하단 --></div>
   </div>
@@ -2603,6 +3265,7 @@ def build_llms():
         "",
         f"- [사이트 소개]({BASE}/about/): 무엇을 어떤 순서로 쓰는지, 제휴 고지와 정정 원칙",
         f"- [Toolkit]({BASE}/toolkit/): 리서치에 쓰는 도구와 템플릿",
+        f"- [양도세 절세 키트 (출시 준비 중)]({BASE}/tax-kit/): 양도세 절세 체크리스트 13항목 무료 공개와 2027 주택·2026 미국주식 시뮬레이터 준비 현황",
         f"- [English toolkit]({BASE}/en/toolkit/): English landing page",
         f"- [제휴·광고 안내]({BASE}/sponsor/): 브랜드 리서치 노트·자료 지면·제휴·단독 스폰서 게재 형식과 표기 원칙",
         f"- [개인정보처리방침]({BASE}/privacy/): 쿠키·광고 고지와 맞춤 광고 거부 경로, 제휴 프로그램 목록",
@@ -2621,6 +3284,7 @@ def build_sitemap():
     rows.append(("/sponsor/", today, "monthly", "0.5", None))
     rows.append(("/privacy/", today, "monthly", "0.3", None))
     rows.append(("/toolkit/", today, "weekly", "0.8", None))
+    rows.append(("/tax-kit/", today, "weekly", "0.8", None))
     rows.append(("/en/toolkit/", today, "weekly", "0.9", None))
     for p in POSTS:
         rows.append((f"/posts/{p['slug']}/", p.get("updated", p["date"])[:10], "weekly", "0.9",
@@ -2744,6 +3408,10 @@ def main():
     en_src = os.path.join(ROOT, "static", "en")
     if os.path.isdir(en_src):
         shutil.copytree(en_src, os.path.join(OUT, "en"))
+    # 양도세 절세 키트 사전 예고·무료 체크리스트 랜딩 (2026-12-20)
+    taxkit_src = os.path.join(ROOT, "static", "tax-kit")
+    if os.path.isdir(taxkit_src):
+        shutil.copytree(taxkit_src, os.path.join(OUT, "tax-kit"))
 
     def write(rel, content):
         path = os.path.join(OUT, rel)

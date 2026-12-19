@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>양도세 절세 시뮬레이터 (출시 준비 중) | 2027 주택 개정안·2026 미국주식 | Owen Research</title>
+<meta name="description" content="2027~2029년 주택 양도세 개정안과 2026년 미국주식 양도세를 내 숫자로 계산하는 양도세 절세 시뮬레이터를 준비하고 있습니다. 양도세 절세 체크리스트 13항목은 지금 무료로 볼 수 있습니다.">
+<meta name="keywords" content="양도세, 양도소득세, 절세, 2027양도세, 장기거주소득공제, 기본공제, 해외주식양도세, 미국주식세금, 손익통산, 체크리스트">
+<link rel="canonical" href="https://owen-yc.github.io/tax-kit/">
+<link rel="alternate" hreflang="ko-KR" href="https://owen-yc.github.io/tax-kit/">
+<link rel="alternate" hreflang="x-default" href="https://owen-yc.github.io/tax-kit/">
+<meta name="author" content="Owen">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="googlebot" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#171B19">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Owen Research">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="양도세 절세 시뮬레이터 (출시 준비 중) | Owen Research">
+<meta property="og:description" content="2027~2029년 주택 양도세 개정안과 2026년 미국주식 양도세를 내 숫자로 계산하는 시뮬레이터입니다. 양도세 절세 체크리스트 13항목은 지금 무료로 볼 수 있습니다.">
+<meta property="og:url" content="https://owen-yc.github.io/tax-kit/">
+<meta property="og:image" content="https://owen-yc.github.io/assets/images/og-default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="양도세 절세 시뮬레이터 (출시 준비 중)">
+<meta name="twitter:description" content="2027~2029년 주택 양도세와 2026년 미국주식 양도세를 내 숫자로 계산하는 시뮬레이터입니다. 무료 체크리스트 13항목 공개.">
+<meta name="twitter:image" content="https://owen-yc.github.io/assets/images/og-default.jpg">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+  :root{
+    --ink:#171B19; --ink2:#3C4541; --muted:#626C67; --line:#DDE2DF; --line2:#EDF0EE;
+    --bg:#FFFFFF; --panel:#F6F8F7; --accent:#0A8058; --accent-ink:#076A48; --accent-soft:#EAF4EF;
+    --warn:#C8372D; --warn-soft:#FBEEEC; --paper:#FFFFFF;
+    --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);
+       font-family:'Pretendard Variable',Pretendard,-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif;
+       font-size:15.5px;line-height:1.75;-webkit-font-smoothing:antialiased;letter-spacing:-.012em}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:980px;margin:0 auto;padding:0 22px}
+  .skip{position:absolute;left:-9999px}
+  .skip:focus{left:12px;top:12px;z-index:99;background:var(--ink);color:#fff;padding:8px 12px}
+
+  header.site{border-bottom:1px solid var(--line);background:var(--bg)}
+  .site-in{display:flex;align-items:center;justify-content:space-between;min-height:60px;gap:14px}
+  .brand{display:flex;align-items:center;gap:9px;font-weight:800;letter-spacing:-.03em;font-size:15px}
+  .brand .mark{width:28px;height:28px;border-radius:8px;border:2px solid var(--ink);display:grid;place-items:center;font-weight:800;font-size:14px;color:var(--ink)}
+  .brand em{font-style:normal;color:var(--accent)}
+  .site-nav{display:flex;align-items:center;gap:16px;font-size:13.5px;font-weight:600;color:var(--muted)}
+  .site-nav a:hover{color:var(--ink)}
+  .site-nav .nav-cta{padding:8px 14px;background:var(--ink);color:#fff;font-weight:700}
+  @media (max-width:720px){.site-nav a:not(.nav-cta){display:none}}
+
+  main{padding:34px 0 64px}
+  .kicker{font-size:11px;font-weight:800;letter-spacing:.16em;color:var(--accent);margin:0 0 8px}
+  h1{font-size:clamp(28px,4.4vw,44px);line-height:1.22;letter-spacing:-.04em;margin:0 0 14px;font-weight:800}
+  .lead{font-size:17px;line-height:1.8;color:var(--ink2);margin:0 0 18px;max-width:44em}
+  .status{margin:0 0 24px;padding:16px 18px;border:1px solid var(--line);border-left:4px solid var(--accent);background:var(--accent-soft)}
+  .status__label{display:block;font-size:11.5px;font-weight:800;letter-spacing:.1em;color:var(--accent-ink);margin-bottom:4px}
+  .status p{margin:0;font-size:14.5px;line-height:1.75;color:var(--ink)}
+  .facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0 0 24px}
+  .fact{border:1px solid var(--line);background:var(--paper);padding:14px}
+  .fact .k{font-size:11.5px;font-weight:700;color:var(--muted);margin:0 0 4px}
+  .fact .v{font-size:17px;font-weight:800;letter-spacing:-.02em;margin:0;color:var(--ink)}
+  .fact .d{font-size:12.5px;line-height:1.6;color:var(--muted);margin:4px 0 0}
+  @media (max-width:720px){.facts{grid-template-columns:1fr}}
+
+  .actions{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 34px}
+  .btn{display:inline-block;padding:12px 18px;border:1px solid var(--ink);background:var(--paper);color:var(--ink);font-weight:700;font-size:14.5px}
+  .btn:hover{border-color:var(--accent)}
+  .btn--primary{background:var(--accent);border-color:var(--accent);color:#fff}
+  .btn--primary:hover{background:var(--accent-ink);border-color:var(--accent-ink)}
+  .btn--wait{background:var(--panel);border-color:var(--line);color:var(--ink2);cursor:default}
+
+  section{margin:0 0 44px;padding-top:26px;border-top:1px solid var(--line)}
+  h2{font-size:24px;line-height:1.35;letter-spacing:-.03em;margin:0 0 8px;font-weight:800}
+  .sec-lead{font-size:15px;line-height:1.8;color:var(--muted);margin:0 0 18px;max-width:44em}
+  h3{font-size:17px;line-height:1.45;letter-spacing:-.02em;margin:22px 0 8px;font-weight:800}
+  p{margin:0 0 12px}
+  .muted{color:var(--muted)}
+  .small{font-size:13px;line-height:1.7;color:var(--muted)}
+
+  .comp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0}
+  @media (max-width:720px){.comp{grid-template-columns:1fr}}
+  .comp__item{border:1px solid var(--line);background:var(--paper);padding:16px 18px}
+  .comp__num{font-family:var(--mono);font-size:11.5px;font-weight:700;color:var(--accent);letter-spacing:.06em}
+  .comp__item h3{margin:4px 0 6px;font-size:16.5px}
+  .comp__item p{margin:0;font-size:14px;line-height:1.7;color:var(--ink2)}
+  .comp__note{margin:12px 0 0;padding:14px 16px;border:1px solid var(--line);background:var(--panel);font-size:13.5px;line-height:1.75;color:var(--ink2)}
+
+  .checklist{border:1px solid var(--line);background:var(--paper);padding:18px 20px;margin:14px 0 0}
+  .checklist h3{margin:0 0 4px;font-size:16px}
+  .checklist__sub{font-size:12.5px;color:var(--muted);margin:0 0 12px}
+  .cl-item{display:grid;grid-template-columns:22px 1fr;gap:10px;padding:11px 0;border-top:1px solid var(--line2)}
+  .cl-item:first-of-type{border-top:1px solid var(--line)}
+  .cl-box{width:15px;height:15px;border:1.5px solid var(--ink2);margin-top:4px}
+  .cl-item strong{display:block;font-size:14.5px;line-height:1.55;color:var(--ink);font-weight:800}
+  .cl-item span.d{display:block;font-size:13.5px;line-height:1.7;color:var(--ink2);margin-top:2px}
+
+  .tablewrap{overflow-x:auto;border:1px solid var(--line);margin:14px 0 0;max-width:100%}
+  table{border-collapse:collapse;width:100%;font-size:13.5px;min-width:560px}
+  th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line2);vertical-align:top}
+  thead th{background:var(--ink);color:#fff;font-weight:700;font-size:12.5px}
+  tbody tr:last-child td{border-bottom:0}
+
+  ul.plain{margin:0 0 12px;padding-left:20px;font-size:14.5px;line-height:1.9;color:var(--ink2)}
+  .read-list{list-style:none;margin:12px 0 0;padding:0;border-top:1px solid var(--line)}
+  .read-list li{border-bottom:1px solid var(--line);padding:11px 0}
+  .read-list a{display:block;font-size:15px;font-weight:700;color:var(--ink)}
+  .read-list a:hover{color:var(--accent-ink)}
+  .read-list span{display:block;font-size:13px;color:var(--muted);margin-top:2px}
+
+  .faq{border-top:1px solid var(--line);margin:12px 0 0}
+  .faq__item{border-bottom:1px solid var(--line);padding:14px 0}
+  .faq__item summary{cursor:pointer;font-weight:700;font-size:15px;list-style:none}
+  .faq__item summary::-webkit-details-marker{display:none}
+  .faq__item summary::before{content:"Q";font-family:var(--mono);font-size:12px;color:var(--accent);margin-right:8px;font-weight:700}
+  .faq__item p{margin:8px 0 0;font-size:14px;line-height:1.75;color:var(--ink2)}
+
+  .other{border:1px solid var(--line);background:var(--panel);padding:16px 18px;margin:12px 0 0}
+  .other p{margin:0 0 8px;font-size:14px;line-height:1.75;color:var(--ink2)}
+  .other p:last-child{margin:0}
+  .other a{color:var(--accent-ink);font-weight:700;text-decoration:underline}
+
+  .legal{margin:28px 0 0;padding:16px 18px;border:1px solid var(--line);background:var(--panel);font-size:12.5px;line-height:1.75;color:var(--muted)}
+  footer{border-top:1px solid var(--line);padding:22px 0 36px;font-size:13px;color:var(--muted)}
+  footer .fin{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  footer a{text-decoration:underline}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","name":"양도세 절세 시뮬레이터 (출시 준비 중) | Owen Research","url":"https://owen-yc.github.io/tax-kit/","inLanguage":"ko-KR","description":"2027~2029년 주택 양도세 개정안과 2026년 미국주식 양도세를 내 숫자로 계산하는 양도세 절세 시뮬레이터 준비 현황과 무료 체크리스트 13항목.","isPartOf":{"@type":"WebSite","name":"Owen Research","url":"https://owen-yc.github.io/"},"breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://owen-yc.github.io/"},{"@type":"ListItem","position":2,"name":"양도세 절세 키트","item":"https://owen-yc.github.io/tax-kit/"}]}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://owen-yc.github.io/"},{"@type":"ListItem","position":2,"name":"양도세 절세 키트","item":"https://owen-yc.github.io/tax-kit/"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","@id":"https://owen-yc.github.io/tax-kit/#faq","mainEntity":[{"@type":"Question","name":"양도세 절세 시뮬레이터는 언제 출시되나요?","acceptedAnswer":{"@type":"Answer","text":"출시 준비 중이며 판매 일정은 아직 확정되지 않았습니다. 출시되면 이 페이지와 Owen Research 블로그에서 가장 먼저 알립니다. 현재 구매 링크는 없습니다."}},{"@type":"Question","name":"지금 무료로 볼 수 있는 것은 무엇인가요?","acceptedAnswer":{"@type":"Answer","text":"양도세 절세 체크리스트 13항목을 이 페이지에서 무료로 볼 수 있습니다. 2026년 12월 29일 전 해외주식 7항목과 2027년 주택 양도세 6항목입니다."}},{"@type":"Question","name":"가격과 구성은 어떻게 되나요?","acceptedAnswer":{"@type":"Answer","text":"가이드 12쪽, HTML 시뮬레이터, Python 계산기, 체크리스트로 구성할 예정입니다. 최종 가격과 판매 구성은 출시 시점에 확정되며, 확정 전까지 이 페이지에는 판매 가격을 적지 않습니다."}},{"@type":"Question","name":"세무 자문을 받을 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"아닙니다. 이 자료는 교육·참고용 계산 도구와 가이드이며 세무 자문이나 신고 대행이 아닙니다. 모든 숫자는 2026년 12월 2일 국회 의결안과 2026년 현행 세법을 기준으로 하며, 공포 법률본과 시행령에 따라 달라질 수 있습니다."}}]}
+</script>
+<script>
+(function(){
+  if (location.hostname !== 'owen-yc.github.io') return;
+  var g=document.createElement('script'); g.async=true;
+  g.src='https://www.googletagmanager.com/gtag/js?id=G-1EP7489XVQ';
+  document.head.appendChild(g);
+  window.dataLayer=window.dataLayer||[];
+  window.gtag=function(){window.dataLayer.push(arguments);};
+  gtag('js', new Date()); gtag('config', 'G-1EP7489XVQ');
+})();
+</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="site">
+  <div class="wrap site-in">
+    <a class="brand" href="/" aria-label="Owen Research 홈">
+      <span class="mark">O</span><span>Owen <em>Research</em></span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="#components">구성</a>
+      <a href="#checklist">무료 체크리스트</a>
+      <a href="#reading">관련 글</a>
+      <a href="#faq">FAQ</a>
+      <a class="nav-cta" href="#checklist">무료 체크리스트 보기</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <p class="kicker">CAPITAL GAINS TAX KIT · 출시 준비 중</p>
+    <h1>양도세 절세 시뮬레이터,<br>지금 준비하고 있습니다</h1>
+    <p class="lead">2027~2029년 주택 양도세 개정안과 2026년 미국주식 양도세를 내 숫자로 직접 계산하는 가이드·시뮬레이터·Python 계산기를 만들고 있습니다. 지금은 판매 전이며, <strong>양도세 절세 체크리스트 13항목</strong>만 무료로 먼저 공개합니다.</p>
+
+    <div class="status" role="status">
+      <span class="status__label">현재 상태</span>
+      <p><strong>출시 준비 중입니다. 크몽·Gumroad 판매 링크는 아직 없습니다.</strong> 판매가 시작되면 이 페이지와 Owen Research 블로그에서 알리고, 아래 체크리스트는 지금 바로 볼 수 있습니다.</p>
+    </div>
+
+    <div class="facts" aria-label="핵심 요약">
+      <div class="fact"><p class="k">무료 공개 중</p><p class="v">체크리스트 13항목</p><p class="d">2026 해외주식 7항목 + 2027 주택 6항목</p></div>
+      <div class="fact"><p class="k">기준</p><p class="v">2026-12-02 의결안</p><p class="d">소득세법 개정안(의안 2223414)과 2026년 현행 세법</p></div>
+      <div class="fact"><p class="k">구성</p><p class="v">가이드 12쪽 + 도구</p><p class="d">HTML 시뮬레이터, Python 계산기, 체크리스트</p></div>
+    </div>
+
+    <div class="actions">
+      <a class="btn btn--primary" href="#checklist">무료 체크리스트 13항목 보기</a>
+      <span class="btn btn--wait" aria-disabled="true">판매 링크는 출시 후 공개</span>
+    </div>
+
+    <section id="components" aria-labelledby="components-title">
+      <h2 id="components-title">무엇을 만들고 있나</h2>
+      <p class="sec-lead">2027년에 바뀌는 것과 2028년에 바뀌는 것이 섞여 있는 주택 양도세 개정안, 그리고 국내 결제일 T+2 때문에 마지막 매도일이 12월 29일인 미국주식 양도세를 한 세트로 계산하도록 만들고 있습니다.</p>
+
+      <div class="comp">
+        <div class="comp__item">
+          <span class="comp__num">01 · GUIDE</span>
+          <h3>가이드 PDF 12쪽</h3>
+          <p>2027~2029년 주택 양도세 4개년 비교, 거주기간별 공제율, 다주택 중과 완화, 지방 이주 감면, 해외주식 손익통산과 결제일 판정을 표와 계산 예시로 정리합니다.</p>
+        </div>
+        <div class="comp__item">
+          <span class="comp__num">02 · SIMULATOR</span>
+          <h3>오프라인 HTML 시뮬레이터</h3>
+          <p>설치 없이 브라우저에서 열고 양도가액·취득가액·보유·거주기간을 넣으면 2026~2029년 세금을 나란히 보여줍니다. 해외주식 탭에서는 종목별 손익통산과 매도일 결제일을 판정합니다.</p>
+        </div>
+        <div class="comp__item">
+          <span class="comp__num">03 · PYTHON</span>
+          <h3>Python 계산기</h3>
+          <p>CSV로 여러 건을 한 번에 계산하고, JSON으로 결과를 남깁니다. 가이드·HTML과 같은 계산 엔진을 써서 1원 단위 결과가 일치하도록 만들었습니다.</p>
+        </div>
+        <div class="comp__item">
+          <span class="comp__num">04 · CHECKLIST</span>
+          <h3>체크리스트 13항목</h3>
+          <p>2026년 12월 29일 전에 확인할 해외주식 7항목과 2027년 주택 계약 전에 확인할 6항목입니다. 이 페이지에서 지금 무료로 볼 수 있습니다.</p>
+        </div>
+      </div>
+
+      <p class="comp__note"><strong>숫자 검산:</strong> Python 계산기 내장 검사 35항목이 통과했고, HTML 시뮬레이터와 Python 계산기를 8개 입력 조합 × 4개년(32건)으로 대조해 1원 단위까지 일치했습니다. 세무 자문이나 신고 대행이 아닌 계산 도구입니다.</p>
+    </section>
+
+    <section id="checklist" aria-labelledby="checklist-title">
+      <h2 id="checklist-title">무료: 양도세 절세 체크리스트 13항목</h2>
+      <p class="sec-lead">아래 항목은 지금 바로 확인하실 수 있습니다. 인쇄하거나 메모해 두고 하나씩 지워 보세요. 기준일 2026-12-19, 2026-12-02 국회 의결안 기준이며 세무 자문이 아닙니다.</p>
+
+      <div class="checklist">
+        <h3>A. 2026년 연말 · 12월 29일(화) 전에 확인할 것 (해외주식 7항목)</h3>
+        <p class="checklist__sub">미국 현지 12월 29일 매도분까지 2026년 귀속입니다.</p>
+        <div class="cl-item"><span class="cl-box" aria-hidden="true"></span><div><strong>1. 국내 결제일이 2026-12-31까지인지 확인했다.</strong><span class="d">미국 현지 12월 29일(화) 매도분까지 2026년 귀속입니다. 12월 30일(수) 매도분은 2027년 1월 4일(월) 결제라 2027년 귀속입니다.</span></div></div>
+        <div class="cl-item"><span class="cl-box" aria-hidden="true"></span><div><strong>2. 증권사 공지에서 내 계좌의 마감 시각을 직접 봤다.</strong><span class="d">토스증권 한국시간 12월 30일 오전 9:50(애프터마켓 종료), iM증권 오전 10:00, 교보·유진·유안타증권은 날짜만 표기. 정규장 마감(한국시간 12월 30일 오전 6:00)이 실질 마감입니다.</span></div></div>
+        <div class="cl-item"><span class="cl-box" aria-hidden="true"></span><div><strong>3. 증권사별 실현 이익·손실을 한곳에 합쳤다.</strong><span class="d">기본공제 250만 원은 사람당 1년에 한 번입니다. 국내 대주주 주식 양도분도 합산합니다.</span></div></div>
+        <div class="cl-item"><span class="cl-box" aria-hidden="true"></span><div><strong>4. 세금 0원 선(이익 - 250만 원)을 계산했다.</strong><span class="d">예: 이익 900만 원이면 손실 650만 원을 확정할 때 과세표준이 0원이 됩니다.</span></div></div>
+        <div class="cl-item"><span class="cl-box" aria-hidden="true"></span><div><strong>5. 다시 살 종목인지 아닌지 먼저 갈랐다.</strong><span class="d">계속 들고 싶은 종목은 세금 때문에 팔지 않고, 다시 살 생각이 없는 종목만 12월 29일까지 정리합니다.</span></div></div>
+        <div class="cl-item"><span class="cl-box" aria-hidden="true"></span><div><strong>6. 환율·이동평균법을 확인하고, 매도 주문을 먼저 끝냈다.</strong><span class="d">양도가액은 입금일, 취득가액은 출금일의 기준환율입니다. 같은 종목을 바로 재매수하면 이동평균 단가가 섞입니다.</span></div></div>
+        <div class="cl-item"><span class="cl-box" aria-hidden="true"></span><div><strong>7. 2027년 5월 1일~31일 홈택스 확정신고를 달력에 적었다.</strong><span class="d">무신고 가산세 20%, 납부지연 하루 0.022%. 세금이 0원이어도 0원 신고를 해 둡니다.</span></div></div>
+      </div>
+
+      <div class="checklist">
+        <h3>B. 2027년 주택 · 계약 전에 확인할 것 (6항목)</h3>
+        <p class="checklist__sub">양도세는 계약일이 아니라 잔금을 받은 날이 기준입니다.</p>
+        <div class="cl-item"><span class="cl-box" aria-hidden="true"></span><div><strong>1. 주민등록초본으로 실제 거주기간을 확인했다.</strong><span class="d">거주 10년 이상이면 2027년 양도분부터 기본공제 2,500만 원(양도가액 30억 원 이하, 1세대 1주택)입니다.</span></div></div>
+        <div class="cl-item"><span class="cl-box" aria-hidden="true"></span><div><strong>2. 양도가액이 30억 원 이하인지 확인했다.</strong><span class="d">30억 원을 넘으면 기본공제는 250만 원으로 돌아갑니다(2027년).</span></div></div>
+        <div class="cl-item"><span class="cl-box" aria-hidden="true"></span><div><strong>3. 보유기간 중 5년 이상 · 양도일 현재 2년 이상 계속 거주했는지 봤다.</strong><span class="d">지방 이주 감면 요건입니다. 양도 후 6개월 안에 수도권 밖으로 이전해야 합니다(2027년 50%·최대 5억 원 / 2028년 30%·최대 3억 원, 60세 이상).</span></div></div>
+        <div class="cl-item"><span class="cl-box" aria-hidden="true"></span><div><strong>4. 조정대상지역 여부와 주택 수를 셌다.</strong><span class="d">조정대상지역 2주택: 2027년 +5%p, 2028년 +10%p, 2029년 +20%p. 3주택 이상: +10 / +15 / +30%p. 중과 대상은 장기보유특별공제 배제입니다.</span></div></div>
+        <div class="cl-item"><span class="cl-box" aria-hidden="true"></span><div><strong>5. 잔금일을 언제로 잡을지 정했다.</strong><span class="d">양도세는 잔금을 받은 날이 양도일입니다. 2026년 12월 계약·2027년 1월 잔금이면 2027년 양도분입니다.</span></div></div>
+        <div class="cl-item"><span class="cl-box" aria-hidden="true"></span><div><strong>6. 시행령 미확정 항목을 표시해 뒀다.</strong><span class="d">다주택 중과 완화 대상 주택의 보유기간 요건, 부득이한 비거주 사유(최대 4년), 재개발 공사기간(50%)은 시행령·공포 법률본으로 확인합니다.</span></div></div>
+      </div>
+
+      <h3>C. 2027년 양도 시 챙길 공제·감면 한 줄 정리</h3>
+      <div class="tablewrap">
+        <table>
+          <thead>
+            <tr><th>항목</th><th>2027년</th><th>2028년</th><th>2029년~</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>1세대 1주택 공제율</td><td>보유 4% + 거주 4% (최대 80%)</td><td>보유 2% + 거주 6%</td><td>거주 8%만 (최대 80%)</td></tr>
+            <tr><td>공제 한도</td><td>없음</td><td>20억 원</td><td>10억 원</td></tr>
+            <tr><td>기본공제</td><td>2,500만 원 (거주 10년·30억 이하)</td><td>2,500만 원 / 250만 원</td><td>2,500만 원 / 250만 원</td></tr>
+            <tr><td>다주택 중과 (2 / 3+)</td><td>+5%p / +10%p</td><td>+10%p / +15%p</td><td>+20%p / +30%p</td></tr>
+            <tr><td>지방 이주 감면 (60세↑ / 60세↓)</td><td>50%·5억 / 25%·2억</td><td>30%·3억 / 15%·1억</td><td>없음</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small" style="margin-top:10px">출처: 국회 의안정보시스템 의안 2223414(2026-12-02 의결, 2026-12-11 정부이송), 국무회의 공포안 의결(2026-12-15), 소득세법 개정안 제95·103·104·105조와 부칙, 조세특례제한법 제71조의3 신설, 국세청 안내, 증권사 공지.</p>
+    </section>
+
+    <section id="reading" aria-labelledby="reading-title">
+      <h2 id="reading-title">먼저 읽어 두시면 좋은 글</h2>
+      <p class="sec-lead">시뮬레이터에 들어가는 계산 기준을 이미 글로 정리해 두었습니다. 출시 전에 아래 글에서 숫자를 먼저 확인해 보세요.</p>
+      <ul class="read-list">
+        <li><a href="/posts/capital-gains-tax-2027-residence-20261219/">2027년 양도세 8,135만 원, 2029년 1억 4,777만 원입니다</a><span>2026~2029년 주택 양도세 개정안을 네 해로 나눠 계산한 대표 글</span></li>
+        <li><a href="/posts/us-stock-tax-deadline-20261217/">미국주식 양도세 12월 30일 밤에 팔면 내년 세금입니다</a><span>12월 29일 마감, T+2 결제일, 250만 원 공제와 22% 세율</span></li>
+        <li><a href="/posts/ria-2026-12-31/">RIA 2026년 12월 31일 종료: 5,000만 원 한도와 50% 공제 계산</a><span>RIA 결제일 기준과 재매수 시 공제율 축소</span></li>
+        <li><a href="/posts/jongbuse-2026-14eok-20261212/">종부세 12월 15일 납부 마감, 공시가 26억이 갈림길인 이유</a><span>보유세와 2027년 실거주 1주택 14억 원 공제</span></li>
+        <li><a href="/posts/year-end-tax-2026/">2026 연말정산 총정리 (절세 4계명 + 최신 글 모음)</a><span>연금저축·IRP·ISA, 월세세액공제, 청약통장까지 이어지는 허브</span></li>
+      </ul>
+    </section>
+
+    <section id="faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">자주 묻는 질문</h2>
+      <div class="faq">
+        <details class="faq__item">
+          <summary>양도세 절세 시뮬레이터는 언제 출시되나요?</summary>
+          <p>출시 준비 중이며 판매 일정은 아직 확정되지 않았습니다. 출시되면 이 페이지와 Owen Research 블로그에서 가장 먼저 알립니다. 현재 구매 링크는 없습니다.</p>
+        </details>
+        <details class="faq__item">
+          <summary>지금 무료로 볼 수 있는 것은 무엇인가요?</summary>
+          <p>양도세 절세 체크리스트 13항목을 이 페이지에서 무료로 볼 수 있습니다. 2026년 12월 29일 전 해외주식 7항목과 2027년 주택 양도세 6항목입니다.</p>
+        </details>
+        <details class="faq__item">
+          <summary>가격과 구성은 어떻게 되나요?</summary>
+          <p>가이드 12쪽, HTML 시뮬레이터, Python 계산기, 체크리스트로 구성할 예정입니다. 최종 가격과 판매 구성은 출시 시점에 확정되며, 확정 전까지 이 페이지에는 판매 가격을 적지 않습니다.</p>
+        </details>
+        <details class="faq__item">
+          <summary>세무 자문을 받을 수 있나요?</summary>
+          <p>아닙니다. 이 자료는 교육·참고용 계산 도구와 가이드이며 세무 자문이나 신고 대행이 아닙니다. 모든 숫자는 2026년 12월 2일 국회 의결안과 2026년 현행 세법을 기준으로 하며, 공포 법률본과 시행령에 따라 달라질 수 있습니다.</p>
+        </details>
+      </div>
+    </section>
+
+    <section aria-labelledby="other-title">
+      <h2 id="other-title">이미 판매 중인 다른 자료</h2>
+      <div class="other">
+        <p><strong>직장인 퀀트 백테스트 툴킷</strong>은 양도세와 다른 주제(이동평균선·RSI 백테스트)로 지금 판매 중입니다. 한국어판은 크몽(29,000원~), 영문판은 Gumroad에 있습니다.</p>
+        <p><a href="/toolkit/">퀀트 툴킷 구성·가격 보기</a> · <a href="https://kmong.com/gig/894187" target="_blank" rel="noopener">크몽에서 보기</a></p>
+      </div>
+    </section>
+
+    <div class="legal">
+      <strong>안내</strong> · 이 페이지는 출시 전 안내 페이지이며, 현재 판매하는 양도세 상품은 없습니다. 양도세 절세 체크리스트와 수치는 2026-12-02 국회 의결안과 2026년 현행 세법을 기준으로 정리한 교육·참고용 자료이고 세무 자문이 아닙니다. 투자 판단과 신고 결과는 본인에게 있습니다.
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap fin">
+    <span>© 2026 Owen Research · owen-yc.github.io</span>
+    <span><a href="/">홈</a> · <a href="/about/">소개</a> · <a href="/privacy/">개인정보처리방침</a> · <a href="/feed.xml">RSS</a></span>
+  </div>
+</footer>
+</body>
+</html>

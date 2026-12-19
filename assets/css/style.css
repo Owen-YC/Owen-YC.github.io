@@ -707,3 +707,21 @@ body.has-ads .ad-slot { display: block; }
 .footer-legal a { color: #94a3b8; font-weight: 600; }
 .footer-legal a:hover { color: #e2e8f0; }
 .footer-legal span { color: #475569; }
+
+/* 2026-12-20: 문맥 내부링크(.ctx) · 카테고리 읽기 순서(.cat-path) · 허브/최신판 안내 */
+.ctx { margin: 34px 0 6px; padding: 18px 20px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); }
+.ctx__label { margin: 0 0 8px !important; font-size: 11px; font-weight: 800; letter-spacing: .12em; color: var(--gold-deep); }
+.ctx__list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.ctx__list li { margin: 0; padding: 10px 0 0; border-top: 1px solid var(--line); line-height: 1.55; }
+.ctx__list li:first-child { padding-top: 0; border-top: 0; }
+.ctx__list li a { font-size: 14.5px; }
+.ctx__list li span { display: block; margin-top: 2px; font-size: 12.5px; color: var(--muted); letter-spacing: -.01em; }
+.cat-path { margin: 30px 0 0; padding: 20px 22px; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); }
+.cat-path__kicker { margin: 0 0 6px !important; font-size: 10.5px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: var(--gold-deep); }
+.cat-path__title { margin: 0 0 6px !important; font-size: 19px !important; line-height: 1.4; letter-spacing: -.03em; color: var(--ink); }
+.cat-path__lead { margin: 0 0 10px !important; font-size: 13.5px; line-height: 1.7; color: var(--muted); }
+.cat-path__list { margin: 0; padding-left: 20px; font-size: 14px; line-height: 1.9; color: var(--gold-deep); font-weight: 700; }
+.cat-path__list a { color: var(--ink); }
+.cat-path__list a:hover { color: var(--gold-deep); }
+@media (max-width: 700px) { .ctx, .cat-path { padding: 16px; } .cat-path__title { font-size: 17px !important; } }
+@media print { .ctx, .cat-path { display: none !important; } }

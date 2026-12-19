@@ -5,7 +5,7 @@
 
 - 사이트: https://owen-yc.github.io/
 - 언어: 한국어 (ko-KR)
-- 최근 발행: 2026-12-19 · 이 파일 갱신: 2026-12-19
+- 최근 발행: 2026-12-19 · 이 파일 갱신: 2026-12-20
 - 운영: 개인이 쓰는 학습·리서치 기록. 특정 종목의 매수·매도 권유가 아니고, 수치는 작성 시점 기준입니다.
 
 ## Core Research Posts
@@ -25,7 +25,7 @@
 - [마이크론 매출 3배, 그런데 비트는 25%만 늘었습니다](https://owen-yc.github.io/posts/micron-mu-q1fy27-price-driven-20261214/): 마이크론이 12월 17일 미국 장 마감 뒤 2027회계연도 1분기 실적을 냅니다.
 - [전세대출 마감은 12월 31일, 만기 2월이면 12월 16일입니다](https://owen-yc.github.io/posts/jeonse-loan-2027-one-house-20261214/): 2027년 1월 1일부터 수도권·규제지역 아파트를 세 주고 실거주한 적 없는 1주택자의 전세대출 보증이 막힙니다.
 - [오라클 14일 밤, 6,640억 달러 잔고보다 1,691억 달러 빚](https://owen-yc.github.io/posts/oracle-orcl-q2fy27-preview-20261213/): 오라클이 12월 14일 미국 장 마감 뒤 2027회계연도 2분기 실적을 냅니다.
-- [🧾 연금저축 900만 원, 148만 원이 아닌 이유](https://owen-yc.github.io/posts/yearend-credit-limit-20261213/): 2026년 귀속 연금저축·IRP 세액공제의 실제 한도는 그해 결정세액입니다.
+- [연금저축 900만 원 세액공제, 148만 원이 아닌 이유 (결정세액 계산)](https://owen-yc.github.io/posts/yearend-credit-limit-20261213/): 2026년 귀속 연금저축·IRP 세액공제의 실제 한도는 그해 결정세액입니다.
 - [코어위브 매출 13조와 빚 88조, AI 인프라 병목은 GPU가 아니었습니다](https://owen-yc.github.io/posts/coreweave-crwv-40-20261212/): 코어위브는 2026년 12월 11일 40.75달러로 마감했습니다.
 - [종부세 12월 15일 납부 마감, 공시가 26억이 갈림길인 이유](https://owen-yc.github.io/posts/jongbuse-2026-14eok-20261212/): 2026년 종부세 납부·분납 신청은 12월 15일까지입니다.
 - [SK하이닉스 83조 벌고도 -8%, 다음 주 20조 방파제가 사라집니다](https://owen-yc.github.io/posts/sk-hynix-000660-buyback-20261211/): 2026년 3분기 SK하이닉스 영업이익은 83조 3,338억 원, 영업이익률 80%로 사상 최대입니다.
@@ -74,6 +74,7 @@
 
 - [사이트 소개](https://owen-yc.github.io/about/): 무엇을 어떤 순서로 쓰는지, 제휴 고지와 정정 원칙
 - [Toolkit](https://owen-yc.github.io/toolkit/): 리서치에 쓰는 도구와 템플릿
+- [양도세 절세 키트 (출시 준비 중)](https://owen-yc.github.io/tax-kit/): 양도세 절세 체크리스트 13항목 무료 공개와 2027 주택·2026 미국주식 시뮬레이터 준비 현황
 - [English toolkit](https://owen-yc.github.io/en/toolkit/): English landing page
 - [제휴·광고 안내](https://owen-yc.github.io/sponsor/): 브랜드 리서치 노트·자료 지면·제휴·단독 스폰서 게재 형식과 표기 원칙
 - [개인정보처리방침](https://owen-yc.github.io/privacy/): 쿠키·광고 고지와 맞춤 광고 거부 경로, 제휴 프로그램 목록

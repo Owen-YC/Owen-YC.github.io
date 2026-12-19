@@ -373,7 +373,7 @@
 
 <h2 id="sec-9" style="margin:46px 0 18px 0">그래서 2027년에 무엇을 확인하면 되나요?</h2>
 <p style="margin:0 0 18px 0;line-height:1.85">첫째, 주민등록초본으로 실제 거주기간을 확인합니다. 둘째, 양도가액이 12억 원과 30억 원 중 어디에 걸리는지 봅니다. 셋째, 조정대상지역 여부와 주택 수를 셉니다. 넷째, 잔금일을 언제로 잡을지 정합니다.</p>
-<p style="margin:0 0 18px 0;line-height:1.85">숫자를 직접 굴려 보시려면 <a href="https://owen-yc.github.io/toolkit/" style="color:#1d4ed8;font-weight:700">백테스트 툴킷</a>과 <a href="https://owenresearch.gumroad.com/l/ai-credit-checklist" style="color:#1d4ed8;font-weight:700">무료 체크리스트</a>를 쓰시면 됩니다. 양도세율과 공제율을 바꿔 넣으면 해별 세액이 바로 나옵니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">내 집 숫자로 계산해 보실 때는 <a href="https://owen-yc.github.io/tax-kit/" style="color:#1d4ed8;font-weight:700">양도세 절세 시뮬레이터(출시 준비 중)</a> 구성을 먼저 보시고, <a href="https://owen-yc.github.io/tax-kit/#checklist" style="color:#1d4ed8;font-weight:700">무료 체크리스트 13항목</a>으로 2027년 주택 양도세 6항목을 미리 점검해 두시면 좋습니다. 시뮬레이터는 2026~2029년 세금을 비교하도록 만들고 있습니다.</p>
 <p style="margin:0 0 18px 0;line-height:1.85">함께 보시면 좋은 글도 남겨 둡니다. <a href="https://owen-yc.github.io/posts/jongbuse-2026-14eok-20261212/" style="color:#1d4ed8;font-weight:700">종부세 12월 15일 마감과 공시가 26억</a>, <a href="https://owen-yc.github.io/posts/us-stock-tax-deadline-20261217/" style="color:#1d4ed8;font-weight:700">미국주식 양도세 12월 29일 마감</a>, <a href="https://owen-yc.github.io/posts/jeonse-loan-2027-one-house-20261214/" style="color:#1d4ed8;font-weight:700">전세대출 2027년 1월 제한</a>입니다.</p>
 
 <div class="keybox" style="background:#f7f9fc;border:1px solid #e3e8ef;border-radius:14px;padding:20px 22px;margin:30px 0 10px 0">
@@ -735,10 +735,11 @@
 <p style="margin:0;font-size:16px;line-height:1.8">2월 28일은 법이 정한 마지막 날이지, 여유 있는 날이 아닙니다. 회사에 내는 연말정산 서류가 1월 말에서 2월 초에 끝나니, 12월에 은행 앱에서 미리 등록해 두는 쪽이 안전합니다.</p>
 </div>
 
-<div style="margin:30px 0 10px 0;position:relative;width:100%;aspect-ratio:16/9;background:#0f172a;border-radius:12px;overflow:hidden">
-<iframe src="https://www.youtube.com/embed/RHyNa1eVvqg" title="12월 31일 집 사면 월세 세액공제 187만 원 증발 (오웬 리서치)" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe>
+<div style="margin:30px 0 22px 0;padding:18px 20px;border:1px solid #dbe3ee;border-radius:12px;background:#f7f9fc">
+<p style="margin:0 0 8px;font-size:12px;font-weight:800;letter-spacing:.08em;color:#1c4e8c">공식 안내 · 주택마련저축 소득공제</p>
+<p style="margin:0 0 8px;font-size:15.5px;line-height:1.75;color:#0f172a">청약통장 소득공제의 대상자·한도·필요 서류는 국세청 <a href="https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=239022" target="_blank" rel="noopener" style="color:#1d4ed8;font-weight:700">주택마련저축 소득공제 안내</a>와 KB국민은행 <a href="https://oland.kbstar.com/quics?page=C066839" target="_blank" rel="noopener" style="color:#1d4ed8;font-weight:700">주택청약 소득공제 안내</a>에서 직접 확인하실 수 있습니다.</p>
+<p style="margin:0;font-size:14px;line-height:1.7;color:#475569">이 글의 청약통장 소득공제를 따로 다룬 영상은 아직 없습니다. 위 두 공식 안내와 아래 계산으로 확인해 주세요.</p>
 </div>
-<p style="margin:0 0 22px 0;font-size:13px;color:#8a8a8a;line-height:1.6">12월 31일에 사면 세액공제가 사라지는 구조를 40초로 정리했습니다 (오웬 리서치, 2026-12-05)</p>
 
 <h2 id="sec-5" style="margin:46px 0 18px 0">통장을 버릴까 고민된다면</h2>
 <div style="background:#eef4fc;border-radius:12px;padding:14px 18px;margin:0 0 18px 0"><span style="background:#1c4e8c;color:#fff;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:800">쉽게 말하면</span> <span style="font-size:15px;color:#0f172a">해지하면 그해 공제가 사라지고, 5년 안에 해지하면 지난 공제의 6%까지 다시 냅니다. 버리는 결정에도 청구서가 붙어요.</span></div>
@@ -763,7 +764,7 @@
 <h2 id="sec-6" style="margin:46px 0 18px 0">오늘 확인할 네 가지</h2>
 <p style="margin:0 0 18px 0;line-height:1.85">여기까지 읽으셨다면 손댈 곳은 네 군데입니다. 첫째, 통장 거래내역에서 2026년 입금 누계를 봅니다. 선납분도 입금일이 올해면 포함입니다. 둘째, 300만 원에서 그 금액을 뺀 나머지를 계산합니다.</p>
 <p style="margin:0 0 18px 0;line-height:1.85">셋째, 은행 앱에서 소득공제 등록 여부를 확인하고 안 됐으면 지금 등록합니다. 넷째, 12월 31일 현재 세대주인지 주민등록등본으로 확인합니다. 이 네 가지가 끝나면 2027년 2월 연말정산은 자동으로 따라옵니다.</p>
-<p style="margin:0 0 18px 0;line-height:1.85">숫자를 직접 굴려 보고 싶으시면 자체 계산 시트와 같은 기준으로 만든 <a href="https://owen-yc.github.io/toolkit/" style="color:#1d4ed8;font-weight:700">백테스트 툴킷</a>을 쓰고 있습니다. 공제액과 세율을 바꿔 넣으면 내 구간의 절세액이 바로 나옵니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">세금 계산 자료는 <a href="https://owen-yc.github.io/tax-kit/" style="color:#1d4ed8;font-weight:700">양도세 절세 키트 준비 현황</a>에 모아 두었습니다. 2026년 해외주식 7항목과 2027년 주택 6항목은 <a href="https://owen-yc.github.io/tax-kit/#checklist" style="color:#1d4ed8;font-weight:700">무료 세금 체크리스트 13항목</a>으로 지금 볼 수 있고, 양도세 시뮬레이터는 출시를 준비하고 있습니다.</p>
 <p style="margin:0 0 18px 0;line-height:1.85">청약과 세금을 책으로 한 번 정리하고 싶다면 <a href="https://link.coupang.com/a/jceP9tWwMK" style="color:#1d4ed8;font-weight:700" rel="sponsored nofollow noopener">부동산 상식사전</a> 같은 기본서가 도움이 됩니다. 이 링크는 쿠팡 파트너스 활동의 일환으로 일정액의 수수료를 제공받습니다.</p>
 
 <div class="keybox" style="background:#f7f9fc;border:1px solid #e3e8ef;border-radius:14px;padding:20px 22px;margin:30px 0 10px 0">
@@ -2105,7 +2106,7 @@
 ]]></content:encoded>
     </item>
     <item>
-      <title>🧾 연금저축 900만 원, 148만 원이 아닌 이유</title>
+      <title>연금저축 900만 원 세액공제, 148만 원이 아닌 이유 (결정세액 계산)</title>
       <link>https://owen-yc.github.io/posts/yearend-credit-limit-20261213/</link>
       <guid isPermaLink="true">https://owen-yc.github.io/posts/yearend-credit-limit-20261213/</guid>
       <pubDate>Sun, 13 Dec 2026 09:40:00 +0900</pubDate>
@@ -2214,10 +2215,10 @@
 <p style="margin:0;line-height:1.85;color:#3f3f46">댓글로 1번 또는 2번을 남겨 주세요. 어느 쪽이 많은지 궁금합니다.</p>
 </blockquote>
 <div style="margin:26px 0 10px 0;padding:18px 20px;background:#f8fafc;border:1px solid #e3e8ef;border-radius:12px">
-<p style="margin:0 0 8px 0;font-weight:800;color:#0f172a;font-size:15px">국세청 숫자를 직접 검증하는 도구</p>
-<p style="margin:0 0 10px 0;line-height:1.8;color:#475569;font-size:14.5px">이 글의 계산을 내 숫자로 다시 해 보고 싶다면 백테스트 스타터 킷과 무료 체크리스트를 쓰시면 됩니다. 외부 결제 페이지로 이동하는 링크입니다.</p>
-<p style="margin:0 0 6px 0;font-size:14.5px"><a href="https://owen-yc.github.io/toolkit/" target="_blank" rel="noopener" style="color:#0b5cd5;font-weight:700;text-decoration:underline">퀀트 백테스트 툴킷 보기 (깃허브 페이지로 이동)</a></p>
-<p style="margin:0;font-size:14.5px"><a href="https://owenresearch.gumroad.com/l/ai-credit-checklist" target="_blank" rel="noopener" style="color:#0b5cd5;font-weight:700;text-decoration:underline">무료 체크리스트 받기 (Gumroad 결제 페이지로 이동)</a></p>
+<p style="margin:0 0 8px 0;font-weight:800;color:#0f172a;font-size:15px">세금 계산을 내 숫자로 확인하려면</p>
+<p style="margin:0 0 10px 0;line-height:1.8;color:#475569;font-size:14.5px">양도세 절세 체크리스트 13항목은 지금 무료로 볼 수 있고, 2026~2029년 주택 양도세와 2026년 미국주식 양도세를 계산하는 시뮬레이터는 출시 준비 중입니다.</p>
+<p style="margin:0 0 6px 0;font-size:14.5px"><a href="https://owen-yc.github.io/tax-kit/#checklist" style="color:#0b5cd5;font-weight:700;text-decoration:underline">무료 세금 체크리스트 13항목 보기 (사이트 안내 페이지)</a></p>
+<p style="margin:0;font-size:14.5px"><a href="https://owen-yc.github.io/tax-kit/" style="color:#0b5cd5;font-weight:700;text-decoration:underline">양도세 절세 키트 준비 현황 보기 (출시 준비 중)</a></p>
 </div>
 <p style="margin:0 0 6px 0;line-height:1.85">12월에 한 번 계산해 두면 2월 급여명세서가 달라집니다. <strong>공감(❤️)</strong> 한 번 부탁드립니다.</p>
 <p style="margin:0 0 22px 0;line-height:1.85">연말정산 숫자를 매년 챙겨 보실 분은 <strong>[+이웃추가]</strong> 해두시면 놓치지 않고 받아보실 수 있습니다.</p>
@@ -2914,7 +2915,7 @@
 <p style="margin:0 0 10px 0;font-size:14.5px"><a href="https://bestmore.net/click.php?m=kbbook&amp;a=A100710997&amp;l=9999&amp;l_cd1=3&amp;l_cd2=0&amp;tu=https%3A%2F%2Fsearch.kyobobook.co.kr%2Fsearch%3Fkeyword%3D%25EC%2597%25B0%25EB%25A7%2590%25EC%25A0%2595%25EC%2582%25B0" target="_blank" rel="sponsored nofollow noopener" style="color:#0b5cd5;font-weight:700;text-decoration:underline">교보문고에서 연말정산 책 찾아보기</a></p>
 <p style="margin:0;font-size:12.5px;color:#8a8a8a;line-height:1.7">이 포스팅은 제휴 활동의 일환으로, 링크를 통한 구매 시 일정액의 수수료를 제공받습니다. 책 가격과 조건은 달라지지 않습니다.</p>
 </div>
-<p style="margin:0 0 18px 0;line-height:1.8;font-size:14.5px;color:#475569">함께 읽으면 좋은 글 · <a href="https://owen-yc.github.io/posts/yearend-rent-tax-credit-20261209/" style="color:#0b5cd5;font-weight:700">월세 187만 원에 연금 198만 원, 12월 31일까지 385만 원</a> · <a href="https://owen-yc.github.io/posts/year-end-preview-2026/" style="color:#0b5cd5;font-weight:700">연말정산 미리보기, 환급액 뒤집는 2주 순서</a></p>
+<p style="margin:0 0 18px 0;line-height:1.8;font-size:14.5px;color:#475569">함께 읽으면 좋은 글 · <a href="https://owen-yc.github.io/posts/yearend-rent-tax-credit-20261209/" style="color:#0b5cd5;font-weight:700">월세 187만 원에 연금 198만 원, 12월 31일까지 385만 원</a> · <a href="https://owen-yc.github.io/posts/yearend-preview-2026-d3-20261215/" style="color:#0b5cd5;font-weight:700">연말정산 미리보기 12월 18일 종료, IRP 입금은 12월 31일까지</a></p>
 ]]></content:encoded>
     </item>
     <item>
@@ -3287,9 +3288,9 @@
 <p style="margin:0 0 18px 0;line-height:1.85">계약금은 돌려받지 못합니다. 푸르지오는 9,379만 6,000원, 천왕역 84A는 1억 730만 원입니다. 천왕역은 재당첨 10년도 남습니다.</p>
 
 <div style="background:#f7f9fc;border:1px solid #e3e8ef;border-radius:14px;padding:20px 22px;margin:34px 0">
-<p style="font-weight:800;margin:0 0 8px;color:#0f172a">청약 전에 계산기를 켜 두신다면</p>
-<p style="margin:0 0 10px;line-height:1.85;color:#334155">미국·한국 주식과 매크로 데이터를 직접 검증하는 백테스트 스타터 킷을 만들어 뒀습니다. 부동산과 금리 숫자를 같은 방식으로 굴려 보고 싶을 때 쓰시면 됩니다.</p>
-<p style="margin:0;line-height:1.9"><a href="https://owen-yc.github.io/toolkit/" style="color:#1d4ed8;font-weight:700">백테스트 툴킷 보기</a> · <a href="https://owenresearch.gumroad.com/l/ai-credit-checklist" style="color:#1d4ed8;font-weight:700">무료 체크리스트 받기</a></p>
+<p style="font-weight:800;margin:0 0 8px;color:#0f172a">청약 전에 함께 보면 좋은 글</p>
+<p style="margin:0 0 10px;line-height:1.85;color:#334155">무순위청약으로 당첨된 뒤 나중에 팔 때 양도세가 궁금하다면 2027년 양도세 개정안과 무료 세금 체크리스트를 함께 보세요.</p>
+<p style="margin:0;line-height:1.9"><a href="https://owen-yc.github.io/posts/capital-gains-tax-2027-residence-20261219/" style="color:#1d4ed8;font-weight:700">2027년 양도세 8,135만 원과 1억 4,777만 원</a> · <a href="https://owen-yc.github.io/tax-kit/#checklist" style="color:#1d4ed8;font-weight:700">무료 세금 체크리스트 13항목</a></p>
 </div>
 <p style="margin:0 0 18px 0;line-height:1.85">이사 날짜를 잡으셨다면 포장이사 무료 견적을 한 번 비교해 보세요. <a href="https://dbdbdeep.com/ma/link.php?lncd=S00280362TC06113258G" style="color:#1d4ed8;font-weight:700" rel="sponsored nofollow noopener">모두이사 견적 비교</a>이고, 19세 미만과 제주는 대상이 아닙니다.</p>
 <p style="margin:0 0 18px 0;line-height:1.85">등기와 세금 흐름을 한 번에 정리하고 싶으면 <a href="https://link.coupang.com/a/jceP9tWwMK" style="color:#1d4ed8;font-weight:700" rel="sponsored nofollow noopener">부동산 상식사전</a> 같은 기본서가 도움이 됩니다. 위 링크는 쿠팡 파트너스 활동의 일환으로 일정액의 수수료를 제공받습니다.</p>
@@ -5309,7 +5310,7 @@
 <p style="margin:0 0 18px 0;line-height:1.85">로또라고 부르는 순간 계산이 멈춥니다. 계약금 8,414만 원은 입장료이고, 진짜 값은 30일 뒤에 청구되는 7억 5,724만 원입니다.</p>
 <p style="margin:0 0 18px 0;line-height:1.85">저라면 발표 전에 은행 세 곳에 같은 질문을 던져두겠습니다. 등기 상태, 적용 LTV, 소득 기준 한도. 이 세 답이 5억이면 도전이고 8억이면 구경입니다.</p>
 <div style="background:#0f172a;border-radius:14px;padding:22px 24px;margin:30px 0"><p style="margin:0 0 10px;color:#f5f1e8;font-weight:900;font-size:17px">여러분의 선택은?</p><p style="margin:0 0 6px;color:#d7dce6;line-height:1.9">1번 · 계약금 8,414만 원 있으면 일단 넣는다</p><p style="margin:0 0 12px;color:#d7dce6;line-height:1.9">2번 · 잔금 5억 원이 확인되기 전엔 넣지 않는다</p><p style="margin:0;color:#9aa4b6;font-size:13.5px">댓글로 1번, 2번 남겨주시면 제가 계산한 자금 점검표를 답글로 정리해 드립니다.</p></div>
-<div style="border-top:1px solid #e6eaf1;margin:34px 0 0;padding-top:22px"><p style="margin:0 0 10px;font-weight:800;color:#0f172a">함께 보면 좋은 글</p><p style="margin:0 0 6px"><a href="https://owen-yc.github.io/posts/ria-2026-12-31/" style="color:#0b5cd5">RIA 12월 31일 종료, 세금 165만 vs 385만 계산</a></p><p style="margin:0"><a href="https://owen-yc.github.io/posts/year-end-preview-2026/" style="color:#0b5cd5">연말정산 미리보기 12월 18일 마감, 환급액이 갈리는 지점</a></p></div>
+<div style="border-top:1px solid #e6eaf1;margin:34px 0 0;padding-top:22px"><p style="margin:0 0 10px;font-weight:800;color:#0f172a">함께 보면 좋은 글</p><p style="margin:0 0 6px"><a href="https://owen-yc.github.io/posts/ria-2026-12-31/" style="color:#0b5cd5">RIA 12월 31일 종료, 세금 165만 vs 385만 계산</a></p><p style="margin:0"><a href="https://owen-yc.github.io/posts/yearend-preview-2026-d3-20261215/" style="color:#0b5cd5">연말정산 미리보기 12월 18일 종료, IRP 입금은 12월 31일까지</a></p></div>
 <div style="background:#fbfaf7;border:1px solid #ece5d8;border-radius:12px;padding:18px 20px;margin:30px 0"><p style="margin:0 0 8px;font-weight:800;color:#0f172a">계약서 쓰기 전에 한 번 읽어볼 책</p><p style="margin:0 0 10px;line-height:1.8;font-size:14.5px">「부동산 상식사전」(길벗, 백영록, 19,800원). 등기와 대출, 세금 용어가 한 권에 정리돼 있습니다.</p><p style="margin:0;font-size:14.5px"><a href="https://link.coupang.com/a/jceP9tWwMK" target="_blank" rel="noopener sponsored nofollow" style="color:#0b5cd5;font-weight:700;text-decoration:underline">부동산 상식사전 보러 가기</a></p></div>
 <p style="margin:34px 0 8px;line-height:1.85">줍줍은 신청이 아니라 자금 싸움입니다. 계약금이 보이면 잔금을 먼저 계산해 보세요.</p><p style="margin:0 0 6px;line-height:1.85">도움이 되셨다면 <b>공감(❤️)</b> 한 번 부탁드립니다.</p><p style="margin:0 0 26px;line-height:1.85">30대 직장인 시선으로 뜯어보는 청약과 절세 이야기는 <b>[+이웃추가]</b> 해두시면 매일 받아보실 수 있습니다.</p>
 <p style="margin:0 0 6px;font-size:12.5px;color:#8a8a8a;line-height:1.7">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
