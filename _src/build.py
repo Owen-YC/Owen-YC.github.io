@@ -1497,6 +1497,8 @@ def page(title, description, path, body, active="", og="og-default.jpg", og_type
 <meta name="naver-site-verification" content="57b816941fe70c7ab2275f8553a9a2671ac0565d" />
 {extra_head}
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5651900488317668" crossorigin="anonymous"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-1EP7489XVQ"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-1EP7489XVQ');</script>
 {ld}
 </head>
 <body>
