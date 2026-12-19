@@ -68,6 +68,13 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://owen-yc.github.io/posts/asml-euv-monopoly-20261219/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image><image:loc>https://owen-yc.github.io/assets/images/og-asml-20261219.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://owen-yc.github.io/posts/capital-gains-tax-2027-residence-20261219/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
