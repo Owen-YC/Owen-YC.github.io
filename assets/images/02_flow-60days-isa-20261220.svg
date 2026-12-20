@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 800" width="1240" height="800" font-family="Pretendard, Noto Sans KR, sans-serif">
+<rect width="1240" height="800" fill="#FFFFFF"/>
+<text x="40" y="52" font-size="33" font-weight="800" fill="#0F2136">ISA 만기에서 연금계좌까지, 60일 안에 끝내야 합니다</text>
+<text x="40" y="88" font-size="20" fill="#6E7884">소득세법 제59조의3·시행령 제118조의2 · 만기일부터 60일 이내 · 2026-12-20 기준</text>
+<line x1="40" y1="112" x2="1200" y2="112" stroke="#DEE4EC" stroke-width="2"/>
+<g>
+  <rect x="40" y="136" width="250" height="250" rx="14" fill="#EEF4FC"/>
+  <text x="62" y="176" font-size="20" font-weight="800" fill="#1C4E8C">1단계</text>
+  <text x="62" y="222" font-size="26" font-weight="900" fill="#0F2136">ISA 만기</text>
+  <text x="62" y="262" font-size="17" fill="#334155">의무가입 3년을 채우고</text>
+  <text x="62" y="290" font-size="17" fill="#334155">계약기간이 끝난 날</text>
+  <text x="62" y="336" font-size="16" fill="#1C4E8C">3년이 지나면 계약이 남아도</text>
+  <text x="62" y="360" font-size="16" fill="#1C4E8C">해지·납입한 날이 만기예요</text>
+</g>
+<path d="M298 260 L334 260" stroke="#1C4E8C" stroke-width="3"/><path d="M328 251 L340 260 L328 269" fill="#1C4E8C"/>
+<g>
+  <rect x="344" y="136" width="250" height="250" rx="14" fill="#FEF7DC"/>
+  <text x="366" y="176" font-size="20" font-weight="800" fill="#8A6D1D">2단계</text>
+  <text x="366" y="222" font-size="26" font-weight="900" fill="#0F2136">60일 이내</text>
+  <text x="366" y="262" font-size="17" fill="#6B5A1F">만기일부터 달력일로 60일</text>
+  <text x="366" y="290" font-size="17" fill="#6B5A1F">해지일이 아니라 만기일 기준</text>
+  <text x="366" y="336" font-size="16" fill="#8A6D1D">60일째가 휴일이면</text>
+  <text x="366" y="360" font-size="16" fill="#8A6D1D">다음 영업일까지 인정</text>
+</g>
+<path d="M602 260 L638 260" stroke="#8A6D1D" stroke-width="3"/><path d="M632 251 L644 260 L632 269" fill="#8A6D1D"/>
+<g>
+  <rect x="648" y="136" width="250" height="250" rx="14" fill="#F2F9F6"/>
+  <text x="670" y="176" font-size="20" font-weight="800" fill="#0A6B4A">3단계</text>
+  <text x="670" y="222" font-size="26" font-weight="900" fill="#0F2136">연금계좌 입금</text>
+  <text x="670" y="262" font-size="17" fill="#0A6B4A">연금저축이나 IRP에 납입</text>
+  <text x="670" y="290" font-size="17" fill="#0A6B4A">'ISA 만기 전환'으로 접수</text>
+  <text x="670" y="336" font-size="16" fill="#0A8058">단순 계좌이체는</text>
+  <text x="670" y="360" font-size="16" fill="#0A8058">인정되지 않을 수 있어요</text>
+</g>
+<path d="M906 260 L942 260" stroke="#0A8058" stroke-width="3"/><path d="M936 251 L948 260 L936 269" fill="#0A8058"/>
+<g>
+  <rect x="952" y="136" width="248" height="250" rx="14" fill="#F2EFFA"/>
+  <text x="974" y="176" font-size="20" font-weight="800" fill="#4B3A86">4단계</text>
+  <text x="974" y="222" font-size="26" font-weight="900" fill="#0F2136">세액공제</text>
+  <text x="974" y="262" font-size="17" fill="#4B3A86">입금한 해 연말정산에서</text>
+  <text x="974" y="290" font-size="17" fill="#4B3A86">추가 한도 최대 300만 원</text>
+  <text x="974" y="336" font-size="16" fill="#4B3A86">기본 900만 원과 별도</text>
+  <text x="974" y="360" font-size="16" fill="#4B3A86">최대 1,200만 원까지</text>
+</g>
+<g>
+  <rect x="40" y="410" width="560" height="150" rx="14" fill="#F7F9FC" stroke="#E3E8EF"/>
+  <text x="64" y="448" font-size="19" font-weight="800" fill="#0F2136">추가 한도 = 전환금액 10% · 최대 300만 원</text>
+  <text x="64" y="488" font-size="17" fill="#475569">3,000만 원을 옮기면 300만 원이 한도 상한</text>
+  <text x="64" y="526" font-size="28" font-weight="900" fill="#1C4E8C">16.5% 구간이면 49만 5,000원</text>
+</g>
+<g>
+  <rect x="620" y="410" width="580" height="150" rx="14" fill="#F7F9FC" stroke="#E3E8EF"/>
+  <text x="644" y="448" font-size="19" font-weight="800" fill="#0F2136">공제 대상</text>
+  <text x="644" y="488" font-size="17" fill="#475569">기본 한도 900만 원 + ISA 추가 300만 원</text>
+  <text x="644" y="526" font-size="28" font-weight="900" fill="#0A8058">1,200만 원 → 198만 원</text>
+</g>
+<g>
+  <rect x="40" y="580" width="1160" height="150" rx="14" fill="#0F2137"/>
+  <text x="64" y="618" font-size="15" font-weight="800" fill="#E9C46A">진짜 마감은 둘 중 이른 쪽</text>
+  <text x="64" y="656" font-size="21" font-weight="800" fill="#FFFFFF">60일과 12월 31일 가운데 이른 날이 마감입니다. 11월 2일 만기면 60일은 2027년 1월 1일이지만</text>
+  <text x="64" y="690" font-size="21" font-weight="800" fill="#FFFFFF">2026년 귀속으로 받으려면 12월 31일 전에 연금계좌에 들어가야 합니다.</text>
+  <text x="64" y="716" font-size="15" fill="#A0AEBE">자료: 소득세법 제59조의3·시행령 제118조의2 제3항, 국세청 연금계좌 세액공제 안내 · 2026-12-20</text>
+</g>
+</svg>
