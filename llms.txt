@@ -12,7 +12,8 @@
 
 최신 글이 위에 옵니다. 각 링크는 본문·표·차트·FAQ가 있는 단일 글 페이지입니다.
 
-- [ISA 만기 연금전환, 60일과 12월 31일은 다른 마감입니다](https://owen-yc.github.io/posts/isa-maturity-pension-transfer-20261220/): ISA 의무가입 3년을 채우고 만기가 된 계좌의 잔액을 만기일부터 60일 안에 연금저축이나 IRP로 옮기면, 옮긴 금액의 10%와 300만 원 가운데 적은 금액이 그해 연금계좌 세액공제 한도에 더해집니다.
+- [브렌트유 $90 돌파, 진짜 뇌관은 코어위브 5년 CDS 1,077bp](https://owen-yc.github.io/posts/hormuz-oil-90-ai-credit-cds-20261220/): 호르무즈 해협 통항이 전쟁 전의 80%까지 돌아왔다고 미국 국무장관이 12월 20일 말했습니다.
+- [ISA 만기 연금전환, 60일과 12월 31일은 다른 마감입니다](https://owen-yc.github.io/posts/isa-maturity-pension-transfer-20261220/): ISA 만기 후 60일은 연금계좌 전환 가능 기간입니다.
 - [ASML 매출 36% 늘었는데 주가는 28% 빠졌습니다](https://owen-yc.github.io/posts/asml-euv-monopoly-20261219/): ASML은 2026년 3분기 매출 116억 6,200만 유로(전년 대비 +55%)와 영업이익률 44.4%를 냈고, 한 해 가이던스를 440억~450억 유로로 올려 잡았습니다.
 - [2027년 양도세 8,135만 원, 2029년 1억 4,777만 원입니다](https://owen-yc.github.io/posts/capital-gains-tax-2027-residence-20261219/): 2026년 12월 2일 국회를 통과한 소득세법 개정안은 주택 양도소득세를 2027년, 2028년, 2029년에 걸쳐 바꿉니다.
 - [엔비디아 순이익 1,833억 달러, 255억 달러는 주식에서 나왔습니다](https://owen-yc.github.io/posts/nvidia-q3-fy27-earnings-quality-20261218/): 엔비디아는 2026회계연도 3분기에 매출 1,158억 달러(+103%)와 순이익 653억 달러를 냈습니다.
