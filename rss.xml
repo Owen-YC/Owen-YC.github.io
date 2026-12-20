@@ -16,7 +16,7 @@
     <ttl>120</ttl>
     <atom:link href="https://owen-yc.github.io/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>ISA 만기 3,000만 원, 60일 넘기면 49만 5,000원 날립니다</title>
+      <title>ISA 만기 연금전환, 60일과 12월 31일은 다른 마감입니다</title>
       <link>https://owen-yc.github.io/posts/isa-maturity-pension-transfer-20261220/</link>
       <guid isPermaLink="true">https://owen-yc.github.io/posts/isa-maturity-pension-transfer-20261220/</guid>
       <pubDate>Sun, 20 Dec 2026 09:55:00 +0900</pubDate>
@@ -32,8 +32,8 @@
       <category>60일</category>
       <category>과세이연</category>
       <category>절세</category>
-      <description>ISA 의무가입 3년을 채우고 만기가 된 계좌의 잔액을 만기일부터 60일 안에 연금저축이나 IRP로 옮기면, 옮긴 금액의 10%와 300만 원 가운데 적은 금액이 그해 연금계좌 세액공제 한도에 더해집니다. 3,000만 원을 옮겨 300만 원을 채우면 총급여 5,500만 원 이하 구간에서 49만 5,000원, 이미 채운 900만 원과 합치면 198만 원이 됩니다. 그런데 세액공제는 연금계좌에 돈이 들어온 날이 속한 해에 붙기 때문에, 12월에 만기된 ISA는 12월 31일 전에 옮기는지 1월로 넘기는지에 따라 귀속 연도가 갈립니다. 60일 계산표와 금융사별 12월 31일 마감 시각, 60일을 넘겼을 때의 세금까지 1차 법령 숫자로 계산했습니다.</description>
-      <content:encoded><![CDATA[<p class="article-dek" style="font-size:19px;font-weight:700;color:#0f172a;line-height:1.75">ISA 의무가입 3년을 채우고 만기가 된 계좌의 잔액을 만기일부터 60일 안에 연금저축이나 IRP로 옮기면, 옮긴 금액의 10%와 300만 원 가운데 적은 금액이 그해 연금계좌 세액공제 한도에 더해집니다. 3,000만 원을 옮겨 300만 원을 채우면 총급여 5,500만 원 이하 구간에서 49만 5,000원, 이미 채운 900만 원과 합치면 198만 원이 됩니다. 그런데 세액공제는 연금계좌에 돈이 들어온 날이 속한 해에 붙기 때문에, 12월에 만기된 ISA는 12월 31일 전에 옮기는지 1월로 넘기는지에 따라 귀속 연도가 갈립니다. 60일 계산표와 금융사별 12월 31일 마감 시각, 60일을 넘겼을 때의 세금까지 1차 법령 숫자로 계산했습니다.</p>
+      <description>ISA 만기 후 60일은 연금계좌 전환 가능 기간입니다. 12월 31일은 2026년 귀속 기준이지 전환 기한이 아닙니다. 3,000만 원을 옮기면 추가 공제 대상 한도는 최대 300만 원이고, 지방소득세를 포함한 최대 추가 절세액은 조건에 따라 49만 5천 원 또는 39만 6천 원입니다.</description>
+      <content:encoded><![CDATA[<p class="article-dek" style="font-size:19px;font-weight:700;color:#0f172a;line-height:1.75">ISA 만기 후 60일은 연금계좌 전환 가능 기간입니다. 12월 31일은 2026년 귀속 기준이지 전환 기한이 아닙니다. 3,000만 원을 옮기면 추가 공제 대상 한도는 최대 300만 원이고, 지방소득세를 포함한 최대 추가 절세액은 조건에 따라 49만 5천 원 또는 39만 6천 원입니다.</p>
 
 <p style="margin:0 0 18px 0;line-height:1.7;font-size:14px;color:#64748b">기준일 2026년 12월 20일 · 읽는 시간 13분 · 소득세법 제59조의3, 시행령 제118조의2·제40조의2, 조세특례제한법 제91조의18, 국세청 연금소득 안내(2026-12-20)</p>
 
@@ -67,7 +67,7 @@
 <div style="background:#f2effa;border-radius:12px;padding:16px 10px"><div style="font-size:26px;font-weight:900;color:#4b3a86">60일</div><div style="font-size:13px;color:#4b3a86;margin-top:4px">만기일부터<br>연금계좌 납입 기한</div></div>
 </div>
 
-<figure style="margin:0 0 10px 0"><img decoding="async" height="1080" src="https://owen-yc.github.io/assets/images/01_thumb-isa-20261220.webp" alt="ISA 만기 3,000만 원을 60일 안에 연금으로 옮기지 않으면 추가 세액공제 49만 5,000원을 못 받는다는 표지" loading="lazy" width="1080" style="width:100%;height:auto"><figcaption style="font-size:13px;color:#8a8a8a;line-height:1.6;margin-top:2px">ISA 만기 3,000만 원, 60일을 넘기면 추가 세액공제를 못 받습니다 (표지: 직접 제작)</figcaption></figure>
+<figure style="margin:0 0 10px 0"><img decoding="async" height="1080" src="https://owen-yc.github.io/assets/images/01_thumb-isa-20261220.webp" alt="ISA 만기 연금전환: 60일은 전환 기간, 12월 31일은 해당 연도 귀속 기준" loading="lazy" width="1080" style="width:100%;height:auto"><figcaption style="font-size:13px;color:#8a8a8a;line-height:1.6;margin-top:2px">ISA 만기 3,000만 원, 60일을 넘기면 추가 세액공제를 못 받습니다 (표지: 직접 제작)</figcaption></figure>
 
 <p style="margin:0 0 18px 0;line-height:1.7;font-size:16px;color:#4a4a4a">이 글에는 제휴 링크와 무료 세금 체크리스트·출시 준비 중 자료 안내 링크가 포함되어 있습니다. 링크를 통해 구매·신청하셔도 이용 가격은 달라지지 않습니다.</p>
 
