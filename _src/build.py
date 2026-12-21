@@ -407,7 +407,7 @@ POSTS = [
         dek="2027년 1월 1일부터 국민연금 보험료율이 10%가 되고 장기요양보험료율이 0.9994%가 됩니다. 건강보험료율은 7.19%로 동결이지만 장기요양보험료가 건강보험료의 13.90%로 오르면서 근로자 부담 네 항목 합계는 9.7174%에서 9.9947%로 올라갑니다. 보수월액 300만 원이면 한 달 8,320원, 12개월 단순 환산 9만 9,840원이 더 빠지고 회사도 같은 금액을 더 냅니다. 고용보험 2.0%는 시행령이 아직 공포되지 않아 반영하지 않았습니다. 확정된 세 줄과 미확정 한 줄을 나눠 계산했습니다.",
         category="money-life",
         date="2026-12-16T12:10:00+09:00",
-        updated="2026-12-20T22:59:00+09:00",
+        updated="2026-12-21T23:57:00+09:00",
         hero="01_thumb-social-20261216.webp",
         hero_alt="2027년 1월 급여명세서에서 달라지는 네 항목. 건강보험료는 그대로인데 8,320원이 더 빠진다",
         og="og-4insure-20261216.jpg",
@@ -416,7 +416,7 @@ POSTS = [
         summary="2027년 1월 1일부터 국민연금 보험료율이 9.5퍼센트에서 10퍼센트로 오릅니다. 근로자 몫은 4.75퍼센트에서 5퍼센트가 됩니다. 건강보험료율은 7.19퍼센트로 동결됐지만 장기요양보험료율이 0.9448퍼센트에서 0.9994퍼센트로 오르면서 건강보험료에 13.90퍼센트를 곱해 함께 걷는 장기요양보험료가 늘어납니다. 근로자 급여에서 빠지는 네 항목 요율 합계는 2026년 9.7174퍼센트에서 2027년 9.9947퍼센트로 0.2773퍼센트포인트 오릅니다. 보수월액 300만 원 기준 공제액은 29만 1,520원에서 29만 9,840원으로 월 8,320원, 12개월 단순 환산 9만 9,840원 늘어납니다. 국민연금과 장기요양 인상분만 보면 사업주도 월 8,320원 늘어 양쪽 합계는 16,640원입니다. 고용보험 실업급여 보험료율 2.0퍼센트는 시행령 개정안이 입법예고만 마친 상태라 2026년 12월 16일 법령 본문은 1천분의 18입니다. 확정되면 300만 원 기준 3,000원이 더 늘어 증가액은 1만 1,320원이 됩니다. 2027년 7월에는 기준소득월액 상한이 다시 고시됩니다.",
         faq=[
             ("건강보험료율이 동결됐는데 왜 1월 급여가 줄어드나요?",
-             "건강보험료와 함께 걷는 장기요양보험료율이 올랐기 때문입니다. 장기요양보험료는 건강보험료에 정해진 비율을 곱해 계산합니다. 2026년은 13.14퍼센트이고 2027년은 13.90퍼센트입니다. 건강보험료가 월 10만 원이면 장기요양보험료가 약 1만 3,140원에서 약 1만 3,890원이 됩니다(10원 미만 제외)."),
+             "건강보험료와 함께 걷는 장기요양보험료율이 올랐기 때문입니다. 장기요양보험료는 건강보험료에 정해진 비율을 곱해 계산합니다. 2026년은 13.14퍼센트이고 2027년은 13.90퍼센트(0.9994% ÷ 7.19%)입니다. 건강보험료가 월 10만 원이면 장기요양보험료가 약 1만 3,140원에서 약 1만 3,890원이 됩니다(10원 미만 제외, 750원 증가)."),
             ("월급 300만 원이면 2027년에 얼마가 더 빠지나요?",
              "보수월액 300만 원 기준으로 2026년 29만 1,520원에서 2027년 29만 9,840원이 됩니다. 한 달 8,320원이고 같은 조건이 12개월 이어지면 9만 9,840원입니다. 국민연금이 7,500원 늘고 장기요양이 820원 늘어난 값입니다. 건강보험과 고용보험은 요율이 같아 금액이 변하지 않습니다."),
             ("고용보험료도 2027년에 오르나요?",
@@ -1007,14 +1007,14 @@ POSTS = [
         tags=["공지", "블로그 안내", "시리즈 허브", "미국증시", "청약", "연말정산"],
         pinned=True,
         notice=True,
-        summary="블로그 소개, 네 갈래 시리즈 지도, 읽는 순서, 이웃추가 안내.",
+        summary="블로그 소개, 네 갈래 시리즈 지도, 읽는 순서, 새 글 받는 방법.",
         faq=[
             ("이 블로그는 어떤 글을 올리나요?",
              "네 갈래다. 한 종목을 5년으로 뜯는 종목분석, 금리·유가·수급으로 미장을 읽는 GLOBAL MACRO와 AI·SEMICON, 생애최초 청약과 최소 필요 현금을 계산하는 REAL ESTATE, 연말정산과 절세·카드·생활 금융을 다루는 MONEY·LIFE. 예측보다 어떤 숫자를 어떤 순서로 확인하면 덜 흔들리는지를 남긴다."),
             ("처음 왔다면 어떤 글부터 읽어야 하나요?",
              "공지 다음에 미 국채 5%와 반도체 급등을 다룬 미장 리서치 노트, 그다음 12월 연말정산 4계명 순서다. 세 편이면 이 블로그가 무엇을 하는 곳인지 감이 온다. 그 뒤에는 관심 카테고리 하나만 골라 매일 아침 열어 보면 된다."),
             ("새 글은 어떻게 받나요?",
-             "RSS 리더에서 owen-yc.github.io/feed.xml 을 구독하면 새 글이 올라올 때 바로 받는다. 네이버 블로그(blog.naver.com/cjfdl41)에서도 같은 글을 연재하며, 이웃추가를 해두면 알림으로 온다."),
+             "RSS 리더에서 owen-yc.github.io/feed.xml 을 구독하면 새 글이 올라올 때 바로 받는다. 네이버 블로그(blog.naver.com/cjfdl41)에서도 같은 글을 연재한다. 이 사이트는 검색과 아카이브에 강한 미러다."),
             ("광고나 제휴 링크가 들어 있나요?",
              "일부 글에는 트레이딩뷰 제휴 링크가 포함된다. 링크를 통한 유료 가입 시 수수료를 받지만 이용 가격은 달라지지 않는다. 어떤 글에도 특정 종목의 매수·매도 권유는 쓰지 않는다."),
         ],
@@ -1455,7 +1455,7 @@ META_OVERRIDES = {
     },
     "four-insurance-2027-paycheck-20261216": {
         "meta_title": "2027년 4대보험: 월급 300만 원이면 8,320원 더 빠집니다",
-        "meta_desc": "2027년 1월 국민연금 요율 10%, 장기요양보험료율 0.9994%로 근로자 부담은 월 8,320원 늘어납니다. 건강보험료율 동결과 미확정 고용보험 2.0%까지 급여명세서 3줄로 정리했습니다.",
+        "meta_desc": "2027년 1월 국민연금 요율 10%, 장기요양보험료율 0.9994%로 보수월액 300만 원 기준 근로자 부담은 월 8,320원 늘어납니다. 건강보험료율 동결과 미확정 고용보험 2.0%까지 급여명세서 3줄로 정리했습니다.",
     },
     "us-stock-tax-deadline-20261217": {
         "meta_title": "미국주식 양도세 12월 29일 마감, 12월 30일 밤 팔면 2027년 세금",
@@ -2229,37 +2229,151 @@ TAX_AFF_NOTE = ("이 글에는 제휴 링크와 무료 세금 체크리스트·�
                 "유튜브 채널 링크가 포함되어 있습니다. 링크를 통해 구매·가입하셔도 이용 가격은 달라지지 않습니다.")
 
 
+# ------------------------------------------------- 주제별 수익화 매칭 (2026-12-21)
+# 원칙: 글의 문제 해결에 직접 돕는 상품·공식 안내만 노출한다. 없는 상품 URL을 만들지 않는다.
+TOPIC_REVENUE_BY_SLUG = {
+    "four-insurance-2027-paycheck-20261216": "payroll",
+    "gohyang-donation-card-25-20261211": "gohyang",
+    "us-stock-tax-deadline-20261217": "us-stock-tax",
+    "us-stock-tax-dec30-2026": "us-stock-tax",
+    "ria-2026-12-31": "us-stock-tax",
+    "capital-gains-tax-2027-residence-20261219": "capital-gains-tax",
+    "jongbuse-2026-14eok-20261212": "jongbuse",
+}
+
+PAYROLL_INFO_URL = "https://www.4insure.or.kr/pbiz/feii/inscIntroView.do"
+NPS_BASIS_URL = "https://nps.or.kr/pnsinfo/ntpsklg/getOHAF0038M0.do"
+NHIS_URL = "https://www.nhis.or.kr/"
+GOHYANG_URL = "https://www.ilovegohyang.go.kr/"
+APPLYHOME_URL = "https://www.applyhome.co.kr/"
+HOMETAX_URL = "https://www.hometax.go.kr/"
+
+
+def revenue_topic(p):
+    """글 주제별 수익화 분기: 세금·연말정산/부동산 클러스터를 주제 단위로 세분화한다."""
+    if p["slug"] in TOPIC_REVENUE_BY_SLUG:
+        return TOPIC_REVENUE_BY_SLUG[p["slug"]]
+    if p["category"] == "money-life":
+        return "year-end"
+    if p["category"] == "real-estate":
+        return "real-estate"
+    return "market"
+
+
+def _has_affiliate_link(p):
+    raw = read(os.path.join("content", p["body"]))
+    return bool(re.search(r"bestmore\.net|link\.coupang\.com|coupang\.com|linkprice\.com|tradingview\.com|aff_id=1176684|dbdbdeep\.com", raw))
+
+
+def aff_note_for(p):
+    """본문 하단 제휴 고지. 주제별 수익화 박스와 문구를 일치시킨다."""
+    topic = revenue_topic(p)
+    if not revenue_on(p):
+        return "이 글에는 트레이딩뷰(TradingView) 제휴 링크가 포함되어 있으며, 링크를 통한 유료 가입 시 일정 수수료를 지급받습니다. 이용 가격은 달라지지 않습니다."
+    if topic in ("us-stock-tax", "capital-gains-tax"):
+        return TAX_AFF_NOTE
+    if topic == "payroll":
+        return "이 글 본문에는 제휴 링크가 없으며, 공식 기관 안내 링크와 이어지는 글 링크가 포함되어 있습니다."
+    if topic == "gohyang":
+        return "이 글에는 제휴 링크와 공식 기부처·연말정산 안내 링크가 포함되어 있습니다. 링크를 통해 구매·신청하셔도 이용 가격은 달라지지 않습니다."
+    if topic == "jongbuse":
+        return "이 글에는 제휴 링크와 공식 세금 조회 경로·이어지는 글 안내 링크가 포함되어 있습니다. 링크를 통해 구매·신청하셔도 이용 가격은 달라지지 않습니다."
+    if topic == "year-end":
+        if _has_affiliate_link(p):
+            return "이 글에는 제휴 링크와 연말정산 총정리 허브 안내 링크가 포함되어 있습니다. 링크를 통해 구매·신청하셔도 이용 가격은 달라지지 않습니다."
+        return "이 글 본문에는 제휴 링크가 없으며, 연말정산 총정리 허브 등 이어지는 글 링크가 포함되어 있습니다."
+    if topic == "real-estate":
+        return "이 글에는 제휴 링크와 공식 기관·이어지는 글 안내 링크가 포함되어 있습니다. 링크를 통해 구매·신청하셔도 이용 가격은 달라지지 않습니다."
+    return p.get("aff_note") or "이 글에는 트레이딩뷰·쿠팡 파트너스·디비디비딥 제휴 링크와 크몽·Gumroad 등 자체 자료 판매 링크, 유튜브 채널 링크가 포함되어 있습니다. 링크를 통해 구매·신청하셔도 이용 가격은 달라지지 않습니다."
+
+
+def _rev_free_card(href, tag, title, desc, cta, external=False):
+    target = ' target="_blank" rel="noopener"' if external else ""
+    return (f'<a class="revbox__item" href="{href}"{target}>\n'
+            f'        <span class="revbox__tag">{tag}</span>\n'
+            f'        <span class="revbox__title">{title}</span>\n'
+            f'        <span class="revbox__desc">{desc}</span>\n'
+            f'        <span class="revbox__go">{cta} <span class="revbox__arrow">→</span></span>\n'
+            f'      </a>')
+
+
 def build_revenue_inline(p, body_html):
     """본문 중간 수익화 박스.
-    세금·연말정산/부동산 클러스터는 /tax-kit/ 준비 페이지와 무료 체크리스트를,
-    종목분석·반도체·매크로 글은 퀀트 툴킷(크몽 1호·Gumroad)을 노출한다."""
-    partner = CAT_PARTNER.get(p["category"])
+    주제별 매칭: 급여·4대보험=공단 안내, 고향사랑기부=공식 기부처·연말정산 허브,
+    미국주식 양도세·부동산 양도세=양도세 체크리스트·시뮬레이터, 종부세=공식 조회·부동산 세금 허브,
+    연말정산·절세=연말정산 총정리 허브, 청약·대출=청약홈, 종목분석·반도체·매크로=퀀트 툴킷."""
+    topic = revenue_topic(p)
+    partner = CAT_PARTNER.get(p["category"]) if topic in ("market", "real-estate") else None
     if partner and partner["href"] in body_html:
         partner = None  # 본문에 이미 같은 제휴 링크가 있으면 중복 노출하지 않는다
 
-    is_tax = is_tax_cluster(p)
-    if is_tax:
-        hub_path = ("/posts/capital-gains-tax-2027-residence-20261219/"
-                    if p["category"] == "real-estate" else "/posts/year-end-tax-2026/")
-        hub_label = "부동산 세금·대출 허브" if p["category"] == "real-estate" else "연말정산 총정리 허브"
-        free_item = f'''<a class="revbox__item" href="{TAX_CHECKLIST_PATH}">
-        <span class="revbox__tag">무료</span>
-        <span class="revbox__title">양도세 절세 체크리스트 13항목</span>
-        <span class="revbox__desc">2026년 12월 29일 전 해외주식 7항목과 2027년 주택 양도세 6항목을 한 장으로 정리했습니다.</span>
-        <span class="revbox__go">무료 체크리스트 바로 보기 <span class="revbox__arrow">→</span></span>
-      </a>'''
-        paid_item = f'''<div class="revbox__item">
-        <span class="revbox__tag">출시 준비 중</span>
-        <span class="revbox__title">양도세 절세 시뮬레이터</span>
-        <span class="revbox__desc">2027 주택 개정안과 2026 미국주식 양도세를 내 숫자로 계산하는 가이드 12쪽·시뮬레이터·Python 계산기입니다. 지금은 출시 준비 중이며 판매 링크는 아직 없습니다.</span>
-        <span class="revbox__gos">
-          <a class="revbox__go" href="{TAX_KIT_PATH}">구성·준비 현황 보기 <span class="revbox__arrow">→</span></a>
-          <a class="revbox__go" href="{hub_path}">{hub_label} <span class="revbox__arrow">→</span></a>
-        </span>
-      </div>'''
-        lead = "이 글의 숫자를 직접 확인해 보시겠다면, 같은 기준으로 정리한 세금 체크리스트와 준비 중인 자료, 영상 채널을 함께 두었습니다."
-        disc = "제휴 링크와 무료 체크리스트·출시 준비 중 자료 안내 링크가 포함되어 있습니다. 링크를 통해 구매·가입하셔도 이용 가격은 달라지지 않습니다."
-    else:
+    paid_item = ""
+    show_tax_sim = False
+
+    if topic == "payroll":
+        kicker = "공단 조회 · 급여 확인"
+        lead = "1월 명세서와 이 글의 숫자를 맞춰 보시려면, 공단 조회 경로와 이어지는 글을 함께 두었습니다."
+        free_item = (_rev_free_card(PAYROLL_INFO_URL, "공식", "4대사회보험 정보연계센터",
+                                    "가입 유형과 기준소득월액, 보험료율을 직접 확인할 수 있습니다.", "공단 조회 화면 보기", external=True)
+                     + "\n      " +
+                     _rev_free_card(NPS_BASIS_URL, "공식", "국민연금공단 보험료 산정 기준",
+                                    "기준소득월액과 국민연금 보험료율 적용 기준을 확인할 수 있습니다.", "국민연금공단 안내 보기", external=True))
+        disc = "이 글 본문에는 제휴 링크가 없으며, 공식 기관 안내 링크와 이어지는 글 링크가 포함되어 있습니다."
+    elif topic == "gohyang":
+        kicker = "공식 기부처 · 연말정산"
+        lead = "기부 버튼을 누르기 전에 공식 기부처와 연말정산 확인 순서를 함께 두었습니다."
+        free_item = (_rev_free_card(GOHYANG_URL, "공식", "고향사랑e음",
+                                    "기부 신청과 답례품, 기부 내역은 고향사랑e음에서 확인할 수 있습니다.", "고향사랑e음 보기", external=True)
+                     + "\n      " +
+                     _rev_free_card("/posts/year-end-tax-2026/", "무료", "2026 연말정산 총정리 허브",
+                                    "세액공제·카드 소득공제·연금계좌를 한 순서로 정리했습니다.", "연말정산 허브 보기"))
+        disc = "제휴 링크와 공식 기부처·연말정산 안내 링크가 포함되어 있습니다. 링크를 통해 구매·신청하셔도 이용 가격은 달라지지 않습니다."
+    elif topic == "us-stock-tax":
+        kicker = "양도세 체크"
+        lead = "해외주식 손익통산과 증권사별 마감을 직접 확인하시려면 같은 기준으로 정리한 체크리스트를 쓰시면 됩니다."
+        free_item = _rev_free_card("/tax-kit/#checklist", "무료", "양도세 절세 체크리스트 13항목",
+                                   "2026년 12월 29일 전 해외주식 7항목(손익통산·마감)과 2027년 주택 양도세 6항목을 한 장으로 정리했습니다.",
+                                   "무료 체크리스트 바로 보기")
+        show_tax_sim = True
+        disc = "제휴 링크와 무료 세금 체크리스트·출시 준비 중 자료 안내 링크가 포함되어 있습니다. 링크를 통해 구매·가입하셔도 이용 가격은 달라지지 않습니다."
+    elif topic == "capital-gains-tax":
+        kicker = "양도세 체크"
+        lead = "2027년 양도세 개정안과 주택 양도세를 직접 확인하시려면 같은 기준으로 정리한 체크리스트를 쓰시면 됩니다."
+        free_item = _rev_free_card("/tax-kit/#checklist", "무료", "양도세 절세 체크리스트 13항목",
+                                   "2027년 주택 양도세 6항목과 2026년 12월 29일 전 해외주식 7항목을 한 장으로 정리했습니다.",
+                                   "무료 체크리스트 바로 보기")
+        show_tax_sim = True
+        disc = "제휴 링크와 무료 세금 체크리스트·출시 준비 중 자료 안내 링크가 포함되어 있습니다. 링크를 통해 구매·가입하셔도 이용 가격은 달라지지 않습니다."
+    elif topic == "jongbuse":
+        kicker = "공식 조회 · 부동산 세금"
+        lead = "신고·납부 전에 공식 세금 조회 경로와 부동산 세금 허브를 함께 두었습니다."
+        free_item = (_rev_free_card(HOMETAX_URL, "공식", "국세청 홈택스",
+                                    "종합부동산세 신고·납부와 조회는 홈택스에서 하실 수 있습니다.", "홈택스 가기", external=True)
+                     + "\n      " +
+                     _rev_free_card("/posts/capital-gains-tax-2027-residence-20261219/", "무료", "부동산 세금·대출 허브",
+                                    "2027년 양도세 개정안과 보유세·대출 계산을 이어서 볼 수 있습니다.", "부동산 세금 허브 보기"))
+        disc = "제휴 링크와 공식 세금 조회 경로·이어지는 글 안내 링크가 포함되어 있습니다. 링크를 통해 구매·신청하셔도 이용 가격은 달라지지 않습니다."
+    elif topic == "year-end":
+        kicker = "연말정산 허브"
+        lead = "이 글의 숫자를 내 경우로 맞춰 보시려면 연말정산 총정리 허브에서 이어지는 계산을 확인하실 수 있습니다."
+        free_item = (_rev_free_card("/posts/year-end-tax-2026/", "무료", "2026 연말정산 총정리 허브",
+                                    "절세 4계명과 연금저축·IRP·ISA, 월세세액공제, 청약통장, 고향사랑기부 계산을 한 순서로 연결했습니다.", "연말정산 허브 보기")
+                     + "\n      " +
+                     _rev_free_card("/category/money-life/", "무료", "MONEY·LIFE 전체 글",
+                                    "절세·연말정산·생활 금융 계산을 모아 두었습니다.", "글 모아보기"))
+        disc = ("제휴 링크와 연말정산 총정리 허브 안내 링크가 포함되어 있습니다. 링크를 통해 구매·신청하셔도 이용 가격은 달라지지 않습니다."
+                if _has_affiliate_link(p) else
+                "이 글 본문에는 제휴 링크가 없으며, 연말정산 총정리 허브 등 이어지는 글 링크가 포함되어 있습니다.")
+    elif topic == "real-estate":
+        kicker = "청약·대출 공식 확인"
+        lead = "청약 일정과 자격, 대출 조건은 공식 공고와 이어지는 계산 글로 확인하실 수 있습니다."
+        free_item = (_rev_free_card(APPLYHOME_URL, "공식", "청약홈",
+                                    "모집공고와 청약 일정, 자격 요건을 직접 확인할 수 있습니다.", "청약홈 가기", external=True)
+                     + "\n      " +
+                     _rev_free_card("/category/real-estate/", "무료", "REAL ESTATE 전체 글",
+                                    "청약·줍줍·최소 필요 현금 계산을 모아 두었습니다.", "부동산 글 모아보기"))
+        disc = "제휴 링크와 공식 기관·이어지는 글 안내 링크가 포함되어 있습니다. 링크를 통해 구매·신청하셔도 이용 가격은 달라지지 않습니다."
+    else:  # market: global-macro · ai-semicon · analyst
         free_item = f'''<a class="revbox__item" href="{GUMROAD_FREE}" target="_blank" rel="noopener">
         <span class="revbox__tag">무료</span>
         <span class="revbox__title">2026 AI 크레딧·공시 체크리스트</span>
@@ -2276,8 +2390,26 @@ def build_revenue_inline(p, body_html):
           <a class="revbox__go" href="/toolkit/">구성·가격 <span class="revbox__arrow">→</span></a>
         </span>
       </div>'''
+        kicker = "자료 · 제휴"
         lead = "이 글의 숫자를 직접 확인해 보시겠다면, 같은 기준으로 만든 자료와 영상 채널을 함께 두었습니다."
         disc = "제휴 링크와 자체 자료 판매 링크가 포함되어 있습니다. 링크를 통해 구매·가입하셔도 이용 가격은 달라지지 않습니다."
+
+    if show_tax_sim:
+        if topic == "capital-gains-tax":
+            hub_path = "/posts/capital-gains-tax-2027-residence-20261219/"
+            hub_label = "부동산 세금·대출 허브"
+        else:
+            hub_path = "/posts/year-end-tax-2026/"
+            hub_label = "연말정산 총정리 허브"
+        paid_item = f'''<div class="revbox__item">
+        <span class="revbox__tag">출시 준비 중</span>
+        <span class="revbox__title">양도세 절세 시뮬레이터</span>
+        <span class="revbox__desc">2027 주택 개정안과 2026 미국주식 양도세를 내 숫자로 계산하는 가이드 12쪽·시뮬레이터·Python 계산기입니다. 지금은 출시 준비 중이며 판매 링크는 아직 없습니다.</span>
+        <span class="revbox__gos">
+          <a class="revbox__go" href="{TAX_KIT_PATH}">구성·준비 현황 보기 <span class="revbox__arrow">→</span></a>
+          <a class="revbox__go" href="{hub_path}">{hub_label} <span class="revbox__arrow">→</span></a>
+        </span>
+      </div>'''
 
     partner_html = ""
     if partner:
@@ -2295,7 +2427,7 @@ def build_revenue_inline(p, body_html):
 
     module = f'''<aside class="revbox" aria-label="이 글과 함께 보는 자료">
   <div class="revbox__head">
-    <span class="revbox__kicker">자료 · 제휴</span>
+    <span class="revbox__kicker">{kicker}</span>
     <p class="revbox__lead">{lead}</p>
   </div>
   <div class="revbox__grid">
@@ -2314,11 +2446,12 @@ def build_revenue_inline(p, body_html):
 
 
 def build_revenue_footer(p):
-    """본문 하단(결론 뒤) 수익화 배너. 세금·부동산 클러스터는 /tax-kit/와 무료 체크리스트로 분기한다."""
-    if is_tax_cluster(p):
+    """본문 하단(결론 뒤) 자료 안내 배너. 주제별로 공식 확인 경로만 연결한다."""
+    topic = revenue_topic(p)
+    if topic in ("us-stock-tax", "capital-gains-tax"):
         hub_path = ("/posts/capital-gains-tax-2027-residence-20261219/"
-                    if p["category"] == "real-estate" else "/posts/year-end-tax-2026/")
-        hub_label = "부동산 세금·대출 허브" if p["category"] == "real-estate" else "연말정산 총정리 허브"
+                    if topic == "capital-gains-tax" else "/posts/year-end-tax-2026/")
+        hub_label = "부동산 세금·대출 허브" if topic == "capital-gains-tax" else "연말정산 총정리 허브"
         return f'''<aside class="revfoot" aria-label="자료 안내">
   <div class="revfoot__body">
     <span class="revfoot__kicker">받아 두실 것</span>
@@ -2329,6 +2462,82 @@ def build_revenue_footer(p):
     <a class="revfoot__btn revfoot__btn--primary" href="{TAX_KIT_PATH}">양도세 절세 키트 (출시 준비 중)</a>
     <a class="revfoot__btn" href="{TAX_CHECKLIST_PATH}">무료 세금 체크리스트 13항목</a>
     <a class="revfoot__btn" href="{hub_path}">{hub_label}</a>
+    <a class="revfoot__btn" href="{YT_KR}" target="_blank" rel="noopener">유튜브 @OwenResearchKR</a>
+    <a class="revfoot__btn" href="{YT_GLOBAL}" target="_blank" rel="noopener">YouTube @OwenResearchGlobal</a>
+  </div>
+  <p class="revfoot__meta">광고·스폰서십 문의는 <a href="/sponsor/">제휴·광고 안내</a>에 정리해 두었습니다.</p>
+</aside>'''
+    if topic == "payroll":
+        return f'''<aside class="revfoot" aria-label="자료 안내">
+  <div class="revfoot__body">
+    <span class="revfoot__kicker">급여명세서 확인</span>
+    <p class="revfoot__title">1월 명세서가 나오면 국민연금·장기요양 두 줄부터</p>
+    <p class="revfoot__text">가입 유형과 기준소득월액은 4대사회보험 정보연계센터에서, 국민연금 산정 기준은 국민연금공단에서, 건강보험·장기요양은 국민건강보험공단에서 확인하실 수 있습니다.</p>
+  </div>
+  <div class="revfoot__actions">
+    <a class="revfoot__btn revfoot__btn--primary" href="{PAYROLL_INFO_URL}" target="_blank" rel="noopener">4대사회보험 정보연계센터</a>
+    <a class="revfoot__btn" href="{NPS_BASIS_URL}" target="_blank" rel="noopener">국민연금공단</a>
+    <a class="revfoot__btn" href="{NHIS_URL}" target="_blank" rel="noopener">국민건강보험공단</a>
+    <a class="revfoot__btn" href="/posts/year-end-tax-2026/">연말정산 총정리 허브</a>
+    <a class="revfoot__btn" href="{YT_KR}" target="_blank" rel="noopener">유튜브 @OwenResearchKR</a>
+  </div>
+  <p class="revfoot__meta">광고·스폰서십 문의는 <a href="/sponsor/">제휴·광고 안내</a>에 정리해 두었습니다.</p>
+</aside>'''
+    if topic == "gohyang":
+        return f'''<aside class="revfoot" aria-label="자료 안내">
+  <div class="revfoot__body">
+    <span class="revfoot__kicker">기부 전에 확인</span>
+    <p class="revfoot__title">공식 기부처에서 신청하고, 세액공제는 연말정산 허브에서</p>
+    <p class="revfoot__text">기부 신청과 답례품은 고향사랑e음에서 확인하실 수 있고, 세액공제와 카드 소득공제의 연결 계산은 연말정산 총정리 허브에 모아 두었습니다.</p>
+  </div>
+  <div class="revfoot__actions">
+    <a class="revfoot__btn revfoot__btn--primary" href="{GOHYANG_URL}" target="_blank" rel="noopener">고향사랑e음</a>
+    <a class="revfoot__btn" href="/posts/year-end-tax-2026/">연말정산 총정리 허브</a>
+    <a class="revfoot__btn" href="/posts/yearend-rent-tax-credit-20261209/">월세 187만 원과 연금 198만 원</a>
+    <a class="revfoot__btn" href="{YT_KR}" target="_blank" rel="noopener">유튜브 @OwenResearchKR</a>
+  </div>
+  <p class="revfoot__meta">광고·스폰서십 문의는 <a href="/sponsor/">제휴·광고 안내</a>에 정리해 두었습니다.</p>
+</aside>'''
+    if topic == "jongbuse":
+        return f'''<aside class="revfoot" aria-label="자료 안내">
+  <div class="revfoot__body">
+    <span class="revfoot__kicker">신고 전에 확인</span>
+    <p class="revfoot__title">종합부동산세는 홈택스에서, 이어지는 계산은 허브에서</p>
+    <p class="revfoot__text">종합부동산세 신고·납부와 조회는 국세청 홈택스에서 하실 수 있습니다. 양도세 개정안과 보유세 계산은 부동산 세금·대출 허브에 모아 두었습니다.</p>
+  </div>
+  <div class="revfoot__actions">
+    <a class="revfoot__btn revfoot__btn--primary" href="{HOMETAX_URL}" target="_blank" rel="noopener">국세청 홈택스</a>
+    <a class="revfoot__btn" href="/posts/capital-gains-tax-2027-residence-20261219/">부동산 세금·대출 허브</a>
+    <a class="revfoot__btn" href="/category/real-estate/">REAL ESTATE 전체 글</a>
+    <a class="revfoot__btn" href="{YT_KR}" target="_blank" rel="noopener">유튜브 @OwenResearchKR</a>
+  </div>
+  <p class="revfoot__meta">광고·스폰서십 문의는 <a href="/sponsor/">제휴·광고 안내</a>에 정리해 두었습니다.</p>
+</aside>'''
+    if topic == "year-end":
+        return f'''<aside class="revfoot" aria-label="자료 안내">
+  <div class="revfoot__body">
+    <span class="revfoot__kicker">이어서 볼 것</span>
+    <p class="revfoot__title">연말정산 숫자는 한 순서로 모아 볼 때 빠짐이 줄어듭니다</p>
+    <p class="revfoot__text">연금저축·IRP·ISA, 월세세액공제, 청약통장, 고향사랑기부, 4대보험까지 연말정산 총정리 허브에서 이어서 확인하실 수 있습니다.</p>
+  </div>
+  <div class="revfoot__actions">
+    <a class="revfoot__btn revfoot__btn--primary" href="/posts/year-end-tax-2026/">연말정산 총정리 허브</a>
+    <a class="revfoot__btn" href="/category/money-life/">MONEY·LIFE 전체 글</a>
+    <a class="revfoot__btn" href="{YT_KR}" target="_blank" rel="noopener">유튜브 @OwenResearchKR</a>
+    <a class="revfoot__btn" href="{YT_GLOBAL}" target="_blank" rel="noopener">YouTube @OwenResearchGlobal</a>
+  </div>
+  <p class="revfoot__meta">광고·스폰서십 문의는 <a href="/sponsor/">제휴·광고 안내</a>에 정리해 두었습니다.</p>
+</aside>'''
+    if topic == "real-estate":
+        return f'''<aside class="revfoot" aria-label="자료 안내">
+  <div class="revfoot__body">
+    <span class="revfoot__kicker">공식 확인</span>
+    <p class="revfoot__title">청약 일정과 자격은 공식 공고에서 먼저 확인하세요</p>
+    <p class="revfoot__text">모집공고와 청약 일정은 청약홈에서 직접 확인하실 수 있고, 청약·줍줍·대출 계산은 REAL ESTATE 전체 글에 모아 두었습니다.</p>
+  </div>
+  <div class="revfoot__actions">
+    <a class="revfoot__btn revfoot__btn--primary" href="{APPLYHOME_URL}" target="_blank" rel="noopener">청약홈</a>
+    <a class="revfoot__btn" href="/category/real-estate/">REAL ESTATE 전체 글</a>
     <a class="revfoot__btn" href="{YT_KR}" target="_blank" rel="noopener">유튜브 @OwenResearchKR</a>
     <a class="revfoot__btn" href="{YT_GLOBAL}" target="_blank" rel="noopener">YouTube @OwenResearchGlobal</a>
   </div>
@@ -2652,10 +2861,10 @@ def build_home():
         <a class="btn btn--ghost" href="/posts/notice-2026/">블로그 안내 보기</a>
       </div>
     </div>
-    <aside class="hero__panel" aria-label="직전 거래일 주요 지표">
+    <aside class="hero__panel" aria-label="2026년 12월 2일 리서치 기록 지표(과거)">
       <div class="panel__head">
-        <span class="panel__title">Market Snapshot</span>
-        <span class="panel__date">2026.12.02 기준</span>
+        <span class="panel__title">Market Snapshot · Archive</span>
+        <span class="panel__date">2026.12.02 기록</span>
       </div>
       <ul class="panel__list">
         <li><span class="panel__label">미 10년물 국채 금리</span><span class="panel__value up">5.05%</span></li>
@@ -2665,7 +2874,7 @@ def build_home():
         <li><span class="panel__label">코스피</span><span class="panel__value">5,348</span></li>
         <li><span class="panel__label">VIX</span><span class="panel__value">19.8</span></li>
       </ul>
-      <p class="panel__note">직전 노트 기준 값입니다. 실시간 시세가 아니며 투자 판단의 근거로 쓰이지 않습니다.</p>
+      <p class="panel__note">2026년 12월 2일 발행 노트에 기록한 과거 지표입니다. 현재 시세가 아니며 투자 판단의 근거로 쓰지 않습니다.</p>
     </aside>
   </div>
 </section>
@@ -2872,11 +3081,7 @@ def build_post(p):
                                        "acceptedAnswer": {"@type": "Answer", "text": a}}
                                       for q, a in p["faq"]]})
 
-    AFF_NOTE = TAX_AFF_NOTE if is_tax_cluster(p) else p.get("aff_note") or ("이 글에는 제휴 링크가 포함되어 있으며, 링크를 통한 구매나 신청 시 일정 수수료를 지급받습니다. 이용 조건과 비용은 달라지지 않습니다."
-                if p.get("no_cta") else
-                ("이 글에는 트레이딩뷰·쿠팡 파트너스·디비디비딥 제휴 링크와 크몽·Gumroad 등 자체 자료 판매 링크, 유튜브 채널 링크가 포함되어 있습니다. 링크를 통해 구매·신청하셔도 이용 가격은 달라지지 않습니다."
-                 if revenue_on(p) else
-                 "이 글에는 트레이딩뷰(TradingView) 제휴 링크가 포함되어 있으며, 링크를 통한 유료 가입 시 일정 수수료를 지급받습니다. 이용 가격은 달라지지 않습니다."))
+    AFF_NOTE = aff_note_for(p)
 
     toc_top = f"""<nav class="toc-top" aria-label="이 글의 목차">
         <div class="toc-top__head">
@@ -3443,6 +3648,8 @@ def build_sitemap():
     rows.append(("/tax-kit/", today, "weekly", "0.8", None))
     rows.append(("/en/toolkit/", today, "weekly", "0.9", None))
     for p in POSTS:
+        if p["slug"] in DEPRECATED_POSTS:
+            continue  # 구버전 중복 글은 canonical이 최신판을 가리키므로 사이트맵에서 제외한다.
         rows.append((f"/posts/{p['slug']}/", p.get("updated", p["date"])[:10], "weekly", "0.9",
                      f"{BASE}/assets/images/{p['og']}"))
     items = ""
