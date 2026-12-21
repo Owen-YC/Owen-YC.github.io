@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 840" width="1240" height="840" font-family="Pretendard, Noto Sans KR, sans-serif">
+<rect width="1240" height="840" fill="#FFFFFF"/>
+<text x="40" y="52" font-size="33" font-weight="800" fill="#0F2136">12월 31일 저당 설정이 2027~2029년 3년을 가릅니다</text>
+<text x="40" y="88" font-size="20" fill="#6E7884">소득세법 제52조 제5항 제3호 개정(의안 2223414) · 2027-01-01 시행 · 경과조치 2026-12-31 · 2026-12-21 기준</text>
+<line x1="40" y1="112" x2="1200" y2="112" stroke="#DEE4EC" stroke-width="2"/>
+<rect x="40" y="136" width="1160" height="190" rx="14" fill="#EEF4FC"/>
+<text x="64" y="174" font-size="20" font-weight="800" fill="#1C4E8C">A. 2026년 12월 31일까지 저당권 설정 + 차입</text>
+<text x="64" y="216" font-size="26" font-weight="900" fill="#0F2136">2027년·2028년·2029년 이자 → 종전 규정 (세대주면 거주 여부와 무관)</text>
+<text x="64" y="256" font-size="18" fill="#334155">1,500만 원 공제 · 26.4% 구간이면 한 해 396만 원, 3년 1,188만 원</text>
+<text x="64" y="292" font-size="18" fill="#1C4E8C">2030년에 내는 이자부터는 기존 대출도 차입자 본인 실거주 요건</text>
+<rect x="40" y="342" width="1160" height="190" rx="14" fill="#FEF7DC"/>
+<text x="64" y="380" font-size="20" font-weight="800" fill="#8A6D1D">B. 2027년 1월 1일 이후 저당권 설정</text>
+<text x="64" y="422" font-size="26" font-weight="900" fill="#0F2136">2027년 이자부터 차입자 본인이 12월 31일 현재 그 집에 살아야 공제</text>
+<text x="64" y="462" font-size="18" fill="#6B5A1F">취학, 질병의 요양, 근무상 형편 등 대통령령으로 정하는 사유는 예외</text>
+<text x="64" y="498" font-size="18" fill="#8A6D1D">실거주 인정 방법과 예외 범위는 시행령에서 정합니다 (아직 확정 전)</text>
+<rect x="40" y="552" width="560" height="120" rx="14" fill="#F7F9FC" stroke="#E3E8EF"/>
+<text x="64" y="588" font-size="18" font-weight="800" fill="#0F2136">공제 대상 주택</text>
+<text x="64" y="622" font-size="24" font-weight="900" fill="#1C4E8C">취득 당시 기준시가 6억 원 이하</text>
+<text x="64" y="652" font-size="16" fill="#475569">2024-01-01 이후 취득분부터 5억 → 6억 원</text>
+<rect x="620" y="552" width="580" height="120" rx="14" fill="#F7F9FC" stroke="#E3E8EF"/>
+<text x="644" y="588" font-size="18" font-weight="800" fill="#0F2136">공제 한도</text>
+<text x="644" y="622" font-size="24" font-weight="900" fill="#0A8058">600만 원 ~ 2,000만 원</text>
+<text x="644" y="652" font-size="16" fill="#475569">상환기간 · 고정금리 · 비거치식 분할상환 조건별</text>
+<rect x="40" y="692" width="1160" height="110" rx="14" fill="#0F2137"/>
+<text x="64" y="728" font-size="15" font-weight="800" fill="#E9C46A">기준일은 계약일도 잔금일도 아닙니다</text>
+<text x="64" y="762" font-size="21" font-weight="800" fill="#FFFFFF">등기부에 찍히는 저당권 설정일입니다. 잔금을 12월 30일에 내도 설정 등기가 1월로 넘어가면 B로 가요.</text>
+<text x="64" y="790" font-size="15" fill="#A0AEBE">자료: 재정경제부 2026 세제개편안 재경위 통과 보도자료(11-30), 국회 의안정보시스템 의안 2223414(12-02 원안가결, 12-21 공포 전)</text>
+</svg>
