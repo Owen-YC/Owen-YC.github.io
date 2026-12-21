@@ -74,6 +74,13 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://owen-yc.github.io/posts/nscale-monarch-anthropic-20261221/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image><image:loc>https://owen-yc.github.io/assets/images/og-nscale-20261221.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://owen-yc.github.io/posts/mortgage-interest-deduction-20261221/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
