@@ -5,8 +5,17 @@
   <link href="https://owen-yc.github.io/feed.xml" rel="self"/>
   <link href="https://owen-yc.github.io/"/>
   <id>https://owen-yc.github.io/</id>
-  <updated>2026-12-22T09:50:00+09:00</updated>
+  <updated>2026-12-22T17:10:00+09:00</updated>
   <author><name>Owen</name><uri>https://owen-yc.github.io/about/</uri></author>
+  <entry>
+    <title>수출통제 현대화법 331-0, SK하이닉스가 5.21% 빠진 까닭</title>
+    <link href="https://owen-yc.github.io/posts/export-controls-modernization-act-20261222/"/>
+    <id>https://owen-yc.github.io/posts/export-controls-modernization-act-20261222/</id>
+    <updated>2026-12-22T17:10:00+09:00</updated>
+    <published>2026-12-22T17:10:00+09:00</published>
+    <summary>미 하원이 2026년 12월 21일 수출통제 현대화법(S.6088)을 331 대 0으로 통과시켰습니다. 상원은 12월 20일 구두 동의로 넘겼고, 12월 22일 현재 대통령 서명만 남았습니다. 법안은 AI 칩을 restricted와 covered 두 계층으로 나누고, 동맹국의 대중 장비 수출통제를 150일 안에 맞추라고 요구합니다. 그런데도 12월 22일 SK하이닉스는 5.21%, 삼성전자는 3.61% 빠졌습니다. 법문의 예외 조항과 12월 22일 종가를 나란히 놓고, 331 대 0의 무게가 어디에 실렸는지 정리했습니다.</summary>
+    <category term="AI·SEMICON"/>
+  </entry>
   <entry>
     <title>총급여 5,000만 원이면 병원비 150만 원은 세액공제 0원입니다</title>
     <link href="https://owen-yc.github.io/posts/medical-expense-credit-20261222/"/>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 860" width="1240" height="860" font-family="Pretendard, Noto Sans KR, sans-serif">
+<rect width="1240" height="860" fill="#F8F9FC"/>
+<text x="40" y="52" font-size="33" font-weight="800" fill="#14213A">수출통제 현대화법은 세 갈래로 작동합니다</text>
+<text x="40" y="88" font-size="19" fill="#64748B">S.6088 · 2026-12-20 상원 구두 동의 · 12-21 하원 331 대 0 · 대통령 서명 대기 · 2026-12-22 기준</text>
+<line x1="40" y1="112" x2="1200" y2="112" stroke="#E2E8F0" stroke-width="2"/>
+<rect x="40" y="136" width="370" height="310" rx="14" fill="#EEF4FC"/>
+<text x="64" y="176" font-size="18" font-weight="800" fill="#0F766E">1 · AI OVERWATCH (칩)</text>
+<text x="64" y="232" font-size="40" font-weight="900" fill="#14213A">restricted 21,000</text>
+<text x="64" y="264" font-size="16" fill="#64748B">TPP 기준 · covered는 4,800 이상</text>
+<text x="64" y="306" font-size="17" fill="#263244">· restricted: 중국 내 기업 라이선스 거부</text>
+<text x="64" y="336" font-size="17" fill="#263244">· covered: 15일 전 의회 통보</text>
+<text x="64" y="366" font-size="17" fill="#263244">· 중국·마카오 출하 미국의 50% 이하</text>
+<text x="64" y="396" font-size="17" fill="#263244">· 18개월 뒤 기준 변경 가능</text>
+<text x="64" y="426" font-size="15" fill="#64748B">S.6088 제2조</text>
+<rect x="435" y="136" width="370" height="310" rx="14" fill="#FEF7DC"/>
+<text x="459" y="176" font-size="18" font-weight="800" fill="#B45309">2 · MATCH (장비)</text>
+<text x="459" y="232" font-size="40" font-weight="900" fill="#14213A">150일</text>
+<text x="459" y="264" font-size="16" fill="#64748B">동맹국 정렬 인증 · 1회 90일 연장</text>
+<text x="459" y="306" font-size="17" fill="#263244">· 안 맞추면 동맹산 장비에도 미국 관할</text>
+<text x="459" y="336" font-size="17" fill="#263244">· 판매와 서비스(유지·보수) 모두 허가</text>
+<text x="459" y="366" font-size="17" fill="#263244">· DUV 침지·TSV·하이브리드 본딩</text>
+<text x="459" y="396" font-size="17" fill="#263244">· 기존 외국계 공장은 예외</text>
+<text x="459" y="426" font-size="15" fill="#64748B">S.6088 제3조 · 5년 일몰</text>
+<rect x="830" y="136" width="370" height="310" rx="14" fill="#F2F9F6"/>
+<text x="854" y="176" font-size="18" font-weight="800" fill="#0F766E">3 · CHIP SECURITY (추적)</text>
+<text x="854" y="232" font-size="40" font-weight="900" fill="#14213A">1년</text>
+<text x="854" y="264" font-size="16" fill="#64748B">270일 규정 초안 · 210일 의회 보고</text>
+<text x="854" y="306" font-size="17" fill="#263244">· 내보낸 AI 칩에 보안 장치 의무</text>
+<text x="854" y="336" font-size="17" fill="#263244">· 위치 확인·핑 검증·정기 감사</text>
+<text x="854" y="366" font-size="17" fill="#263244">· 원격 접근 규정은 60일</text>
+<text x="854" y="396" font-size="17" fill="#263244">· 벌금 상한 120만 달러·소추 10년</text>
+<text x="854" y="426" font-size="15" fill="#64748B">S.6088 제4조</text>
+<rect x="40" y="466" width="1160" height="148" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="64" y="500" font-size="20" font-weight="800" fill="#14213A">법안 제정 뒤 시계</text>
+<rect x="64" y="518" width="176" height="76" rx="10" fill="#EEF4FC"/><text x="80" y="548" font-size="17" font-weight="800" fill="#0F766E">+60일</text><text x="80" y="574" font-size="15" fill="#263244">원격 접근 규정</text>
+<rect x="250" y="518" width="176" height="76" rx="10" fill="#EEF4FC"/><text x="266" y="548" font-size="17" font-weight="800" fill="#0F766E">+90일</text><text x="266" y="574" font-size="15" fill="#263244">장비 목록 제출</text>
+<rect x="436" y="518" width="176" height="76" rx="10" fill="#FEF7DC"/><text x="452" y="548" font-size="17" font-weight="800" fill="#B45309">+150일</text><text x="452" y="574" font-size="15" fill="#263244">동맹 인증</text>
+<rect x="622" y="518" width="176" height="76" rx="10" fill="#EEF4FC"/><text x="638" y="548" font-size="17" font-weight="800" fill="#0F766E">+180일</text><text x="638" y="574" font-size="15" fill="#263244">AI 승리 전략</text>
+<rect x="808" y="518" width="176" height="76" rx="10" fill="#F2F9F6"/><text x="824" y="548" font-size="17" font-weight="800" fill="#0F766E">+1년</text><text x="824" y="574" font-size="15" fill="#263244">칩 보안 시행</text>
+<rect x="994" y="518" width="182" height="76" rx="10" fill="#F2F9F6"/><text x="1010" y="548" font-size="17" font-weight="800" fill="#0F766E">+18개월</text><text x="1010" y="574" font-size="15" fill="#263244">기준 조정 가능</text>
+<rect x="40" y="634" width="1160" height="112" rx="14" fill="#0F2137"/>
+<text x="64" y="670" font-size="15" font-weight="800" fill="#E9C46A">한국 메모리에 미치는 직접 효과</text>
+<text x="64" y="706" font-size="23" font-weight="800" fill="#FFFFFF">삼성·SK하이닉스 중국 기존 공장은 MATCH법 예외입니다</text>
+<text x="64" y="734" font-size="15" fill="#A0AEBE">남은 관문은 2026-12-31 만료되는 미국산 장비 연간 반입 허가입니다</text>
+<text x="40" y="790" font-size="17" fill="#475569">자료: S.6088 제2·3·4조, 미 하원 외교위 보도자료(2026-12-21), 미 하원 기록(Roll Call 382) · 자체 정리</text>
+<text x="40" y="822" font-size="17" fill="#475569">법안은 2026-12-22 기준 대통령 서명 전입니다. 서명일에 따라 위 날짜가 달라집니다.</text>
+</svg>
