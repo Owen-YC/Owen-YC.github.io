@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 760" width="1240" height="760" font-family="Pretendard, Noto Sans KR, sans-serif">
+<rect width="1240" height="760" fill="#F8F9FC"/>
+<text x="40" y="52" font-size="33" font-weight="800" fill="#14213A">교육비 세액공제, 지급일과 지급처부터 갈립니다</text>
+<text x="40" y="88" font-size="20" fill="#64748B">2026년 귀속 · 소득세법 제59조의4 제3항 · 법률 제22151호(2026-12-22 공포, 2027-01-01 시행) · 2026-12-23 기준</text>
+<line x1="40" y1="112" x2="1200" y2="112" stroke="#E2E8F0" stroke-width="2"/>
+<rect x="40" y="136" width="260" height="250" rx="14" fill="#EEF4FC"/>
+<text x="64" y="176" font-size="18" font-weight="800" fill="#0F766E">1단계 · 지급일</text>
+<text x="64" y="232" font-size="40" font-weight="900" fill="#14213A">12월 31일</text>
+<text x="64" y="278" font-size="17" fill="#263244">2026년에 낸 교육비</text>
+<text x="64" y="304" font-size="17" fill="#263244">종전 규정 그대로</text>
+<text x="64" y="346" font-size="15" fill="#64748B">2027-01-01부터 예능학원만</text>
+<text x="306" y="262" font-size="32" font-weight="900" fill="#0F766E">→</text>
+<rect x="330" y="136" width="260" height="250" rx="14" fill="#EEF4FC"/>
+<text x="354" y="176" font-size="18" font-weight="800" fill="#0F766E">2단계 · 누구</text>
+<text x="354" y="232" font-size="40" font-weight="900" fill="#14213A">본인·자녀</text>
+<text x="354" y="278" font-size="17" fill="#263244">배우자·직계비속·형제</text>
+<text x="354" y="304" font-size="17" fill="#263244">직계존속은 특수교육만</text>
+<text x="354" y="346" font-size="15" fill="#64748B">대학원 부양가족 불가</text>
+<text x="596" y="262" font-size="32" font-weight="900" fill="#0F766E">→</text>
+<rect x="620" y="136" width="260" height="250" rx="14" fill="#FEF7DC"/>
+<text x="644" y="176" font-size="18" font-weight="800" fill="#B45309">3단계 · 한도</text>
+<text x="644" y="232" font-size="40" font-weight="900" fill="#14213A">300만 원</text>
+<text x="644" y="278" font-size="17" fill="#263244">취학 전·초·중·고 1명당</text>
+<text x="644" y="304" font-size="17" fill="#263244">대학생 900만 · 본인 없음</text>
+<text x="644" y="346" font-size="15" fill="#64748B">한도는 다른 아이로 이월 불가</text>
+<text x="886" y="262" font-size="32" font-weight="900" fill="#0F766E">→</text>
+<rect x="910" y="136" width="260" height="250" rx="14" fill="#0F2137"/>
+<text x="934" y="176" font-size="16" font-weight="800" fill="#E9C46A">4단계 · 공제율</text>
+<text x="934" y="236" font-size="44" font-weight="900" fill="#FFFFFF">45만 원</text>
+<text x="934" y="290" font-size="17" fill="#C7D2DE">300만 원 × 15%</text>
+<text x="934" y="318" font-size="17" fill="#C7D2DE">지방세 포함 49만 5,000원</text>
+<text x="934" y="356" font-size="15" fill="#A0AEBE">소득세 15% + 지방세 1.5%</text>
+<rect x="40" y="410" width="1160" height="222" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="64" y="450" font-size="21" font-weight="800" fill="#14213A">지급처별로 2026년과 2027년이 다릅니다(취학 전 아동)</text>
+<rect x="64" y="470" width="268" height="140" rx="10" fill="#EEF4FC"/>
+<text x="82" y="500" font-size="16" font-weight="800" fill="#0F766E">어린이집·유치원</text>
+<text x="82" y="536" font-size="24" font-weight="900" fill="#14213A">공제 → 공제</text>
+<text x="82" y="568" font-size="14" fill="#64748B">보육비·수업료 유지</text>
+<text x="82" y="592" font-size="14" fill="#64748B">300만 원 한도 안</text>
+<rect x="348" y="470" width="268" height="140" rx="10" fill="#F2F9F6"/>
+<text x="366" y="500" font-size="16" font-weight="800" fill="#0F766E">예능학원·체육시설</text>
+<text x="366" y="536" font-size="24" font-weight="900" fill="#14213A">공제 → 공제</text>
+<text x="366" y="568" font-size="14" fill="#64748B">음악·미술·무용</text>
+<text x="366" y="592" font-size="14" fill="#64748B">태권도·수영</text>
+<rect x="632" y="470" width="268" height="140" rx="10" fill="#FEF7DC"/>
+<text x="650" y="500" font-size="16" font-weight="800" fill="#B45309">교과학원(영어·수학)</text>
+<text x="650" y="536" font-size="24" font-weight="900" fill="#B45309">공제 → 제외</text>
+<text x="650" y="568" font-size="14" fill="#64748B">2027-01-01 지급분부터</text>
+<text x="650" y="592" font-size="14" fill="#64748B">시행 전 지급분은 종전</text>
+<rect x="916" y="470" width="284" height="140" rx="10" fill="#F2F9F6"/>
+<text x="934" y="500" font-size="16" font-weight="800" fill="#0F766E">초1·2 예능·체육</text>
+<text x="934" y="536" font-size="24" font-weight="900" fill="#14213A">공제 유지</text>
+<text x="934" y="568" font-size="14" fill="#64748B">9세 미만 또는 2학년 이하</text>
+<text x="934" y="592" font-size="14" fill="#64748B">월 단위·주 1회 이상</text>
+<rect x="40" y="654" width="1160" height="62" rx="12" fill="#0F2137"/>
+<text x="64" y="692" font-size="20" font-weight="800" fill="#FFFFFF">2027년 1월 1일 지급분부터 취학 전 학원은 예능학원만 · 부칙 제22조는 시행 전 지급분에 종전 규정</text>
+<text x="40" y="744" font-size="17" fill="#475569">자료: 소득세법 제59조의4 제3항(법률 제22151호), 부칙 제22조, 소득세법 시행령 제118조의6, 국세청 연말정산 안내 · 2026-12-23 확인</text>
+</svg>
