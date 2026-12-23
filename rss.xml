@@ -11,10 +11,230 @@
     <copyright>© 2026 Owen Research</copyright>
     <managingEditor>owen@owen-yc.github.io (Owen)</managingEditor>
     <webMaster>owen@owen-yc.github.io (Owen)</webMaster>
-    <lastBuildDate>Wed, 23 Dec 2026 10:05:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 17:25:00 +0900</lastBuildDate>
     <generator>Owen Research build.py</generator>
     <ttl>120</ttl>
     <atom:link href="https://owen-yc.github.io/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>엔비디아 AA- 강등, 진짜 경고는 전력 16,313MW입니다</title>
+      <link>https://owen-yc.github.io/posts/nvda-sp-downgrade-pjm-20261223/</link>
+      <guid isPermaLink="true">https://owen-yc.github.io/posts/nvda-sp-downgrade-pjm-20261223/</guid>
+      <pubDate>Wed, 23 Dec 2026 17:25:00 +0900</pubDate>
+      <dc:creator>Owen</dc:creator>
+      <category>AI·SEMICON</category>
+      <category>엔비디아</category>
+      <category>NVDA</category>
+      <category>신용등급</category>
+      <category>S&amp;P</category>
+      <category>5년CDS</category>
+      <category>PJM</category>
+      <category>전력망</category>
+      <category>AI데이터센터</category>
+      <category>수출통제</category>
+      <category>거버넌스</category>
+      <description>S&amp;P는 2026년 12월 22일 엔비디아의 장기 신용등급을 AA에서 AA-로 한 칸 내렸습니다. 실적이 아니라 내부통제 취약점과 경영진 감독 부족, 수출통제 조사가 이유였습니다. 같은 날 PJM의 2029/2030 용량 경매는 16,313MW 부족으로 끝났고, 시장감시기구는 새 데이터센터 연결 중단을 촉구했습니다. 5년 CDS 131bp, 장기부채 324억 달러, 보증 포함 부채/EBITDA 0.52배, 목표 예비율 20.4% 대 실제 8.0%를 한 표에 놓고 계산했습니다.</description>
+      <content:encoded><![CDATA[<p class="article-dek" style="font-size:19px;font-weight:700;color:#0f172a;line-height:1.75">S&amp;P는 2026년 12월 22일 엔비디아의 장기 신용등급을 AA에서 AA-로 한 칸 내렸습니다. 실적이 아니라 거버넌스와 수출통제 때문이었습니다. 같은 날 PJM의 2029/2030 용량 경매는 16,313MW 부족으로 끝났습니다. 시장감시기구는 새 데이터센터 연결을 멈추라고 했습니다. 5년 CDS 131bp, 장기부채 324억 달러, 전력 16.3GW를 한 표에 놓고 계산했습니다.</p>
+
+<p style="margin:0 0 18px 0;line-height:1.7;font-size:14px;color:#64748b">기준일 2026년 12월 23일 · 읽는 시간 25분 · S&amp;P Global Ratings(2026-12-22), SEC 10-Q(2026-10-25), PJM(2026-12-22), Bloomberg·Reuters·CNBC</p>
+
+<div style="background:#eef4fc;border-radius:14px;padding:18px 20px;margin:24px 0">
+<p style="margin:0 0 8px"><span style="background:#1c4e8c;color:#fff;border-radius:999px;padding:4px 12px;font-size:13px;font-weight:800">쉽게 말하면</span></p>
+<p style="margin:0;font-size:17px;line-height:1.8;color:#0f172a">엔비디아는 돈을 못 갚을 회사가 아닙니다. S&amp;P는 이사회가 CEO를 제대로 감시하지 못했고 수출 규정을 어겼을 가능성이 남아 있어서 한 칸 깎았습니다. 같은 날 미국 최대 전력망의 감시기구는 데이터센터 연결을 멈추라고 했고요. GPU를 만들 수 있어도 전기와 신용이 따라오지 못하면 성장의 시계가 늦춰집니다.</p>
+</div>
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:0 0 24px 0;font-size:14px">
+<div style="border:1px solid #e3e8ef;border-radius:10px;padding:12px 14px;background:#fff"><strong style="color:#1c4e8c">5년 CDS</strong><br><span style="color:#475569">회사 채무 불이행에 대비한 5년 보험료. 100bp는 채무 1억 달러당 연 100만 달러입니다.</span></div>
+<div style="border:1px solid #e3e8ef;border-radius:10px;padding:12px 14px;background:#fff"><strong style="color:#1c4e8c">M&amp;G</strong><br><span style="color:#475569">S&amp;P가 보는 관리·거버넌스 평가. 이사회 독립성, 경영진 감독, 내부통제를 묶어 봅니다.</span></div>
+<div style="border:1px solid #e3e8ef;border-radius:10px;padding:12px 14px;background:#fff"><strong style="color:#1c4e8c">CreditWatch Negative</strong><br><span style="color:#475569">S&amp;P가 90일 안에 등급을 내릴 수 있다고 붙이는 표시. 2026년 11월 25일에 붙었습니다.</span></div>
+<div style="border:1px solid #e3e8ef;border-radius:10px;padding:12px 14px;background:#fff"><strong style="color:#1c4e8c">UCAP</strong><br><span style="color:#475569">발전기가 피크 시간에 실제로 낼 수 있다고 인정받은 용량. 강제정지와 날씨 위험을 반영합니다.</span></div>
+<div style="border:1px solid #e3e8ef;border-radius:10px;padding:12px 14px;background:#fff"><strong style="color:#1c4e8c">용량 경매(BRA)</strong><br><span style="color:#475569">PJM이 피크 수요를 대비해 발전 용량을 미리 사 두는 경매. 2029/30년분을 2026년 12월 22일에 열었습니다.</span></div>
+<div style="border:1px solid #e3e8ef;border-radius:10px;padding:12px 14px;background:#fff"><strong style="color:#1c4e8c">예비율(IRM)</strong><br><span style="color:#475569">피크 수요 위에 더 확보해야 하는 여유분. PJM의 목표는 20.4%입니다.</span></div>
+</div>
+
+<div class="keybox" style="background:#f7f9fc;border:1px solid #e3e8ef;border-radius:14px;padding:20px 22px;margin:26px 0">
+<p style="font-weight:800;margin:0 0 10px;color:#0f172a">30초 핵심 결론</p>
+<ul style="margin:0;padding-left:18px;line-height:1.95">
+<li>S&amp;P는 2026년 12월 22일 엔비디아 장기 신용등급을 AA에서 AA-로 한 칸 내렸습니다. 전망은 부정적이고 단기 등급 A-1+는 그대로입니다 [S&amp;P].</li>
+<li>5년 CDS는 131.0bp로 전날보다 3.9bp 올랐습니다. 2025년 말 39bp의 3.4배입니다. AI 인프라 기업 중에서는 가장 낮은 축이에요 [Bloomberg, 자체 계산].</li>
+<li>10월 25일 장기부채 324억 달러, 현금·채무증권 535억 달러입니다. 9개월 이자보상배율은 278배, 보증 1,050억 달러를 다 더해도 부채/EBITDA는 0.52배입니다 [SEC 10-Q, 자체 계산].</li>
+<li>S&amp;P가 명시한 다음 강등 조건에는 수출통제 위반, 중국 노출 축소, 시장점유율 훼손, 그리고 고객 지원으로 조정 부채/EBITDA가 1.5배를 넘는 경우가 있습니다 [S&amp;P].</li>
+<li>PJM 2029/30 용량 경매는 16,313MW 부족으로 끝났습니다. 목표 예비율 20.4%에 실제 8.0%이고, 감시기구는 신규 데이터센터 연결 중단을 촉구했습니다 [PJM, Bloomberg].</li>
+</ul>
+</div>
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:0 0 26px 0;text-align:center">
+<div style="background:#eef4fc;border-radius:12px;padding:16px 10px"><div style="font-size:25px;font-weight:900;color:#1c4e8c">AA-</div><div style="font-size:13px;color:#334f75;margin-top:4px">S&amp;P 장기등급 · 부정적</div></div>
+<div style="background:#f2f9f6;border-radius:12px;padding:16px 10px"><div style="font-size:25px;font-weight:900;color:#0a8058">131bp</div><div style="font-size:13px;color:#0a6b4a;margin-top:4px">5년 CDS · 39bp의 3.4배</div></div>
+<div style="background:#fef7dc;border-radius:12px;padding:16px 10px"><div style="font-size:25px;font-weight:900;color:#8a6d1d">0.52배</div><div style="font-size:13px;color:#6b5a1f;margin-top:4px">보증 포함 부채/EBITDA</div></div>
+<div style="background:#fdf0e4;border-radius:12px;padding:16px 10px"><div style="font-size:25px;font-weight:900;color:#b06a1e">16,313MW</div><div style="font-size:13px;color:#8a5a1f;margin-top:4px">PJM 2029/30 부족 용량</div></div>
+<div style="background:#f2effa;border-radius:12px;padding:16px 10px"><div style="font-size:25px;font-weight:900;color:#4b3a86">8.0%</div><div style="font-size:13px;color:#4b3a86;margin-top:4px">실제 예비율 · 목표 20.4%</div></div>
+</div>
+
+<figure style="margin:0 0 10px 0"><img decoding="async" height="1080" src="https://owen-yc.github.io/assets/images/01_thumb-credit-nvda-20261223.webp" alt="엔비디아 AA- 강등과 5년 CDS 131bp, 다음 고비는 전력 16.3GW라는 표지" loading="lazy" width="1080" style="width:100%;height:auto"><figcaption style="font-size:13px;color:#8a8a8a;line-height:1.6;margin-top:2px">2026-12-23 기준 (표지: 직접 제작)</figcaption></figure>
+
+<p style="margin:0 0 18px 0;line-height:1.7;font-size:16px;color:#4a4a4a">이 글에는 트레이딩뷰·쿠팡 파트너스 제휴 링크와 자사 백테스트 자료 판매 링크가 있습니다. 링크로 이동하셔도 이용 가격은 달라지지 않습니다.</p>
+
+<figure style="margin:0 0 10px 0"><img decoding="async" height="890" src="https://owen-yc.github.io/assets/images/02_flow-credit-nvda-20261223.svg" alt="등급 AA-에서 CDS 131bp, 재무 0.52배, PJM 16,313MW 부족으로 이어지는 네 단계 도식" loading="lazy" width="1240" style="width:100%;height:auto"><figcaption style="font-size:13px;color:#8a8a8a;line-height:1.6;margin-top:2px">신용등급·CDS·재무·전력, 네 숫자의 연결 (자료: S&amp;P, Bloomberg, SEC 10-Q, PJM, 자체 계산)</figcaption></figure>
+
+<h2 id="sec-1" style="margin:46px 0 18px 0">S&amp;P는 실적이 아니라 거버넌스를 깎았습니다</h2>
+<div style="background:#eef4fc;border-radius:12px;padding:14px 18px;margin:0 0 18px 0"><span style="background:#1c4e8c;color:#fff;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:800">쉽게 말하면</span> <span style="font-size:15px;color:#0f172a">S&amp;P는 엔비디아가 돈을 못 갚을까 봐 등급을 내린 게 아닙니다. 이사회가 CEO를 제대로 감독하지 못했고 수출 규정을 어겼을 가능성이 남아 있어서 한 칸 깎았어요.</span></div>
+<p style="margin:0 0 18px 0;line-height:1.85">S&amp;P 글로벌 레이팅스는 2026년 12월 22일 낮 12시 2분(미국 동부시간)에 엔비디아의 장기 발행자 신용등급을 AA에서 AA-로 한 칸 내렸습니다. 한국 시간으로는 12월 23일 오전 2시 2분입니다. 전망은 부정적(Negative)이고, 단기 발행자 신용등급과 기업어음 등급은 A-1+를 유지했습니다 [S&amp;P].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">AA는 S&amp;P 등급표에서 AAA와 AA+ 다음인 세 번째 등급이고 AA-는 네 번째입니다. 둘 다 투자등급 상단에 속합니다. S&amp;P는 2026년 6월 11일 엔비디아를 AA-에서 AA로 올렸습니다. 이번에 6개월여 만에 되돌렸습니다. 무디스는 Aa1에 안정적 전망을 유지하고 있습니다 [S&amp;P, CNBC].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">S&amp;P가 적은 사유는 세 묶음입니다. 먼저 내부회계관리 취약점입니다. 경영진이 윤리 규정에 어긋나는 관계를 제때 보고하지 않았습니다. 내부 신고 보고가 적절한 사람에게 올라가지 않았습니다. S&amp;P는 "경영진이 적절한 톤 앳 더 톱을 세우지 못했다"고 적었습니다. 회사는 이 취약점 때문에 12월 4일 10-Q를 미루고 12월 9일 제출했습니다 [S&amp;P, SEC NT 10-Q·10-Q].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">둘째는 이사회 조사와 규제·의회 조사입니다. 셋째는 수출통제입니다. 엔비디아는 대만에서 통제 품목 출하를 재검토하고 있고, 연방과 주 당국이 수출 준수와 경영진 행동, 내부통제를 들여다보고 있습니다. S&amp;P는 아직 위반이 확인된 것은 아니고 재무제표 수정도 없었다고 적었습니다. 다만 이사회가 국가안보·수출통제 감독위원회를 만들고 준수 조치를 시작한 지는 얼마 안 돼 효과를 판단하기 어렵다고 봤습니다 [S&amp;P].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">중요한 문장이 하나 있습니다. S&amp;P는 엔비디아의 경쟁력과 기술 리더십, 재무 기반이 여전히 강하다고 봤습니다. 이번 거버넌스 문제가 영업 성과나 신용 지표를 실질적으로 훼손할 것으로 지금은 보지 않는다고도 밝혔습니다. 등급을 내린 이유가 장부가 아니라 회사가 돌아가는 방식이라는 뜻입니다 [S&amp;P].</p>
+
+<figure style="margin:0 0 10px 0"><img decoding="async" height="904" src="https://owen-yc.github.io/assets/images/03_table-sp-facts-nvda-20261223.webp" alt="S&P 등급 조치 표. AA에서 AA-로 한 칸 하향, 전망 부정적, 단기 A-1+ 유지, M&amp;G 다소 부정적, 하방 조건 세 가지" loading="lazy" width="1240" style="width:100%;height:auto"><figcaption style="font-size:13px;color:#8a8a8a;line-height:1.6;margin-top:2px">S&amp;P 등급 조치와 하방 조건 (자료: S&amp;P Global Ratings, 2026-12-22)</figcaption></figure>
+
+<figure style="margin:0 0 10px 0"><img decoding="async" height="978" src="https://owen-yc.github.io/assets/images/04_screen-sp-nvda-20261223.webp" alt="S&amp;P Global Ratings 원문 기사 화면. 2026년 12월 22일 12시 2분 EST, 장기 등급을 AA에서 AA-로 하향했다는 제목과 요약" loading="lazy" width="1240" style="width:100%;height:auto"><figcaption style="font-size:13px;color:#8a8a8a;line-height:1.6;margin-top:2px">S&amp;P 원문 리서치 첫 화면 (자료: S&amp;P Global Ratings, 2026-12-22)</figcaption></figure>
+
+<figure style="margin:0 0 10px 0"><img decoding="async" height="555" src="https://owen-yc.github.io/assets/images/05_screen-cnbc-nvda-20261223.webp" alt="CNBC 기사 화면. S&amp;P가 수출통제 위반 가능성과 경영진 감독 부재로 엔비디아 신용등급을 내렸다는 제목" loading="lazy" width="1240" style="width:100%;height:auto"><figcaption style="font-size:13px;color:#8a8a8a;line-height:1.6;margin-top:2px">CNBC 보도 (자료: CNBC, 2026-12-22)</figcaption></figure>
+
+<div style="background:#0f2137;color:#fff;border-radius:14px;padding:20px 22px;margin:26px 0">
+<p style="margin:0 0 8px;color:#e9c46a;font-size:13px;font-weight:800;letter-spacing:.04em">판단 기준</p>
+<p style="margin:0;font-size:16px;line-height:1.8">S&amp;P는 실적표가 아니라 이사회와 경영진의 보고 체계에 값을 매겼습니다. AA-는 여전히 상위 등급입니다. 진짜 경고는 등급 한 칸이 아니라 그 뒤에 적힌 하방 조건 세 줄입니다.</p>
+</div>
+
+<h2 id="sec-2" style="margin:46px 0 18px 0">5년 CDS 131bp, 2025년 말 39bp의 3.4배입니다</h2>
+<div style="background:#eef4fc;border-radius:12px;padding:14px 18px;margin:0 0 18px 0"><span style="background:#1c4e8c;color:#fff;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:800">쉽게 말하면</span> <span style="font-size:15px;color:#0f172a">CDS는 "이 회사가 5년 안에 채무를 못 갚을까"를 보험으로 사는 값입니다. 131bp는 채무 1억 달러를 5년 보장하는 데 매년 131만 달러를 낸다는 뜻이에요.</span></div>
+<p style="margin:0 0 18px 0;line-height:1.85">블룸버그 데이터를 인용한 머니컨트롤에 따르면 엔비디아의 5년 신용부도스와프(CDS)는 12월 22일 131.0bp로 전날보다 3.9bp(3.1%) 올랐습니다. 6거래일 연속 하락을 멈춘 날입니다. 1주 전보다는 3.9bp, 1개월 전보다는 7.2bp 낮습니다 [Bloomberg 데이터, 머니컨트롤].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">연초와 비교하면 방향이 더 분명합니다. 2025년 말 약 39bp에서 10월 말에는 127bp로 3배가 됐고, 11월에는 146bp까지 올랐습니다. 12월 8일 135.675bp였다가 12월 22일 131.0bp로 조금 내려왔습니다. 그래도 2025년 말의 3.4배입니다. 1년 동안 92bp, 236% 올랐습니다 [Tenet Research, 자체 계산].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">131bp를 연간 보험료로 바꾸면 채무 100만 달러당 1만 3,100달러입니다. 회수율을 40%로 가정하고 간단한 신용 삼각형으로 5년 누적 부도확률을 잡으면 약 10.3%가 나옵니다. 여기서 회수율은 가정이고 S&amp;P의 부도율 통계가 아닙니다 [자체 계산, 추정].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">같은 날 AI 인프라 기업과 비교하면 엔비디아의 위치가 보입니다. 코어위브 1,139.8bp, 오라클 356.9bp, 브로드컴 168.0bp, AMD 126.4bp, 엔비디아 131.0bp입니다. 엔비디아는 AMD와 비슷하고 코어위브의 11.5% 수준입니다. AI 크레딧 시장에서 엔비디아가 최상위 신용에 남아 있다는 뜻이죠 [Bloomberg 데이터, 머니컨트롤].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">그런데 CDS는 한 달 전보다 내려왔습니다. 등급이 내려갔다고 시장이 부도를 더 걱정하기 시작한 것은 아닙니다. 시장이 가격에 반영한 것은 부도의 크기가 아니라 등급 하향이 남기는 꼬리 위험입니다.</p>
+
+<figure style="margin:0 0 10px 0"><img decoding="async" height="830" src="https://owen-yc.github.io/assets/images/07_chart-cds-nvda-20261223.webp" alt="5년 CDS 비교 막대 차트. 코어위브 1,139.8bp, 오라클 356.9bp, 브로드컴 168.0bp, 엔비디아 131.0bp, AMD 126.4bp와 엔비디아 CDS 경로 39에서 146을 거쳐 131bp" loading="lazy" width="1240" style="width:100%;height:auto"><figcaption style="font-size:13px;color:#8a8a8a;line-height:1.6;margin-top:2px">5년 CDS 비교와 엔비디아 경로 (자료: Bloomberg 데이터, Tenet Research)</figcaption></figure>
+
+<div style="background:#0f2137;color:#fff;border-radius:14px;padding:20px 22px;margin:26px 0">
+<p style="margin:0 0 8px;color:#e9c46a;font-size:13px;font-weight:800;letter-spacing:.04em">판단 기준</p>
+<p style="margin:0;font-size:16px;line-height:1.8">131bp는 부도 위험이 아니라 조달 비용의 신호입니다. 엔비디아가 같은 돈을 빌릴 때 내는 이자가 조금씩 올라간다는 뜻입니다. 고객에게 신용을 서 주는 사업의 원가도 함께 올라갑니다.</p>
+</div>
+
+<h2 id="sec-3" style="margin:46px 0 18px 0">재무는 AA-가 과할 만큼 튼튼합니다: 장기부채 324억, 현금 535억</h2>
+<div style="background:#eef4fc;border-radius:12px;padding:14px 18px;margin:0 0 18px 0"><span style="background:#1c4e8c;color:#fff;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:800">쉽게 말하면</span> <span style="font-size:15px;color:#0f172a">10월 25일 기준 엔비디아는 현금과 채무증권 535억 달러, 장기부채 324억 달러입니다. 9개월 영업이익 1,948억 달러에 이자비용은 7억 달러뿐이에요.</span></div>
+<p style="margin:0 0 18px 0;line-height:1.85">5개년 표를 보면 장부가 아니라 현금이 먼저 보입니다. 매출은 2022회계연도 269억 달러에서 2026회계연도 2,159억 달러로 8배가 됐고, 영업이익률은 60%대를 지켰습니다. 2027회계연도 9개월 누적 매출은 2,937억 달러, 영업이익 1,948억 달러, 순이익 1,833억 달러입니다. 같은 기간 영업현금흐름 1,227억 달러, 설비투자 89억 달러로 잉여현금흐름이 1,138억 달러 남았습니다 [SEC 10-K·10-Q].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">변한 것은 장기부채입니다. 1월 25일 74억 6,900만 달러에서 10월 25일 323억 7,100만 달러로 4.3배가 됐습니다. 9개월 사이 249억 달러가 늘었습니다. 회사는 2026년 6월 만기 2028년부터 2056년까지 7개 트랜치로 250억 달러 규모의 선순위 무담보 회사채를 발행했습니다. 4.25% 2028년물 35억, 4.35% 2029년물 35억, 4.5% 2031년물 40억, 4.75% 2033년물 35억, 4.95% 2036년물 40억, 5.55% 2046년물 30억, 5.625% 2056년물 35억 달러입니다 [SEC 10-Q 주석 9].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">그래도 이 회사는 돈이 부족한 회사가 아닙니다. 현금 및 채무증권 535억 달러에 시장성 지분증권 442억 달러, 비상장 지분증권 655억 달러가 더 있습니다. 기업어음(CP) 한도 250억 달러도 잡아 뒀지만 잔액은 0입니다. 9개월 이자보상배율은 영업이익 1,948억 달러를 이자비용 7억 달러로 나눈 278배입니다 [SEC 10-Q, 자체 계산].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">자본 배분도 같이 보셔야 합니다. 9개월 동안 자사주를 611억 7,000만 달러어치 샀고 배당으로 123억 2,000만 달러를 냈습니다. 합치면 735억 달러, 연환산 980억 달러입니다. 유가증권도 581억 달러어치 매입했습니다. 이 숫자들이 다음 장에서 나오는 '공격적 재무정책' 조건과 연결됩니다 [SEC 10-Q].</p>
+
+<figure style="margin:0 0 10px 0"><img decoding="async" height="885" src="https://owen-yc.github.io/assets/images/06_table-5y-nvda-20261223.webp" alt="엔비디아 5개년 재무 표. 매출 269억에서 2,159억 달러, 영업이익률 60%대, 장기부채 2026회계연도 84억에서 9개월 누적 324억 달러" loading="lazy" width="1240" style="width:100%;height:auto"><figcaption style="font-size:13px;color:#8a8a8a;line-height:1.6;margin-top:2px">5개년 재무와 9개월 누적, 장기부채 324억 달러 추가 (자료: SEC 10-K·10-Q)</figcaption></figure>
+
+<figure style="margin:0 0 10px 0"><img decoding="async" height="674" src="https://owen-yc.github.io/assets/images/08_screen-sec-debt-nvda-20261223.webp" alt="SEC EDGAR의 엔비디아 10-Q 부채 주석 화면. 장기부채 순장부금액이 2026년 10월 25일 323억 7,100만 달러, 1월 25일 74억 6,900만 달러로 표시" loading="lazy" width="1240" style="width:100%;height:auto"><figcaption style="font-size:13px;color:#8a8a8a;line-height:1.6;margin-top:2px">10-Q 부채 주석. 장기부채 323억 7,100만 달러와 6월 250억 달러 발행 (자료: SEC EDGAR)</figcaption></figure>
+
+<figure style="margin:0 0 10px 0"><img decoding="async" height="804" src="https://owen-yc.github.io/assets/images/09_table-credit-nvda-20261223.webp" alt="엔비디아 대차대조표 두 시점 비교 표. 현금 및 채무증권 497억에서 535억 달러, 장기부채 75억에서 324억 달러, 자기자본 1,573억에서 2,667억 달러" loading="lazy" width="1240" style="width:100%;height:auto"><figcaption style="font-size:13px;color:#8a8a8a;line-height:1.6;margin-top:2px">대차대조표 두 시점과 레버리지 계산 (자료: SEC 10-Q, 자체 계산)</figcaption></figure>
+
+<div style="background:#0f2137;color:#fff;border-radius:14px;padding:20px 22px;margin:26px 0">
+<p style="margin:0 0 8px;color:#e9c46a;font-size:13px;font-weight:800;letter-spacing:.04em">판단 기준</p>
+<p style="margin:0;font-size:16px;line-height:1.8">장기부채 324억 달러는 9개월 잉여현금흐름 1,138억 달러의 28% 수준입니다. 이자보상배율은 278배입니다. 이 재무제표만 보면 AA-는 오히려 보수적인 등급입니다.</p>
+</div>
+
+<h2 id="sec-4" style="margin:46px 0 18px 0">S&amp;P가 적어 둔 다음 강등 조건은 1.5배입니다</h2>
+<div style="background:#eef4fc;border-radius:12px;padding:14px 18px;margin:0 0 18px 0"><span style="background:#1c4e8c;color:#fff;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:800">쉽게 말하면</span> <span style="font-size:15px;color:#0f172a">S&amp;P는 주주환원이나 고객 지원이 커져서 조정 부채가 EBITDA의 1.5배를 넘으면 또 내리겠다고 적었습니다. 엔비디아가 고객에게 걸어 준 보증 1,050억 달러가 여기에 걸립니다.</span></div>
+<p style="margin:0 0 18px 0;line-height:1.85">S&amp;P의 세 번째 하방 조건은 이 문장입니다. "엔비디아가 주주환원이나 파트너·고객에 대한 신용 지원 같은 더 공격적인 재무정책을 펴서 S&amp;P 조정 부채 대비 EBITDA가 1.5배를 넘는 경우." 앞의 두 조건이 수출통제와 시장점유율이라면, 세 번째는 숫자로 계산되는 조건입니다 [S&amp;P].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">직접 계산해 보겠습니다. 9개월 영업이익 1,948억 달러에 감가상각 34억 달러를 더한 EBITDA는 1,982억 달러입니다. 이를 연환산하면 2,642억 달러입니다. 1.5배가 되는 조정 부채는 3,964억 달러입니다. 장기부채 324억 달러에 최대 잔존가치 보증 1,050억 달러를 다 더한 1,374억 달러를 이 EBITDA로 나누면 0.52배입니다. 1.5배까지 2,590억 달러의 여력이 남습니다 [SEC 10-Q, 자체 계산, 추정].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">그런데 S&amp;P의 조정 부채는 회계 장부의 부채만 세지 않습니다. 리스, 보증, 퇴직급여, 특수목적회사 채무 같은 항목을 실질에 맞게 다시 얹습니다. 10-Q에는 SB Energy와 오픈AI의 오하이오 데이터센터 4.25GW에 최대 1,050억 달러의 잔존가치 보증이 적혀 있고, 고객 금융용 5,000억 달러 플랫폼도 있습니다. 이 보증이 늘수록 1.5배까지의 여력은 줄어듭니다 [SEC 10-Q, 회사 발표].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">주주환원도 같은 항목입니다. 9개월 자사주 매입 612억 달러와 배당 123억 달러를 합치면 연환산 980억 달러입니다. 이 속도가 이어지고 보증이 더해지면 S&amp;P가 보는 조정 부채는 장부보다 훨씬 빠르게 커집니다. 등급 하향의 다음 방아쇠는 실적이 아니라 '얼마나 많은 신용을 서 주는가'에 있습니다 [SEC 10-Q, 자체 계산].</p>
+
+<figure style="margin:0 0 10px 0"><img decoding="async" src="https://owen-yc.github.io/assets/images/13_vs-nvda-20261223.webp" alt="재무 체력과 S&amp;P가 본 신용 위험을 맞세운 VS 카드. 장기부채 324억, 현금 535억, 이자보상 278배 대 내부통제 취약점, 수출통제 조사, 조정 부채 1.5배 트리거" loading="lazy" width="1240" style="width:100%;height:auto"><figcaption style="font-size:13px;color:#8a8a8a;line-height:1.6;margin-top:2px">재무 체력과 S&amp;P가 본 신용 위험 (자료: S&amp;P, SEC 10-Q, 자체 계산)</figcaption></figure>
+
+<div style="background:#0f2137;color:#fff;border-radius:14px;padding:20px 22px;margin:26px 0">
+<p style="margin:0 0 8px;color:#e9c46a;font-size:13px;font-weight:800;letter-spacing:.04em">판단 기준</p>
+<p style="margin:0;font-size:16px;line-height:1.8">1.5배 조건은 엔비디아의 '고객 지원' 사업에 채워 넣은 안전장치입니다. 보증을 늘리면 매출은 빨라지지만 신용등급은 느려집니다.</p>
+</div>
+
+<h2 id="sec-5" style="margin:46px 0 18px 0">같은 날 PJM은 16,313MW가 부족했습니다</h2>
+<div style="background:#eef4fc;border-radius:12px;padding:14px 18px;margin:0 0 18px 0"><span style="background:#1c4e8c;color:#fff;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:800">쉽게 말하면</span> <span style="font-size:15px;color:#0f172a">PJM은 2029년 6월부터 1년간 쓸 전력을 미리 사 두는 경매를 열었는데 목표보다 16,313MW가 모자랐습니다. 원전 16기, 피크 수요의 9.5%에 해당하는 양이에요.</span></div>
+<p style="margin:0 0 18px 0;line-height:1.85">PJM 인터커넥션은 2026년 12월 22일 2029/2030년도 기본잔여경매(BRA) 결과를 발표했습니다. 확보한 용량은 131,466MW(UCAP)이고, 경매 목표 147,779.5MW에 16,313MW 모자랐습니다. 지역 요구량 158,712.4MW와 비교하면 10.3% 부족입니다. 별도로 지역 내 유틸리티가 확보한 FRR 10,933MW를 더해도 전체 확보량은 142,399MW로 요구량에 16,313MW가 부족합니다 [PJM].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">규모를 감으로 잡으면 이렇습니다. 2029/2030년도 피크 수요 전망은 171,916MW로 직전 전망보다 5,963MW 늘었습니다. 부족분 16,313MW는 이 피크의 9.5%이고, 블룸버그는 원전 16기와 맞먹는다고 표현했습니다. PJM은 시카고에서 필라델피아까지 13개 주와 워싱턴DC, 6,700만 명에게 전기를 공급합니다 [PJM, Bloomberg].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">예비율이 더 무섭습니다. PJM이 목표로 잡는 설치예비율은 20.4%인데, 이번 경매의 RPM 기준 예비율은 7.1%, FRR을 포함한 전체 RTO 기준으로는 8.0%입니다. 7월 경매에서는 전체 기준 14.7%였으니 다섯 달 만에 6.7%포인트가 빠졌습니다. 직전 두 경매 부족분은 2027/28년도 6,516.6MW, 2028/29년도 6,831.3MW였는데 이번에는 그 2.4배입니다 [PJM, 자체 계산].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">가격은 이미 4회 연속 상한입니다. 낙찰가는 모든 지역에서 연방 승인 상한 $337.83/MW-day(UCAP)이고, 하한은 $181.91/MW-day입니다. 하한과 상한을 묶어 둔 이유는 소비자와 발전사 양쪽을 변동성에서 보호하려는 것입니다. 그런데 PJM은 상한 가격이 데이터센터와 발전사의 양자 계약보다 낮아서 발전사가 경매에 덜 나온다고 설명했습니다. 공급 제안은 직전 139,595MW에서 133,534MW로 6,061MW 줄었습니다. 이번에 낙찰된 신규 발전은 1,344MW, 목표의 0.9%뿐입니다 [PJM].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">PJM 최고경영자 데이비드 밀스는 "이번 경매 결과는 업계와 정부 모두에게 긴급한 경고"라며 "데이터센터와 전기화에 따른 신규 수요가 인프라 구축 속도보다 두 배 빠르게 늘고 있다"고 말했습니다. 전직 FERC 위원장 마크 크리스티는 "5년 동안 신뢰도 위기를 경고해 왔고 지금 도착했다. 용량시장은 실패했다"고 블룸버그에 말했습니다 [PJM, Bloomberg].</p>
+
+<figure style="margin:0 0 10px 0"><img decoding="async" height="934" src="https://owen-yc.github.io/assets/images/10_table-pjm-nvda-20261223.webp" alt="PJM 2029/30 용량 경매 결과 표. 확보 131,466MW, 목표 147,779.5MW, 부족 16,313MW, 예비율 8.0% 대 목표 20.4%, 낙찰가 상한 337.83달러" loading="lazy" width="1240" style="width:100%;height:auto"><figcaption style="font-size:13px;color:#8a8a8a;line-height:1.6;margin-top:2px">PJM 2029/30 용량 경매 결과 (자료: PJM, Monitoring Analytics, Bloomberg)</figcaption></figure>
+
+<figure style="margin:0 0 10px 0"><img decoding="async" height="917" src="https://owen-yc.github.io/assets/images/11_screen-pjm-nvda-20261223.webp" alt="PJM 보도자료 화면. 2029/2030 용량 경매가 131,466MW를 확보했고 신뢰도 요구량에 16,313MW 부족했다는 내용" loading="lazy" width="1240" style="width:100%;height:auto"><figcaption style="font-size:13px;color:#8a8a8a;line-height:1.6;margin-top:2px">PJM 보도자료 (자료: PJM Interconnection, 2026-12-22)</figcaption></figure>
+
+<figure style="margin:0 0 10px 0"><img decoding="async" height="454" src="https://owen-yc.github.io/assets/images/12_screen-bloomberg-nvda-20261223.webp" alt="야후 파이낸스에 실린 블룸버그 기사 화면. 미국 최대 전력망 PJM의 전력 경매가 목표에 못 미쳤다는 제목" loading="lazy" width="1240" style="width:100%;height:auto"><figcaption style="font-size:13px;color:#8a8a8a;line-height:1.6;margin-top:2px">블룸버그 보도 (자료: Bloomberg via Yahoo Finance, 2026-12-22)</figcaption></figure>
+
+<div style="background:#0f2137;color:#fff;border-radius:14px;padding:20px 22px;margin:26px 0">
+<p style="margin:0 0 8px;color:#e9c46a;font-size:13px;font-weight:800;letter-spacing:.04em">판단 기준</p>
+<p style="margin:0;font-size:16px;line-height:1.8">16,313MW는 지난해 부족분의 2.4배입니다. 목표 예비율과의 차이는 12.4%포인트입니다. 전력은 이제 AI 투자의 '다음 분기'가 아니라 '몇 년 뒤'를 정하는 변수입니다.</p>
+</div>
+
+<h2 id="sec-6" style="margin:46px 0 18px 0">데이터센터는 전기의 16.1%, 감시기구는 신규 연결 중단을 촉구했습니다</h2>
+<div style="background:#eef4fc;border-radius:12px;padding:14px 18px;margin:0 0 18px 0"><span style="background:#1c4e8c;color:#fff;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:800">쉽게 말하면</span> <span style="font-size:15px;color:#0f172a">PJM의 피크 수요 171,916MW 가운데 데이터센터가 27,604MW, 16.1%를 차지합니다. 이 중 절반 이상이 아직 연결되지 않았어요. 감시기구는 새 연결을 멈추라고 했습니다.</span></div>
+<p style="margin:0 0 18px 0;line-height:1.85">PJM의 독립 시장감시기구 모니터링 애널리틱스는 데이터센터가 피크 수요 전망의 27,604MW를 차지한다고 추정합니다. 이미 시스템에 붙은 10,782MW와 앞으로 붙을 16,822MW를 합친 숫자입니다. 16,822MW는 이번 부족분 16,313MW보다 3.1% 큰 규모입니다. 우연이 아니라 PJM이 부족 원인으로 꼽은 데이터센터 부하 증가와 거의 같습니다 [Monitoring Analytics 추정, 보도].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">감시기구 회장 조지프 보링은 블룸버그에 이렇게 말했습니다. "이 부족은 전력을 안정적으로 공급할 여력이 없는데도 대형 데이터센터를 연결해 온 자초한 상처다. PJM은 그 관행을 즉시 멈춰야 한다." 그는 새 데이터센터가 자체 발전을 새로 확보하도록 의무화하고 그러지 않는 데이터센터를 위한 별도 경매로 데이터센터와 발전사 사이의 양자 계약을 만들라고 제안했습니다 [Bloomberg].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">다만 이 요구에는 구속력이 없습니다. 모니터링 애널리틱스는 시장을 감시하고 보고할 뿐 명령할 권한이 없고, 규칙 변경은 연방에너지규제위원회(FERC) 승인이 필요합니다. 어떤 데이터센터 연결도 실제로 멈췄다는 보도는 아직 없습니다. 이 요구는 기존 데이터센터의 전원을 끊자는 것이 아니라 새 대형 부하의 연결을 기다리게 하자는 것입니다 [보도 종합].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">PJM은 이미 세 가지 카드를 꺼냈습니다. 2027년 3월에 신뢰도 백스톱(Reliability Backstop) 경매를 열어 15년 장기 계약을 사들이는 방안을 FERC 승인 조건으로 제안했습니다. 새 대형 부하가 자기 발전을 가져오지 않으면 비확정 송전 서비스만 주고, 정전이 필요할 때 주거용 부하보다 먼저 끊기게 하는 중간 체계도 준비하고 있습니다. 2030년 봄부터는 단기·계절별 경매로 바꾸는 개편도 추진합니다 [PJM, Bloomberg].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">PJM은 2026년에만 에너지부에 비상명령을 9차례 요청했습니다. 그리고 이달 의회에 "송전과 발전이 부족한 지역은 이르면 2027년 여름 피크 부하일에 통제 정전이 생길 수 있다"고 경고했습니다. 부족분을 푸는 시간이 2029년 6월보다 먼저 필요하다는 뜻입니다 [PJM].</p>
+
+<div style="background:#0f2137;color:#fff;border-radius:14px;padding:20px 22px;margin:26px 0">
+<p style="margin:0 0 8px;color:#e9c46a;font-size:13px;font-weight:800;letter-spacing:.04em">판단 기준</p>
+<p style="margin:0;font-size:16px;line-height:1.8">데이터센터 증가 16,822MW와 부족분 16,313MW는 3% 차이입니다. 전기 연결이 늦어지면 GPU 주문의 도착 시점도 함께 늦어집니다.</p>
+</div>
+
+<h2 id="sec-7" style="margin:46px 0 18px 0">두 뉴스는 같은 질문을 가리킵니다: 누가 전기를 대고 누가 신용을 서 주나</h2>
+<div style="background:#eef4fc;border-radius:12px;padding:14px 18px;margin:0 0 18px 0"><span style="background:#1c4e8c;color:#fff;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:800">쉽게 말하면</span> <span style="font-size:15px;color:#0f172a">엔비디아의 매출은 고객이 데이터센터를 짓고 전기를 꽂고 대출을 갚는 데까지 걸리는 시간에 묶여 있습니다. S&amp;P와 PJM은 그 시간의 두 끝을 같은 날 보여 줬어요.</span></div>
+<p style="margin:0 0 18px 0;line-height:1.85">앞서 12월 18일 글에서 엔비디아의 보증 구조를 다뤘습니다. SB Energy와 오픈AI의 오하이오 PORTS-Pike 캠퍼스 4.25GW에 최대 1,050억 달러의 잔존가치 보증을 섰고, 고객 금융용 5,000억 달러 플랫폼도 있습니다. 오하이오는 PJM이 관할하는 13개 주 가운데 하나입니다. 전력망 부족이 다른 나라가 아니라 엔비디아가 보증을 선 곳에서 벌어지고 있다는 뜻이죠 [SEC 10-Q, PJM].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">PJM의 문제는 수요가 없다는 게 아닙니다. 수요는 넘칩니다. 그 수요를 받을 용량과 선로가 없습니다. 2029/2030년도 경매가 16,313MW 부족했습니다. 데이터센터가 앞으로 더 붙을 양은 16,822MW입니다. 발전소와 송전선은 3~5년이 걸리고 GPU는 분기 단위로 나옵니다. 이 속도 차이가 매출의 '크기'가 아니라 '시점'을 흔듭니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">신용 쪽도 같은 구조입니다. S&amp;P는 엔비디아가 고객에게 신용을 더 서 주면 등급을 또 내릴 수 있다고 적었습니다. 시장은 5년 CDS 131bp로 엔비디아를 여전히 가장 안전한 AI 신용으로 보고 있습니다. 다만 그 안전이 '고객을 지원해 주는 능력'에 기대고 있고, 그 능력이 '전기 연결'에 묶여 있다면 두 위험은 따로 움직이지 않습니다 [S&amp;P, Bloomberg].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">같은 날 엔비디아 주가는 4.60% 떨어진 134.93달러로 마감했습니다. 하루 전 141.44달러에서 6.51달러 빠졌습니다. 12월 21일 하원이 수출통제 현대화법(S.6088)을 331 대 0으로 통과시킨 것과 S&amp;P 강등이 겹쳤습니다. AMD는 5.8%, 브로드컴은 2.7%, 필라델피아 반도체지수는 4.6% 떨어졌습니다 [Yahoo Finance, Reuters].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">주가는 10월 6일 종가 239.24달러의 43.6% 아래입니다. 12월 16일 118.25달러의 14.1% 위입니다. 시가총액 3.238조 달러, 발행주식 240억 주 기준 TTM P/E는 14.5배입니다. 컨센서스 FY27 EPS 9.63달러, FY28 16.43달러, FY29 21.82달러를 그대로 쓰면 배수는 14.0배, 8.2배, 6.2배입니다 [Yahoo Finance, 자체 계산].</p>
+
+<h2 id="sec-8" style="margin:46px 0 18px 0">2027~2028년 세 갈래 시나리오와 무효 조건</h2>
+<div style="background:#eef4fc;border-radius:12px;padding:14px 18px;margin:0 0 18px 0"><span style="background:#1c4e8c;color:#fff;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:800">쉽게 말하면</span> <span style="font-size:15px;color:#0f172a">기본은 컨센서스 FY28 EPS 16.43달러에 8.5배를 붙인 140달러입니다. 조사가 깔끔하게 끝나면 204달러, 수출통제 위반과 전력 동결이 겹치면 77달러로 봤어요.</span></div>
+<p style="margin:0 0 18px 0;line-height:1.85">시나리오의 축은 두 개입니다. 하나는 S&amp;P가 적은 하방 조건(수출통제 위반, 조사로 인한 운영 차질, 조정 부채 1.5배)이 현실이 되는지입니다. 다른 하나는 PJM의 16,313MW 부족이 실제 연결 지연으로 이어지는지입니다. FY28 EPS는 컨센서스 16.43달러를 기본값으로 두고, 낙관과 비관에서만 조정했습니다 [컨센서스, 자체 계산, 추정].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">확률은 낙관 25%, 기본 50%, 비관 25%로 뒀습니다. 목표주가는 FY28 EPS에 적용 배수를 곱한 값입니다. 확률 가중값은 140달러로 현재 주가와 거의 같습니다. 12월 17일 기준 애널리스트 45명의 평균 목표가는 220달러, CNN 집계 70명의 중간값은 227.50달러였습니다. 시장은 이미 어느 정도 좋은 시나리오를 가격에 넣고 있습니다 [The Fly, CNN, 자체 계산].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">이 시나리오가 틀리면 다시 계산해야 합니다. 낙관은 FY28 EPS 컨센서스가 내려가거나 매출총이익률이 70% 아래로 빠지면 깨집니다. 비관은 S&amp;P가 전망을 안정적으로 바꾸거나 10-K에서 내부통제 취약점이 해소되고 FERC가 3월 백스톱 경매를 승인해 새 공급이 잡히면 약해집니다. 세 갈래 모두의 공통 변수는 '누가 그 전기 요금을 내는가'입니다.</p>
+
+<figure style="margin:0 0 10px 0"><img decoding="async" height="564" src="https://owen-yc.github.io/assets/images/14_table-scenario-nvda-20261223.webp" alt="FY28 기준 시나리오 표. 낙관 204달러, 기본 140달러, 비관 77달러, 확률 가중 140달러와 조건" loading="lazy" width="1240" style="width:100%;height:auto"><figcaption style="font-size:13px;color:#8a8a8a;line-height:1.6;margin-top:2px">FY28 EPS 기준 세 갈래 시나리오 (자료: 컨센서스, 자체 계산)</figcaption></figure>
+
+<div style="background:#0f2137;color:#fff;border-radius:14px;padding:20px 22px;margin:26px 0">
+<p style="margin:0 0 8px;color:#e9c46a;font-size:13px;font-weight:800;letter-spacing:.04em">판단 기준</p>
+<p style="margin:0;font-size:16px;line-height:1.8">현재 주가는 FY28 EPS 16.43달러의 8.2배입니다. 이 배수는 성장이 멈춘다는 가정이 아니라, 성장을 막는 두 변수(신용과 전력)를 시장이 아직 계산하지 못한다는 뜻입니다.</p>
+</div>
+
+<h2 id="sec-9" style="margin:46px 0 18px 0">지금부터 확인할 다섯 가지</h2>
+<div style="background:#eef4fc;border-radius:12px;padding:14px 18px;margin:0 0 18px 0"><span style="background:#1c4e8c;color:#fff;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:800">쉽게 말하면</span> <span style="font-size:15px;color:#0f172a">S&amp;P 원문의 세 가지 하방 조건부터 10-K 내부통제, 2월 실적, 3~5월 PJM 경매, 내년 여름 전력 상황까지 순서대로 보시면 됩니다.</span></div>
+<p style="margin:0 0 18px 0;line-height:1.85">첫째는 S&amp;P 원문입니다. 등급 숫자보다 하방 조건 세 줄을 먼저 읽으세요. 수출통제 위반, 중국 노출에 대한 오해 소지, 그리고 조정 부채 1.5배입니다. 둘째는 2027년 1월 제출될 2027회계연도 10-K입니다. 12월 9일 10-Q에 적힌 내부통제 취약점이 해소됐는지, 대만 통제 품목 출하 재검토에서 과징금 추정이 나오는지 확인하면 됩니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">셋째는 2027년 2월 하순으로 예상되는 2027회계연도 4분기 실적입니다. 4분기 가이던스는 매출 1,300억 달러(±3%)이고, 여기에 중국 데이터센터 매출은 0으로 들어가 있습니다. 회사가 제시한 2028회계연도 성장률 75%를 유지하는지가 다음 판단의 기준입니다. 넷째는 2027년 3월 1일 열릴 예정인 PJM Reliability Backstop 경매입니다. FERC 승인이 전제입니다. 결과는 5월 10일 무렵 나옵니다. 다섯째는 2027년 여름 PJM의 통제 정전 가능성과 신규 대형 부하 연결 규칙입니다.</p>
+
+<figure style="margin:0 0 10px 0"><img decoding="async" height="612" src="https://owen-yc.github.io/assets/images/15_table-checklist-nvda-20261223.webp" alt="확인 일정 표. S&amp;P 원문, 2027년 1월 10-K, 2월 하순 실적, 3월 1일 PJM 경매, 2027년 여름 전력 상황 다섯 항목" loading="lazy" width="1240" style="width:100%;height:auto"><figcaption style="font-size:13px;color:#8a8a8a;line-height:1.6;margin-top:2px">지금부터 확인할 다섯 가지 일정 (자료: S&amp;P, PJM, FERC, NVIDIA)</figcaption></figure>
+
+<div style="background:#0f2137;color:#fff;border-radius:14px;padding:20px 22px;margin:26px 0">
+<p style="margin:0 0 8px;color:#e9c46a;font-size:13px;font-weight:800;letter-spacing:.04em">체크</p>
+<p style="margin:0;font-size:16px;line-height:1.8">S&amp;P 원문의 1.5배 조건과 PJM의 3월 백스톱 경매를 같은 달력에 놓고 보세요. 하나는 신용의 문턱이고 하나는 전기의 문턱입니다.</p>
+</div>
+
+<div class="faq" style="margin:30px 0">
+<h3 style="margin:0 0 14px;font-size:22px">질문 다섯 개를 골라 풀었습니다</h3>
+<blockquote style="margin:0 0 16px;padding:14px 18px;border-left:4px solid #0f766e;background:#f7f9fc;border-radius:0 10px 10px 0"><p style="margin:0 0 6px;font-weight:800;color:#0f172a">Q. S&amp;P가 AA에서 AA-로 내렸는데 엔비디아 신용에 큰 문제가 생긴 건가요?</p><p style="margin:0;line-height:1.8">아닙니다. AA-는 여전히 투자등급 상위이고 단기 등급은 A-1+입니다. 장기부채 324억 달러 대비 현금 및 채무증권이 535억 달러입니다. 9개월 이자보상배율은 278배입니다. S&amp;P도 사업과 재무 기반은 강하다고 밝혔습니다. 문제는 실적이 아니라 거버넌스와 수출통제입니다.</p></blockquote>
+<blockquote style="margin:0 0 16px;padding:14px 18px;border-left:4px solid #0f766e;background:#f7f9fc;border-radius:0 10px 10px 0"><p style="margin:0 0 6px;font-weight:800;color:#0f172a">Q. 5년 CDS 131bp는 얼마나 위험한 수준인가요?</p><p style="margin:0;line-height:1.8">채무 100만 달러를 5년 보장하는 데 연 1만 3,100달러입니다. 2025년 말 39bp에서 3.4배 올랐지만 코어위브 1,139.8bp, 오라클 356.9bp보다는 훨씬 낮습니다. 회수율 40%를 가정한 자체 계산으로 5년 누적 부도확률은 약 10.3%입니다.</p></blockquote>
+<blockquote style="margin:0 0 16px;padding:14px 18px;border-left:4px solid #0f766e;background:#f7f9fc;border-radius:0 10px 10px 0"><p style="margin:0 0 6px;font-weight:800;color:#0f172a">Q. S&amp;P가 말한 1.5배는 무슨 뜻인가요?</p><p style="margin:0;line-height:1.8">S&amp;P가 자체 기준으로 조정한 부채를 EBITDA로 나눈 값입니다. 고객 지원이나 주주환원이 커져 1.5배를 넘으면 추가 강등 조건에 걸립니다. 장기부채 324억 달러에 보증 1,050억 달러를 다 더해도 연환산 EBITDA 2,642억 달러의 0.52배입니다.</p></blockquote>
+<blockquote style="margin:0 0 16px;padding:14px 18px;border-left:4px solid #0f766e;background:#f7f9fc;border-radius:0 10px 10px 0"><p style="margin:0 0 6px;font-weight:800;color:#0f172a">Q. PJM 감시기구의 연결 중단 요구는 실제로 시행되나요?</p><p style="margin:0;line-height:1.8">구속력이 없습니다. 모니터링 애널리틱스는 시장감시기구라 명령 권한이 없고, 규칙 변경은 FERC 승인이 필요합니다. PJM은 2027년 3월 신뢰도 백스톱 경매를 제안했습니다. 새 데이터센터가 자체 발전을 가져오게 하는 방향으로 가고 있습니다.</p></blockquote>
+<blockquote style="margin:0 0 16px;padding:14px 18px;border-left:4px solid #0f766e;background:#f7f9fc;border-radius:0 10px 10px 0"><p style="margin:0 0 6px;font-weight:800;color:#0f172a">Q. 이 뉴스가 주가에는 어떤 의미인가요?</p><p style="margin:0;line-height:1.8">12월 22일 엔비디아는 4.60% 떨어진 134.93달러로 마감했습니다. 같은 날 수출통제 법안 통과가 겹쳤습니다. S&amp;P는 이번 문제가 영업 성과를 훼손할 것으로 보지 않는다고 밝혔습니다. 다만 추가 강등과 전력 연결 지연은 매출 시점을 늦출 수 있습니다. 투자 권유가 아닙니다.</p></blockquote>
+</div>
+
+<p style="margin:0 0 18px 0;line-height:1.85">1차 원문은 <a href="https://spratings.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3679945" style="color:#1d4ed8;font-weight:700">S&amp;P Global Ratings 보고서(2026-12-22)</a>, <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm" style="color:#1d4ed8;font-weight:700">NVIDIA 10-Q(2026-10-25)</a>, <a href="https://www.prnewswire.com/news-releases/pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply-302973983.html" style="color:#1d4ed8;font-weight:700">PJM 보도자료(2026-12-22)</a>에서 확인하실 수 있습니다. PJM 경매 상세 자료는 <a href="https://www.pjm.com/markets-and-operations/rpm" style="color:#1d4ed8;font-weight:700">PJM 용량시장 페이지</a>에 있습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">시장 반응은 <a href="https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html" style="color:#1d4ed8;font-weight:700">CNBC(2026-12-22)</a>, <a href="https://finance.yahoo.com/energy/articles/biggest-us-grid-pjm-power-213452473.html" style="color:#1d4ed8;font-weight:700">블룸버그 PJM 보도(Yahoo Finance)</a>, <a href="https://finance.yahoo.com/technology/ai/articles/p-500-nasdaq-futures-slip-101249536.html" style="color:#1d4ed8;font-weight:700">로이터 시장 마감</a>에 정리되어 있습니다. 차트는 <a href="https://www.tradingview.com/?aff_id=1176684" style="color:#1d4ed8;font-weight:700" rel="sponsored nofollow noopener">트레이딩뷰</a>에서 같은 숫자로 확인하실 수 있고, 이 링크는 제휴 링크입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">함께 보시면 좋은 글도 남겨 둡니다. <a href="https://owen-yc.github.io/posts/nvidia-q3-fy27-earnings-quality-20261218/" style="color:#1d4ed8;font-weight:700">엔비디아 순이익 1,833억 달러, 255억 달러는 주식에서 나왔습니다</a>, <a href="https://owen-yc.github.io/posts/export-controls-modernization-act-20261222/" style="color:#1d4ed8;font-weight:700">수출통제 현대화법 331 대 0과 SK하이닉스 -5.21%</a>, <a href="https://owen-yc.github.io/posts/hormuz-oil-90-ai-credit-cds-20261220/" style="color:#1d4ed8;font-weight:700">브렌트유 $90 돌파와 코어위브 5년 CDS 1,077bp</a>, <a href="https://owen-yc.github.io/posts/nscale-monarch-anthropic-20261221/" style="color:#1d4ed8;font-weight:700">앤스로픽 446억 달러 데이터센터의 철골</a>입니다.</p>
+
+<div class="keybox" style="background:#f7f9fc;border:1px solid #e3e8ef;border-radius:14px;padding:20px 22px;margin:30px 0 10px 0">
+<p style="font-weight:800;margin:0 0 10px;color:#0f172a">30초 핵심 결론</p>
+<p style="margin:0 0 12px;line-height:1.9">솔직히 신용등급 한 칸은 큰 뉴스가 아닙니다. 엔비디아는 장기부채 324억 달러에 현금 535억 달러, 이자보상배율 278배인 회사예요. 무서운 건 그 아래 적힌 세 줄입니다. 수출통제 위반은 등급을 또 내릴 수 있고, 고객에게 신용을 더 서 주면 1.5배 문턱에 닿습니다. 같은 날 PJM은 16,313MW가 부족하다고 했고요.</p>
+<p style="margin:0;line-height:1.9">GPU를 만들 돈은 충분합니다. 다음 주문이 도착하는 시계는 전기와 신용이 정합니다.</p>
+</div>
+
+<div style="border:1px solid #e3e8ef;border-radius:14px;padding:18px 20px;margin:26px 0;background:#fff">
+<p style="margin:0 0 6px;font-weight:800;color:#0f172a">확인할 기준</p>
+<p style="margin:0 0 10px;line-height:1.8;color:#334155">이 글의 숫자는 S&amp;P 보고서(2026-12-22), NVIDIA 10-Q(2026-10-25), PJM 2029/2030 BRA(2026-12-22)를 기준으로 한 정리입니다. 시나리오와 조정 부채 계산은 표시된 가정에 따른 자체 추정이지 투자 조언이 아닙니다.</p>
+<p style="margin:8px 0 0;line-height:1.8;color:#334155">후속 분석은 RSS(feed.xml)로 구독하시면 새 글이 올라올 때 바로 받아볼 수 있습니다.</p>
+</div>
+
+<p style="font-size:12.5px;color:#8a8a8a">[출처: S&amp;P Global Ratings 「NVIDIA Corp. Rating Lowered To 'AA-' On Elevated M&amp;G Risk; Outlook Negative」(2026-12-22), SEC 10-Q(2026-10-25)·10-K(2026-01-25)·NT 10-Q(2026-12-04), PJM Interconnection 2029/2030 BRA 보도자료(2026-12-22), PJM RPM 페이지, Bloomberg·Reuters·CNBC·머니컨트롤(2026-12-22·23), Tenet Research(2026-12-09), Yahoo Finance. 2026-12-23 확인. 자체 계산은 표시된 조건 기준이며 투자 자문이 아닙니다]</p>
+]]></content:encoded>
+    </item>
     <item>
       <title>취학 전 영어학원비 300만 원, 12월 31일 넘기면 45만 원이 0원 됩니다</title>
       <link>https://owen-yc.github.io/posts/education-expense-credit-20261223/</link>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 890" width="1240" height="890" font-family="Pretendard, Noto Sans KR, sans-serif">
+<rect width="1240" height="890" fill="#F8F9FC"/>
+<text x="40" y="52" font-size="33" font-weight="800" fill="#14213A">신용등급 AA-와 16.3GW, 두 숫자가 같은 질문을 가리킵니다</text>
+<text x="40" y="88" font-size="20" fill="#64748B">S&amp;P 강등(2026-12-22) · PJM 2029/30 용량 경매(2026-12-22) · 2026-12-23 기준</text>
+<line x1="40" y1="112" x2="1200" y2="112" stroke="#E2E8F0" stroke-width="2"/>
+<rect x="40" y="136" width="260" height="250" rx="14" fill="#EEF4FC"/>
+<text x="64" y="176" font-size="18" font-weight="800" fill="#0F766E">1단계 · 등급</text>
+<text x="64" y="232" font-size="40" font-weight="900" fill="#14213A">AA → AA-</text>
+<text x="64" y="282" font-size="17" fill="#263244">S&amp;P 2026-12-22</text>
+<text x="64" y="308" font-size="17" fill="#263244">전망 부정적</text>
+<text x="64" y="350" font-size="15" fill="#64748B">단기 A-1+ 유지</text>
+<text x="306" y="262" font-size="32" font-weight="900" fill="#0F766E">→</text>
+<rect x="330" y="136" width="260" height="250" rx="14" fill="#EEF4FC"/>
+<text x="354" y="176" font-size="18" font-weight="800" fill="#0F766E">2단계 · 시장</text>
+<text x="354" y="232" font-size="40" font-weight="900" fill="#14213A">131bp</text>
+<text x="354" y="282" font-size="17" fill="#263244">5년 CDS · 39bp의 3.4배</text>
+<text x="354" y="308" font-size="17" fill="#263244">1일 +3.9bp</text>
+<text x="354" y="350" font-size="15" fill="#64748B">AI 인프라 최저권</text>
+<text x="596" y="262" font-size="32" font-weight="900" fill="#0F766E">→</text>
+<rect x="620" y="136" width="260" height="250" rx="14" fill="#FEF7DC"/>
+<text x="644" y="176" font-size="18" font-weight="800" fill="#B45309">3단계 · 재무</text>
+<text x="644" y="232" font-size="40" font-weight="900" fill="#14213A">0.52배</text>
+<text x="644" y="282" font-size="17" fill="#263244">보증 1,050억 달러 포함</text>
+<text x="644" y="308" font-size="17" fill="#263244">조정부채 / EBITDA</text>
+<text x="644" y="350" font-size="15" fill="#64748B">S&amp;P 트리거 1.5배</text>
+<text x="886" y="262" font-size="32" font-weight="900" fill="#0F766E">→</text>
+<rect x="910" y="136" width="260" height="250" rx="14" fill="#0F2137"/>
+<text x="934" y="176" font-size="16" font-weight="800" fill="#E9C46A">4단계 · 전력</text>
+<text x="934" y="236" font-size="38" font-weight="900" fill="#FFFFFF">16,313MW</text>
+<text x="934" y="290" font-size="17" fill="#C7D2DE">PJM 2029/30 부족</text>
+<text x="934" y="318" font-size="17" fill="#C7D2DE">예비율 8.0% vs 20.4%</text>
+<text x="934" y="356" font-size="15" fill="#A0AEBE">신규 연결 중단 촉구</text>
+<rect x="40" y="410" width="1160" height="338" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="64" y="450" font-size="21" font-weight="800" fill="#14213A">같은 날, 두 시계가 가리킨 것</text>
+<rect x="64" y="470" width="350" height="250" rx="10" fill="#EEF4FC"/>
+<text x="84" y="502" font-size="17" font-weight="800" fill="#0F766E">S&amp;P가 본 것 · 거버넌스</text>
+<text x="84" y="540" font-size="16" fill="#263244">내부통제 취약점</text>
+<text x="84" y="566" font-size="16" fill="#263244">CEO 관계 미보고</text>
+<text x="84" y="592" font-size="16" fill="#263244">대만 통제 품목 출하 재검토</text>
+<text x="84" y="618" font-size="16" fill="#263244">수출통제 위반 가능성</text>
+<text x="84" y="644" font-size="16" font-weight="800" fill="#B45309">다음 강등: 조정부채 1.5배</text>
+<text x="84" y="684" font-size="14" fill="#64748B">사업·재무 기반은 강하다고 명시</text>
+<rect x="444" y="470" width="350" height="250" rx="10" fill="#FEF7DC"/>
+<text x="464" y="502" font-size="17" font-weight="800" fill="#B45309">PJM이 본 것 · 전력</text>
+<text x="464" y="540" font-size="16" fill="#263244">데이터센터 27,604MW</text>
+<text x="464" y="566" font-size="16" fill="#263244">피크 171,916MW의 16.1%</text>
+<text x="464" y="592" font-size="16" fill="#263244">연결 10,782 + 예정 16,822</text>
+<text x="464" y="618" font-size="16" fill="#263244">부족 16,313MW</text>
+<text x="464" y="644" font-size="16" font-weight="800" fill="#B45309">예비율 8.0% vs 목표 20.4%</text>
+<text x="464" y="684" font-size="14" fill="#64748B">감시기구: 신규 연결 중단 촉구</text>
+<rect x="824" y="470" width="352" height="250" rx="10" fill="#F2F9F6"/>
+<text x="844" y="502" font-size="17" font-weight="800" fill="#0F766E">시장이 본 것 · 가격</text>
+<text x="844" y="540" font-size="16" fill="#263244">주가 $134.93 (−4.60%)</text>
+<text x="844" y="566" font-size="16" fill="#263244">고점 239.24 대비 −43.6%</text>
+<text x="844" y="592" font-size="16" fill="#263244">FY28 EPS 16.43달러</text>
+<text x="844" y="618" font-size="16" fill="#263244">적용 배수 8.2배</text>
+<text x="844" y="644" font-size="16" font-weight="800" fill="#B45309">코어위브 CDS 1,139.8bp</text>
+<text x="844" y="684" font-size="14" fill="#64748B">S&amp;P 500 −0.42% · 나스닥 −1.08%</text>
+<rect x="40" y="770" width="1160" height="62" rx="12" fill="#0F2137"/>
+<text x="64" y="808" font-size="20" font-weight="800" fill="#FFFFFF">GPU를 만들 돈은 충분합니다 · 문제는 GPU를 꽂을 전기와 그 돈을 빌려줄 신용입니다</text>
+<text x="40" y="862" font-size="17" fill="#475569">자료: S&amp;P Global Ratings, SEC 10-Q(2026-10-25), PJM 2029/2030 BRA, Monitoring Analytics, Bloomberg, Yahoo Finance · 2026-12-23</text>
+</svg>
