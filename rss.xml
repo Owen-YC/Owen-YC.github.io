@@ -11,10 +11,189 @@
     <copyright>© 2026 Owen Research</copyright>
     <managingEditor>owen@owen-yc.github.io (Owen)</managingEditor>
     <webMaster>owen@owen-yc.github.io (Owen)</webMaster>
-    <lastBuildDate>Wed, 23 Dec 2026 17:25:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 13:05:00 +0900</lastBuildDate>
     <generator>Owen Research build.py</generator>
     <ttl>120</ttl>
     <atom:link href="https://owen-yc.github.io/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>기부금 세액공제 15%, 한도는 총급여가 아니라 근로소득금액 30%입니다</title>
+      <link>https://owen-yc.github.io/posts/donation-credit-20261224/</link>
+      <guid isPermaLink="true">https://owen-yc.github.io/posts/donation-credit-20261224/</guid>
+      <pubDate>Thu, 24 Dec 2026 13:05:00 +0900</pubDate>
+      <dc:creator>Owen</dc:creator>
+      <category>MONEY·LIFE</category>
+      <category>기부금세액공제</category>
+      <category>연말정산</category>
+      <category>기부금한도</category>
+      <category>근로소득금액</category>
+      <category>종교단체기부금</category>
+      <category>정치자금기부금</category>
+      <category>이월공제</category>
+      <category>표준세액공제</category>
+      <category>12월31일</category>
+      <category>소득세법59조의4</category>
+      <description>2026년 귀속 기부금 세액공제는 특례기부금과 일반기부금을 합친 금액의 15%를 산출세액에서 뺍니다. 그 금액이 1,000만 원을 넘으면 초과분에 30%를 붙입니다. 한도는 총급여가 아니라 근로소득금액에서 계산합니다. 총급여 5,000만 원이면 근로소득금액이 3,775만 원이라 일반기부금 한도는 1,132만 5,000원이고, 종교단체에만 기부하면 한도가 10%인 377만 5,000원으로 줄어듭니다. 2026년 12월 31일까지 지급한 기부금이 2026년 몫이며, 한도를 넘은 금액은 다음 해부터 10년을 이월해 공제합니다.</description>
+      <content:encoded><![CDATA[<p class="article-dek" style="font-size:19px;font-weight:700;color:#0f172a;line-height:1.75">2026년 귀속 기부금 세액공제는 특례기부금과 일반기부금을 합친 금액의 15%를 산출세액에서 뺍니다. 그 금액이 1,000만 원을 넘으면 초과분에 30%를 붙입니다. 한도는 총급여가 아니라 근로소득금액에서 계산합니다. 총급여 5,000만 원이면 근로소득금액이 3,775만 원이라 일반기부금 한도는 1,132만 5,000원이고, 종교단체에만 기부하면 한도가 10%인 377만 5,000원으로 줄어듭니다. 2026년 12월 31일까지 지급한 기부금이 2026년 몫이며, 한도를 넘은 금액은 다음 해부터 10년을 이월해 공제합니다.</p>
+
+<p style="margin:0 0 18px 0;line-height:1.7;font-size:14px;color:#64748b">기준일 2026년 12월 24일 · 약 16분 분량 · 소득세법 제59조의4 제4항·제9항, 제61조 제2항, 조세특례제한법 제76조 제1항, 지방세특례제한법 제167조의2, 국세청 연말정산 종합 안내</p>
+
+<div style="background:#eef4fc;border-radius:14px;padding:18px 20px;margin:24px 0">
+<p style="margin:0 0 8px"><span style="background:#1c4e8c;color:#fff;border-radius:999px;padding:4px 12px;font-size:13px;font-weight:800">쉽게 말하면</span></p>
+<p style="margin:0;font-size:17px;line-height:1.8;color:#0f172a">기부금 세액공제는 한 해 동안 낸 기부금의 15%를 세금에서 빼 주는 제도입니다. 1,000만 원을 넘는 금액에는 30%가 붙습니다. 금액 한도는 총급여가 아니라 총급여에서 근로소득공제를 뺀 근로소득금액으로 재고, 종교단체에 기부하면 그 한도가 소득금액의 10%로 줄어듭니다.</p>
+</div>
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:0 0 24px 0;font-size:14px">
+<div style="border:1px solid #e3e8ef;border-radius:10px;padding:12px 14px;background:#fff"><strong style="color:#0f766e">기부금 세액공제</strong><br><span style="color:#475569">산출세액에서 직접 빼는 특별세액공제입니다. 과세표준을 낮추는 소득공제와 다릅니다.</span></div>
+<div style="border:1px solid #e3e8ef;border-radius:10px;padding:12px 14px;background:#fff"><strong style="color:#0f766e">근로소득금액</strong><br><span style="color:#475569">총급여에서 근로소득공제를 뺀 금액입니다. 기부금 한도의 기준이 됩니다.</span></div>
+<div style="border:1px solid #e3e8ef;border-radius:10px;padding:12px 14px;background:#fff"><strong style="color:#0f766e">특례·일반기부금</strong><br><span style="color:#475569">국가·지자체에 내는 특례기부금과 사회복지·종교 등 공익단체에 내는 일반기부금입니다. 둘을 합쳐 15%와 30%가 붙습니다.</span></div>
+<div style="border:1px solid #e3e8ef;border-radius:10px;padding:12px 14px;background:#fff"><strong style="color:#0f766e">표준세액공제</strong><br><span style="color:#475569">보험료·의료비·교육비·기부금 세액공제를 하나도 신청하지 않은 근로자에게 붙는 연 13만 원입니다.</span></div>
+</div>
+
+<div class="keybox" style="background:#f7f9fc;border:1px solid #e3e8ef;border-radius:14px;padding:20px 22px;margin:26px 0">
+<p style="font-weight:800;margin:0 0 10px;color:#0f172a">30초 핵심 결론</p>
+<ul style="margin:0;padding-left:18px;line-height:1.95">
+<li>2026년 귀속 기부금 세액공제는 특례·일반기부금 합계 <strong>1,000만 원까지 15%</strong>, 초과분 <strong>30%</strong>입니다. 지방소득세 10%를 더하면 16.5%와 33%입니다 [소득세법 제59조의4 제4항, 지방세특례제한법 제167조의2].</li>
+<li>한도는 총급여가 아니라 <strong>근로소득금액</strong> 기준입니다. 총급여 5,000만 원이면 근로소득금액 3,775만 원의 30%인 <strong>1,132만 5,000원</strong>입니다.</li>
+<li>종교단체에 기부하면 한도가 근로소득금액의 <strong>10%</strong>입니다. 같은 총급여 5,000만 원이면 <strong>377만 5,000원</strong>이고, 교회에 500만 원을 내면 122만 5,000원은 이월됩니다.</li>
+<li>정치자금기부금은 10만 원까지 100/110, 10만 원 초과는 15%, 3,000만 원 초과는 25%입니다 [조세특례제한법 제76조]. 100만 원이면 <strong>22만 5,909원</strong>으로 일반기부금 15만 원보다 7만 5,909원 많습니다.</li>
+<li>2026년 12월 31일까지 지급한 기부금이 2026년 귀속입니다. 한도 초과분은 특례·일반기부금만 다음 해부터 10년 이월하고, 정치자금·고향사랑·우리사주조합기부금은 이월되지 않습니다.</li>
+</ul>
+</div>
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin:0 0 26px 0;text-align:center">
+<div style="background:#eef4fc;border-radius:12px;padding:16px 10px"><div style="font-size:26px;font-weight:900;color:#1c4e8c">15%·30%</div><div style="font-size:13px;color:#334f75;margin-top:4px">1,000만 원 이하·초과분<br>지방세 포함 16.5%·33%</div></div>
+<div style="background:#f2f9f6;border-radius:12px;padding:16px 10px"><div style="font-size:24px;font-weight:900;color:#0f766e">1,132만 5,000원</div><div style="font-size:13px;color:#0a6b4a;margin-top:4px">일반기부금 한도<br>3,775만 원 × 30%</div></div>
+<div style="background:#fef7dc;border-radius:12px;padding:16px 10px"><div style="font-size:24px;font-weight:900;color:#8a6d1d">377만 5,000원</div><div style="font-size:13px;color:#6b5a1f;margin-top:4px">종교단체만<br>3,775만 원 × 10%</div></div>
+<div style="background:#f2f9f6;border-radius:12px;padding:16px 10px"><div style="font-size:26px;font-weight:900;color:#0f766e">10년</div><div style="font-size:13px;color:#0a6b4a;margin-top:4px">한도 초과분 이월<br>특례·일반기부금만</div></div>
+</div>
+
+<figure style="margin:0 0 10px 0"><img decoding="async" height="1080" src="https://owen-yc.github.io/assets/images/01_thumb-don-20261224.webp" alt="기부금 세액공제 15%, 한도는 총급여가 아니라 근로소득금액 30%라는 표지. 총급여 5,000만 원이면 1,132만 5,000원, 종교단체에만 내면 377만 5,000원" loading="lazy" width="1080" style="width:100%;height:auto"><figcaption style="font-size:13px;color:#8a8a8a;line-height:1.6;margin-top:2px">총급여 5,000만 원 기준 일반기부금 한도 1,132만 5,000원 (표지: 직접 제작)</figcaption></figure>
+
+<h2 id="sec-1" style="margin:46px 0 18px 0">기부금 세액공제 15%, 공제율보다 한도가 먼저입니다</h2>
+<div style="background:#eef4fc;border-radius:12px;padding:14px 18px;margin:0 0 18px 0"><span style="background:#1c4e8c;color:#fff;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:800">쉽게 말하면</span> <span style="font-size:15px;color:#0f172a">15%가 먼저 붙는 게 아니라 한도가 먼저예요. 한도 안에 들어가는 기부금에 15%가 붙고, 넘는 금액에는 30%가 붙습니다.</span></div>
+<p style="margin:0 0 18px 0;line-height:1.85">근로소득이 있는 거주자가 2026년에 지급한 기부금 가운데 특례기부금과 일반기부금을 합한 금액의 15%를 종합소득산출세액에서 뺍니다. 그 금액이 1,000만 원을 넘으면 초과분에 30%를 적용합니다 [소득세법 제59조의4 제4항].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">1,000만 원 기준은 기부처별이 아니라 특례기부금과 일반기부금을 합한 금액입니다. 정치자금기부금과 고향사랑기부금, 우리사주조합기부금은 이 합계에서 빠지고 따로 공제율이 정해져 있습니다 [국세청 연말정산 종합 안내].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">여기에 지방소득세 10%가 더 붙습니다 [지방세특례제한법 제167조의2]. 그래서 15%는 16.5%, 30%는 33%가 됩니다. 100만 원을 기부하면 소득세 15만 원과 지방소득세 1만 5,000원을 합쳐 16만 5,000원이 줄어듭니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">다만 이 조항은 2026년 12월 31일까지 적용하는 한시 조항입니다. 적용기한이 2026년 12월 31일까지라 2026년 귀속이 이 조항이 걸리는 마지막 과세연도입니다. 기한을 2029년 12월 31일로 늘리는 개정안(의안 2221925)은 2026년 10월 16일 국회에 제출되어 12월 24일 현재 본회의 심의 전입니다.</p>
+
+<figure style="margin:0 0 10px 0"><img decoding="async" height="901" src="https://owen-yc.github.io/assets/images/06_screen-nts-don-20261224.webp" alt="국세청 연말정산 종합 안내 기부금 세액공제 화면. 정치자금기부금은 10만 원 이하 100/110과 10만 원 초과 15%, 3천만 원 초과 25%, 특례기부금과 일반기부금은 15%와 1천만 원 초과 30%" loading="lazy" width="1240" style="width:100%;height:auto"><figcaption style="font-size:13px;color:#8a8a8a;line-height:1.6;margin-top:2px">국세청이 적은 기부금 세액공제 공제율과 공제순서 (자료: 국세청 연말정산 종합 안내, 2026-12-24 접속)</figcaption></figure>
+
+<h2 id="sec-2" style="margin:46px 0 18px 0">한도는 총급여가 아니라 근로소득금액 30%입니다</h2>
+<div style="background:#eef4fc;border-radius:12px;padding:14px 18px;margin:0 0 18px 0"><span style="background:#1c4e8c;color:#fff;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:800">쉽게 말하면</span> <span style="font-size:15px;color:#0f172a">한도는 총급여가 아니라 총급여에서 근로소득공제를 뺀 근로소득금액으로 계산해요. 총급여 5,000만 원이면 3,775만 원의 30%인 1,132만 5,000원입니다.</span></div>
+<p style="margin:0 0 18px 0;line-height:1.85">소득세법 제59조의4 제4항 제2호는 일반기부금 한도를 소득금액의 30%로 정합니다. 여기서 소득금액은 종합소득금액이고 근로자에게는 근로소득금액입니다. 총급여가 아닙니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">근로소득금액은 총급여에서 근로소득공제를 뺀 금액입니다 [소득세법 제47조]. 총급여 5,000만 원이면 근로소득공제가 1,225만 원이라 근로소득금액은 3,775만 원입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">그래서 일반기부금 한도는 3,775만 원의 30%인 1,132만 5,000원입니다. 총급여의 30%인 1,500만 원으로 계산하면 367만 5,000원이 많은 오답이 됩니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">특례기부금은 한도가 다릅니다. 국가나 지방자치단체에 무상으로 기증한 금품, 국방헌금, 천재지변 이재민 구호금품 같은 특례기부금은 근로소득금액 전액이 한도입니다 [제59조의4 제4항 제1호, 제34조 제2항 제1호].</p>
+
+<figure style="margin:0 0 10px 0"><img decoding="async" height="699" src="https://owen-yc.github.io/assets/images/03_table-limits-don-20261224.webp" alt="총급여별 근로소득공제와 근로소득금액, 일반기부금 한도 30%와 종교단체만 10% 표. 총급여 5,000만 원은 근로소득금액 3,775만 원으로 일반 한도 1,132만 5,000원, 종교단체만 377만 5,000원" loading="lazy" width="1240" style="width:100%;height:auto"><figcaption style="font-size:13px;color:#8a8a8a;line-height:1.6;margin-top:2px">총급여별 근로소득금액과 기부금 한도 (자료: 소득세법 제59조의4 제4항, 제47조, 자체 계산)</figcaption></figure>
+
+<p style="margin:0 0 18px 0;line-height:1.85">총급여 4,000만 원이면 근로소득금액 2,875만 원이라 일반기부금 한도가 862만 5,000원입니다. 총급여 8,000만 원이면 6,625만 원의 30%인 1,987만 5,000원입니다. 총급여 1억 원이면 8,525만 원의 30%인 2,557만 5,000원입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">국세청도 특례기부금과 일반기부금을 합쳐 1,000만 원까지 15%, 그 초과분에 30%를 적용한다고 적습니다. 기본공제대상자가 지급한 기부금은 특례기부금과 일반기부금만 합산되고, 정치자금·고향사랑·우리사주조합기부금은 본인이 낸 것만 공제합니다.</p>
+
+<div style="background:#0f2137;color:#fff;border-radius:14px;padding:20px 22px;margin:26px 0">
+<p style="margin:0 0 8px;color:#e9c46a;font-size:13px;font-weight:800;letter-spacing:.04em">핵심 판단</p>
+<p style="margin:0;font-size:16px;line-height:1.8">한도 계산의 출발점은 총급여가 아니라 근로소득금액입니다. 총급여에 30%를 곱하면 한도가 30% 넘게 부풀려집니다.</p>
+</div>
+
+<h2 id="sec-3" style="margin:46px 0 18px 0">종교단체에 기부하면 한도가 10%로 줄어듭니다</h2>
+<div style="background:#eef4fc;border-radius:12px;padding:14px 18px;margin:0 0 18px 0"><span style="background:#1c4e8c;color:#fff;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:800">쉽게 말하면</span> <span style="font-size:15px;color:#0f172a">교회나 성당, 사찰 같은 종교단체에 기부하면 한도가 근로소득금액의 30%가 아니라 10%로 줄어요. 대신 종교단체 밖에 낸 기부금은 20%까지 더 받을 수 있습니다.</span></div>
+<p style="margin:0 0 18px 0;line-height:1.85">종교단체에 기부한 금액이 있으면 일반기부금 한도는 근로소득금액의 10%에 min(근로소득금액의 20%, 종교단체 외 기부금)을 더한 금액입니다 [제59조의4 제4항 제2호가목].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">총급여 5,000만 원이면 근로소득금액이 3,775만 원이라 10%가 377만 5,000원이고 20%는 755만 원입니다. 종교단체에만 기부하면 755만 원은 더해지지 않아 한도가 377만 5,000원에서 멈춥니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">교회에 500만 원을 냈다고 해보겠습니다. 한도 377만 5,000원까지가 15%라 56만 6,250원, 지방세 포함 62만 2,875원이 세액공제됩니다. 넘친 122만 5,000원은 종교단체 일반기부금으로 다음 해부터 10년 이월됩니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">같은 500만 원을 사회복지단체에 냈다면 전액이 한도 안이라 75만 원, 지방세 포함 82만 5,000원이 됩니다. 기부처에 따라 18만 3,750원이 갈립니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">교회 300만 원과 사회복지단체 400만 원을 함께 냈다면 한도는 377만 5,000원에 400만 원을 더한 777만 5,000원입니다. 지출 700만 원 전액이 공제대상이라 105만 원, 지방세 포함 115만 5,000원입니다.</p>
+
+<figure style="margin:0 0 10px 0"><img decoding="async" height="579" src="https://owen-yc.github.io/assets/images/05_table-church-don-20261224.webp" alt="종교단체가 포함된 기부 구성별 한도 표. 교회 500만 원만 내면 한도 377만 5,000원으로 56만 6,250원, 교회 300만 원과 복지 400만 원은 한도 777만 5,000원으로 105만 원, 교회 300만 원과 복지 1,000만 원은 한도 1,132만 5,000원으로 189만 7,500원" loading="lazy" width="1240" style="width:100%;height:auto"><figcaption style="font-size:13px;color:#8a8a8a;line-height:1.6;margin-top:2px">종교단체가 포함될 때의 한도와 이월 (자료: 소득세법 제59조의4 제4항 제2호, 제61조 제2항, 자체 계산)</figcaption></figure>
+
+<div style="background:#0f2137;color:#fff;border-radius:14px;padding:20px 22px;margin:26px 0">
+<p style="margin:0 0 8px;color:#e9c46a;font-size:13px;font-weight:800;letter-spacing:.04em">주의</p>
+<p style="margin:0;font-size:16px;line-height:1.8">종교단체에만 기부한 사람의 한도는 근로소득금액의 10%입니다. 총급여 5,000만 원이면 377만 5,000원이라, 500만 원을 내도 122만 5,000원은 그해에 공제되지 않습니다.</p>
+</div>
+
+<h2 id="sec-4" style="margin:46px 0 18px 0">1,500만 원을 내면 189만 7,500원, 367만 5,000원은 이월됩니다</h2>
+<div style="background:#eef4fc;border-radius:12px;padding:14px 18px;margin:0 0 18px 0"><span style="background:#1c4e8c;color:#fff;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:800">쉽게 말하면</span> <span style="font-size:15px;color:#0f172a">총급여 5,000만 원 기준으로 일반기부금 100만·300만·1,000만·1,500만 원을 계산해 봤어요. 한도 1,132만 5,000원 안이냐 밖이냐로 계산이 갈립니다.</span></div>
+<p style="margin:0 0 18px 0;line-height:1.85">100만 원이면 15%가 15만 원, 지방세 포함 16만 5,000원입니다. 300만 원이면 45만 원, 지방세 포함 49만 5,000원입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">1,000만 원이면 150만 원, 지방세 포함 165만 원입니다. 한도 1,132만 5,000원 안이어서 1,000만 원 전액에 15%가 붙습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">1,500만 원이면 1,132만 5,000원까지만 공제대상입니다. 1,000만 원의 15%인 150만 원에 132만 5,000원의 30%인 39만 7,500원을 더해 189만 7,500원, 지방세 포함 208만 7,250원입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">나머지 367만 5,000원은 그해에 공제되지 않고 다음 과세기간 개시일부터 10년 이내에 끝나는 과세기간에 이월해 공제합니다 [소득세법 제61조 제2항].</p>
+
+<figure style="margin:0 0 10px 0"><img decoding="async" height="595" src="https://owen-yc.github.io/assets/images/04_table-cases-don-20261224.webp" alt="총급여 5,000만 원 기준 일반기부금 사례 표. 100만 원 15만 원, 300만 원 45만 원, 1,000만 원 150만 원, 1,500만 원은 한도 1,132만 5,000원으로 189만 7,500원과 이월 367만 5,000원" loading="lazy" width="1240" style="width:100%;height:auto"><figcaption style="font-size:13px;color:#8a8a8a;line-height:1.6;margin-top:2px">총급여 5,000만 원, 일반기부금 4가지 기부액 (자료: 소득세법 제59조의4 제4항, 자체 계산)</figcaption></figure>
+
+<h2 id="sec-5" style="margin:46px 0 18px 0">정치자금기부금은 100만 원에 22만 5,909원입니다</h2>
+<div style="background:#eef4fc;border-radius:12px;padding:14px 18px;margin:0 0 18px 0"><span style="background:#1c4e8c;color:#fff;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:800">쉽게 말하면</span> <span style="font-size:15px;color:#0f172a">정당이나 후원회에 내는 정치자금기부금은 10만 원까지 100/110으로 거의 전액이 돌아와요. 10만 원을 넘으면 15%, 3,000만 원을 넘으면 25%가 붙습니다.</span></div>
+<p style="margin:0 0 18px 0;line-height:1.85">조세특례제한법 제76조 제1항은 정치자금기부금 10만 원까지는 기부금액의 110분의 100을, 10만 원을 넘는 금액은 15%를, 3,000만 원을 넘는 금액은 25%를 산출세액에서 공제합니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">10만 원을 기부하면 소득세 90,909원과 지방소득세 9,091원으로 10만 원이 그대로 돌아옵니다. 100만 원이면 10만 원 몫 90,909원에 90만 원의 15%인 13만 5,000원을 더해 22만 5,909원, 지방세 포함 24만 8,500원입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">같은 100만 원을 일반기부금으로 내면 15만 원, 지방세 포함 16만 5,000원입니다. 정치자금이 7만 5,909원, 지방세 포함 8만 3,500원 더 큽니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">3,000만 원을 넘기면 구간 공제율이 25%로 내려갑니다. 일반기부금의 1,000만 원 초과분 30%보다 낮아집니다. 3,000만 원을 기부하면 소득세 457만 5,909원, 4,000만 원이면 707만 5,909원입니다.</p>
+
+<figure style="margin:0 0 10px 0"><img decoding="async" height="760" src="https://owen-yc.github.io/assets/images/08_vs-don-20261224.webp" alt="정치자금기부금 100만 원과 일반기부금 100만 원 비교 카드. 정치자금은 10만 원 100/110에 90만 원 15%로 22만 5,909원, 일반기부금은 15%로 15만 원, 차이 7만 5,909원" loading="lazy" width="1240" style="width:100%;height:auto"><figcaption style="font-size:13px;color:#8a8a8a;line-height:1.6;margin-top:2px">같은 100만 원의 정치자금기부금과 일반기부금 (자료: 조세특례제한법 제76조, 소득세법 제59조의4 제4항, 자체 계산)</figcaption></figure>
+
+<h2 id="sec-6" style="margin:46px 0 18px 0">이월은 특례·일반기부금만 됩니다</h2>
+<div style="background:#eef4fc;border-radius:12px;padding:14px 18px;margin:0 0 18px 0"><span style="background:#1c4e8c;color:#fff;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:800">쉽게 말하면</span> <span style="font-size:15px;color:#0f172a">한도를 넘은 기부금은 버려지지 않고 10년을 이월해 공제해요. 다만 정치자금과 고향사랑, 우리사주조합기부금은 이월되지 않아요.</span></div>
+<p style="margin:0 0 18px 0;line-height:1.85">소득세법 제61조 제2항은 한도액을 초과해 공제받지 못한 기부금과 산출세액을 넘어 공제되지 않은 기부금을 다음 과세기간 개시일부터 10년 이내에 끝나는 각 과세기간에 이월해 공제한다고 정합니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">이월공제가 되는 대상은 특례기부금과 일반기부금입니다. 정치자금기부금과 고향사랑기부금, 우리사주조합기부금은 조세특례제한법에 따른 별도 공제라 이월공제가 되지 않습니다 [국세청 연말정산 종합 안내].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">공제 순서도 정해져 있습니다. 이월된 특례기부금, 당해 연도 특례기부금, 이월된 종교단체 외 일반기부금, 당해 연도 종교단체 외 일반기부금, 이월된 종교단체 일반기부금, 당해 연도 종교단체 일반기부금 순입니다 [국세청].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">2021~2022년 귀속으로 이월된 기부금은 그해 공제율이 1,000만 원 이하 20%, 초과분 35%로 한시 상향됐던 만큼 2026년 연말정산에서도 상향된 공제율을 적용받습니다 [국세청].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">정치자금 100만 원을 15%로 계산해 15만 원으로 아는 분이 많습니다. 실제로는 22만 5,909원입니다. 반대로 결정세액이 0원이면 기부금 세액공제액은 다음 해로 이월되지만 정치자금은 그해에 사라집니다.</p>
+
+<h2 id="sec-7" style="margin:46px 0 18px 0">기부금 86만 6,667원 아래면 표준세액공제 13만 원이 더 큽니다</h2>
+<div style="background:#eef4fc;border-radius:12px;padding:14px 18px;margin:0 0 18px 0"><span style="background:#1c4e8c;color:#fff;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:800">쉽게 말하면</span> <span style="font-size:15px;color:#0f172a">보험료나 의료비 세액공제를 하나도 안 받는 직장인이라면 기부금 세액공제를 신청하는 순간 표준세액공제 13만 원을 못 받아요.</span></div>
+<p style="margin:0 0 18px 0;line-height:1.85">소득세법 제59조의4 제9항 제1호는 제1항부터 제4항까지의 공제를 신청하지 않은 근로자에게 표준세액공제 연 13만 원을 줍니다. 기부금 세액공제를 신청하면 이 13만 원을 받지 못합니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">기부금 세액공제가 15%이므로 13만 원을 넘으려면 기부금이 86만 6,667원을 넘어야 합니다. 50만 원을 기부하면 7만 5,000원이라 표준세액공제 13만 원보다 5만 5,000원 적습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">다만 보장성보험료 100만 원의 12%인 12만 원을 챙기는 것만으로도 표준세액공제는 이미 포기한 상태입니다. 의료비나 교육비 세액공제가 하나라도 있으면 이 경계는 따질 필요가 없습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">지방소득세 10%까지 붙여 계산해도 경계는 같습니다. 표준세액공제 13만 원에도 10%가 붙어 14만 3,000원이 되고 기부금 세액공제도 16.5%가 되기 때문입니다. 14만 3,000원을 16.5%로 나누면 86만 6,667원입니다.</p>
+
+<figure style="margin:0 0 10px 0"><img decoding="async" height="595" src="https://owen-yc.github.io/assets/images/09_table-std-don-20261224.webp" alt="기부금 세액공제와 표준세액공제 13만 원 비교 표. 50만 원은 7만 5,000원으로 표준세액공제가 유리하고 86만 6,667원이 경계, 100만 원과 300만 원은 기부금 세액공제가 유리" loading="lazy" width="1240" style="width:100%;height:auto"><figcaption style="font-size:13px;color:#8a8a8a;line-height:1.6;margin-top:2px">기부금 세액공제와 표준세액공제 13만 원의 경계 (자료: 소득세법 제59조의4 제9항, 자체 계산)</figcaption></figure>
+
+<figure style="margin:0 0 10px 0"><img decoding="async" height="574" src="https://owen-yc.github.io/assets/images/07_screen-law-don-20261224.webp" alt="국가법령정보센터 소득세법 제59조의4 제4항 화면. 특례기부금과 일반기부금을 합한 금액의 100분의 15와 1천만 원 초과분 100분의 30, 종교단체가 있으면 소득금액의 100분의 10에 100분의 20 한도, 제9항 제1호의 표준세액공제 연 13만 원" loading="lazy" width="1240" style="width:100%;height:auto"><figcaption style="font-size:13px;color:#8a8a8a;line-height:1.6;margin-top:2px">소득세법 제59조의4 제4항과 제9항 (자료: 국가법령정보센터, 2026-12-24 접속)</figcaption></figure>
+
+<h2 id="sec-8" style="margin:46px 0 18px 0">자주 틀리는 계산 세 가지</h2>
+<p style="margin:0 0 18px 0;line-height:1.85">첫째는 총급여 30%입니다. 총급여 5,000만 원의 일반기부금 한도는 1,500만 원이 아니라 1,132만 5,000원입니다. 1,500만 원을 기부하면 공제액이 300만 원이 아니라 189만 7,500원입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">둘째는 교회 500만 원입니다. 500만 원의 15%인 75만 원이 아니라 한도 377만 5,000원의 15%인 56만 6,250원입니다. 차이 18만 3,750원입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">셋째는 정치자금 100만 원입니다. 15만 원이 아니라 22만 5,909원입니다. 차이 7만 5,909원입니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">넷째로 한도를 넘은 기부금이 그해에 모두 사라진다고 아는 분이 많습니다. 특례·일반기부금은 10년을 이월하지만 정치자금과 고향사랑기부금은 이월되지 않습니다.</p>
+
+<figure style="margin:0 0 10px 0"><img decoding="async" height="579" src="https://owen-yc.github.io/assets/images/10_table-mistakes-don-20261224.webp" alt="자주 틀리는 계산 표. 일반기부금 1,500만 원은 한도 1,132만 5,000원으로 189만 7,500원, 교회 500만 원은 한도 377만 5,000원으로 56만 6,250원, 정치자금 100만 원은 22만 5,909원" loading="lazy" width="1240" style="width:100%;height:auto"><figcaption style="font-size:13px;color:#8a8a8a;line-height:1.6;margin-top:2px">흔한 계산과 맞는 계산 (자료: 소득세법 제59조의4 제4항, 조세특례제한법 제76조, 자체 계산)</figcaption></figure>
+
+<h2 id="sec-9" style="margin:46px 0 18px 0">12월 31일 전에 확인할 다섯 가지</h2>
+<div style="background:#eef4fc;border-radius:12px;padding:14px 18px;margin:0 0 18px 0"><span style="background:#1c4e8c;color:#fff;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:800">쉽게 말하면</span> <span style="font-size:15px;color:#0f172a">2026년 귀속은 2026년 12월 31일까지 지급한 기부금이 대상이에요. 지급일부터 증빙까지 다섯 항목을 차례로 보세요.</span></div>
+<p style="margin:0 0 18px 0;line-height:1.85">첫째 지급일입니다. 해당 과세기간에 지급한 기부금이 대상이라 2026년 12월 31일까지의 지급분이 2026년 귀속입니다. 2026년 12월 31일은 목요일이고, 2027년 1월에 내면 2027년 귀속이 되어 2028년 연말정산에 반영됩니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">둘째 기부처 구분입니다. 특례·일반기부금은 15%와 30%, 정치자금기부금은 10만 원까지 100/110, 고향사랑기부금은 별도 공제율이 적용됩니다. 어떤 기부금인지에 따라 공제율과 한도가 모두 달라집니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">셋째 한도입니다. 근로소득금액의 30%이고 종교단체에 기부한 금액이 있으면 10%에 20%를 더한 구조로 계산합니다. 한도를 넘는 금액은 이월되더라도 그해 세금은 줄지 않습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">넷째 증빙입니다. 홈택스 연말정산 간소화에서 조회되지 않으면 기부금단체에서 기부금 영수증을 받아 회사에 제출합니다 [국세청].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">다섯째 이월입니다. 한도를 넘어 이월된 기부금이 있으면 이월분이 당해 연도분보다 먼저 공제됩니다.</p>
+
+<figure style="margin:0 0 10px 0"><img decoding="async" height="635" src="https://owen-yc.github.io/assets/images/11_table-checklist-don-20261224.webp" alt="12월 31일 전 체크리스트 표. 지급일, 기부처 구분, 한도, 이월, 증빙 다섯 항목" loading="lazy" width="1240" style="width:100%;height:auto"><figcaption style="font-size:13px;color:#8a8a8a;line-height:1.6;margin-top:2px">12월 31일 전에 확인할 다섯 가지 (자료: 국세청 연말정산 안내, 소득세법 제59조의4 제4항, 자체 정리)</figcaption></figure>
+
+<figure style="margin:0 0 10px 0"><img decoding="async" height="760" src="https://owen-yc.github.io/assets/images/02_flow-don-20261224.svg" alt="기부금 세액공제 계산 흐름. 1단계 12월 31일 지급, 2단계 근로소득금액 3,775만 원, 3단계 1,000만 원까지 15%와 초과분 30%, 4단계 한도 1,132만 5,000원. 기부처별 100만 원 결과 비교" loading="lazy" width="1240" style="width:100%;height:auto"><figcaption style="font-size:13px;color:#8a8a8a;line-height:1.6;margin-top:2px">기부처 → 한도 → 공제율 → 한도 적용 (자료: 소득세법 제59조의4 제4항, 자체 제작)</figcaption></figure>
+
+<div class="faq" style="margin:30px 0">
+<h3 style="margin:0 0 14px;font-size:22px">질문 다섯 개를 골라 풀었습니다</h3>
+<blockquote style="margin:0 0 16px;padding:14px 18px;border-left:4px solid #0f766e;background:#f7f9fc;border-radius:0 10px 10px 0"><p style="margin:0 0 6px;font-weight:800;color:#0f172a">Q. 총급여 5,000만 원인데 일반기부금 한도가 1,500만 원이 아니라고요?</p><p style="margin:0;line-height:1.8">아닙니다. 한도는 총급여가 아니라 근로소득금액의 30%입니다. 총급여 5,000만 원에서 근로소득공제 1,225만 원을 뺀 3,775만 원의 30%인 1,132만 5,000원이 한도입니다.</p></blockquote>
+<blockquote style="margin:0 0 16px;padding:14px 18px;border-left:4px solid #0f766e;background:#f7f9fc;border-radius:0 10px 10px 0"><p style="margin:0 0 6px;font-weight:800;color:#0f172a">Q. 교회에만 500만 원을 냈는데 얼마를 돌려받나요?</p><p style="margin:0;line-height:1.8">종교단체에만 기부하면 한도가 근로소득금액의 10%입니다. 총급여 5,000만 원이면 377만 5,000원이 한도라 15%로 56만 6,250원, 지방세 포함 62만 2,875원입니다. 남은 122만 5,000원은 다음 해부터 10년을 이월해 공제합니다.</p></blockquote>
+<blockquote style="margin:0 0 16px;padding:14px 18px;border-left:4px solid #0f766e;background:#f7f9fc;border-radius:0 10px 10px 0"><p style="margin:0 0 6px;font-weight:800;color:#0f172a">Q. 12월 31일에 내면 2026년 귀속으로 들어가나요?</p><p style="margin:0;line-height:1.8">지급일 기준이라 2026년 12월 31일까지의 지급분이 2026년 귀속입니다. 2027년 1월에 내면 2027년 귀속이 되어 2028년 연말정산에 반영됩니다.</p></blockquote>
+<blockquote style="margin:0 0 16px;padding:14px 18px;border-left:4px solid #0f766e;background:#f7f9fc;border-radius:0 10px 10px 0"><p style="margin:0 0 6px;font-weight:800;color:#0f172a">Q. 정치자금기부금이 일반기부금보다 유리한가요?</p><p style="margin:0;line-height:1.8">10만 원까지는 100/110에 초과분 15%라 일반기부금 15%보다 유리합니다. 다만 3,000만 원을 넘는 부분은 25%라 일반기부금의 1,000만 원 초과분 30%보다 낮아집니다. 정치자금은 한도 초과분이 이월되지 않으니 그해 산출세액을 넘지 않는지 먼저 확인해야 합니다.</p></blockquote>
+<blockquote style="margin:0 0 16px;padding:14px 18px;border-left:4px solid #0f766e;background:#f7f9fc;border-radius:0 10px 10px 0"><p style="margin:0 0 6px;font-weight:800;color:#0f172a">Q. 한도를 넘긴 기부금은 어떻게 되나요?</p><p style="margin:0;line-height:1.8">특례·일반기부금은 한도 초과분과 산출세액 초과분을 다음 과세기간 개시일부터 10년 이내에 이월해 공제합니다(소득세법 제61조 제2항). 정치자금·고향사랑·우리사주조합기부금은 이월되지 않습니다.</p></blockquote>
+</div>
+
+<p style="margin:0 0 18px 0;line-height:1.85">숫자를 직접 확인하시려면 <a href="https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=239040&amp;mi=2304" style="color:#1d4ed8">국세청 연말정산 종합 안내 기부금 세액공제</a>와 <a href="https://www.hometax.go.kr/" style="color:#1d4ed8">국세청 홈택스 연말정산 간소화 서비스</a>를 보시면 됩니다. 법령 원문은 <a href="https://www.law.go.kr/LSW/lsLinkProc.do?efYd=20260701&amp;joNo=005904000&amp;lsNm=%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95&amp;mode=4" style="color:#1d4ed8">국가법령정보센터 소득세법 제59조의4</a>에서 볼 수 있습니다.</p>
+<p style="margin:0 0 18px 0;line-height:1.85">함께 보시면 좋은 글도 남겨 둡니다. <a href="https://owen-yc.github.io/posts/gohyang-donation-card-25-20261211/" style="color:#1d4ed8;font-weight:700">고향사랑기부 10만 원 세액공제·답례품과 카드 25% 문턱 계산</a>, <a href="https://owen-yc.github.io/posts/medical-expense-credit-20261222/" style="color:#1d4ed8;font-weight:700">의료비 세액공제 3% 문턱과 700만 원 한도</a>, <a href="https://owen-yc.github.io/posts/mortgage-interest-deduction-20261221/" style="color:#1d4ed8;font-weight:700">주담대 이자 공제 2,000만 원과 12월 31일</a>, <a href="https://owen-yc.github.io/posts/education-expense-credit-20261223/" style="color:#1d4ed8;font-weight:700">교육비 세액공제 300만 원 한도와 2027년 학원비 개정</a>입니다.</p>
+
+<div class="keybox" style="background:#f7f9fc;border:1px solid #e3e8ef;border-radius:14px;padding:20px 22px;margin:30px 0 10px 0">
+<p style="font-weight:800;margin:0 0 10px;color:#0f172a">30초 핵심 결론</p>
+<p style="margin:0 0 12px;line-height:1.9">솔직히 저도 처음엔 15%만 기억했습니다. 그런데 한도는 총급여가 아니라 근로소득금액의 30%라 총급여 5,000만 원이면 1,132만 5,000원이고, 종교단체에만 내면 10%인 377만 5,000원에서 멈춥니다. 같은 500만 원이 기부처에 따라 56만 6,250원과 75만 원으로 갈립니다.</p>
+<p style="margin:0;line-height:1.9">12월 31일까지 낸 영수증을 기부처별로 나눠 보고, 근로소득금액 한도와 10% 종교단체 한도를 먼저 계산하시길 권합니다.</p>
+</div>
+
+<div style="border:1px solid #e3e8ef;border-radius:14px;padding:18px 20px;margin:26px 0;background:#fff">
+<p style="margin:0 0 6px;font-weight:800;color:#0f172a">확인할 기준</p>
+<p style="margin:0 0 10px;line-height:1.8;color:#334155">이 글의 숫자는 2026년 귀속, 총급여 5,000만 원(근로소득금액 3,775만 원)을 기준으로 한 가정 예시입니다. 실제 공제액은 기부처, 총급여, 다른 세액공제 신청 여부, 결정세액에 따라 달라집니다. 세무 자문이 아닌 숫자 정리입니다.</p>
+<p style="margin:8px 0 0;line-height:1.8;color:#334155">후속 분석은 RSS(feed.xml)로 구독하시면 새 글이 올라올 때 바로 받아볼 수 있습니다.</p>
+</div>
+
+<p style="font-size:12.5px;color:#8a8a8a">[출처: 소득세법 제59조의4 제4항·제9항, 제47조, 제61조 제2항(법률 제21221호, 2025-12-23 일부개정, 2026-01-01 시행), 조세특례제한법 제76조 제1항, 지방세특례제한법 제167조의2 제1항(2026-12-31까지 적용), 국세청 연말정산 종합 안내 기부금 세액공제(2026-12-24 접속), 국세청 과세표준 및 세율 적용 근로소득공제 구간표. 2026-12-24 확인. 자체 계산은 표시된 조건 기준이며 세무 자문이 아닙니다.]</p>
+]]></content:encoded>
+    </item>
     <item>
       <title>엔비디아 AA- 강등, 진짜 경고는 전력 16,313MW입니다</title>
       <link>https://owen-yc.github.io/posts/nvda-sp-downgrade-pjm-20261223/</link>
@@ -639,8 +818,8 @@
       <category>산후조리원</category>
       <category>난임시술비</category>
       <category>12월31일</category>
-      <description>2026년 귀속 의료비 세액공제는 총급여의 3%를 넘는 금액에만 붙습니다. 총급여 5,000만 원이면 문턱이 150만 원이고, 그 아래 병원비는 공제액이 0원입니다. 본인 병원비 500만 원을 썼다면 150만 원을 뺀 350만 원의 15%, 52만 5,000원이 세액공제됩니다. 같은 700만 원을 쓰고 실손보험금 300만 원을 받으면 37만 5,000원으로 줄어듭니다. 3% 문턱이 차감되는 순서와 700만 원 한도, 안경·산후조리원 한도를 2026년 12월 22일 기준 법령과 국세청 안내로 정리했습니다.</description>
-      <content:encoded><![CDATA[<p class="article-dek" style="font-size:19px;font-weight:700;color:#0f172a;line-height:1.75">2026년 귀속 의료비 세액공제는 총급여의 3%를 넘는 금액에만 붙습니다. 총급여 5,000만 원이면 문턱이 150만 원이고, 그 아래 병원비는 공제액이 0원입니다. 본인 병원비 500만 원을 썼다면 150만 원을 뺀 350만 원의 15%, 52만 5,000원이 세액공제됩니다. 같은 700만 원을 쓰고 실손보험금 300만 원을 받으면 37만 5,000원으로 줄어듭니다. 3% 문턱이 차감되는 순서와 700만 원 한도, 안경·산후조리원 한도를 2026년 12월 22일 기준 법령과 국세청 안내로 정리했습니다.</p>
+      <description>2026년 귀속 의료비 세액공제는 총급여의 3%를 넘는 금액에만 붙습니다. 총급여 5,000만 원이면 문턱이 150만 원이고, 그 아래 병원비는 공제액이 0원입니다. 본인 병원비 500만 원(보험금 미수령)이면 52만 5,000원, 같은 500만 원에 실손보험금 300만 원을 받으면 (500−300−150)×15% = 7만 5,000원이 세액공제됩니다. 별도로 병원비 700만 원에 실손보험금 300만 원을 받은 경우는 37만 5,000원입니다. 3% 문턱이 차감되는 순서와 700만 원 한도, 안경·산후조리원 한도를 2026년 12월 22일 기준 법령과 국세청 안내로 정리했습니다.</description>
+      <content:encoded><![CDATA[<p class="article-dek" style="font-size:19px;font-weight:700;color:#0f172a;line-height:1.75">2026년 귀속 의료비 세액공제는 총급여의 3%를 넘는 금액에만 붙습니다. 총급여 5,000만 원이면 문턱이 150만 원이고, 그 아래 병원비는 공제액이 0원입니다. 본인 병원비 500만 원(보험금 미수령)이면 52만 5,000원, 같은 500만 원에 실손보험금 300만 원을 받으면 (500−300−150)×15% = 7만 5,000원이 세액공제됩니다. 별도로 병원비 700만 원에 실손보험금 300만 원을 받은 경우는 37만 5,000원입니다. 3% 문턱이 차감되는 순서와 700만 원 한도, 안경·산후조리원 한도를 2026년 12월 22일 기준 법령과 국세청 안내로 정리했습니다.</p>
 
 <p style="margin:0 0 18px 0;line-height:1.7;font-size:14px;color:#64748b">기준일 2026년 12월 22일 · 읽는 시간 12분 · 소득세법 제59조의4 제2항(법률 제21221호), 소득세법 시행령 제118조의5(대통령령 제36878호), 국세청 연말정산 안내·보도참고자료(2026-01-23)</p>
 
@@ -660,7 +839,7 @@
 <p style="font-weight:800;margin:0 0 10px;color:#0f172a">30초 핵심 결론</p>
 <ul style="margin:0;padding-left:18px;line-height:1.95">
 <li>2026년 귀속 의료비 세액공제는 총급여의 <strong>3%를 넘는 의료비의 15%</strong>를 산출세액에서 직접 뺍니다. 미숙아·선천성이상아는 20%, 난임시술비는 30%입니다 [소득세법 제59조의4 제2항].</li>
-<li>총급여 5,000만 원이면 3% 문턱이 <strong>150만 원</strong>입니다. 본인 병원비 500만 원이면 (500−150)×15% = <strong>52만 5,000원</strong>, 병원비가 150만 원 이하면 0원입니다.</li>
+<li>총급여 5,000만 원이면 3% 문턱이 <strong>150만 원</strong>입니다. 본인 병원비 500만 원에 실손보험금 미수령 시 (500−150)×15% = <strong>52만 5,000원</strong>, 병원비가 150만 원 이하면 0원입니다.</li>
 <li>본인·6세 이하·65세 이상·장애인·중증질환자 의료비는 한도가 없지만, 그 밖의 부양가족 의료비는 <strong>합산 연 700만 원 한도</strong>입니다. 한도는 3% 문턱을 뺀 뒤에 적용합니다.</li>
 <li>3% 문턱은 일반 의료비부터 차례로 깎습니다. 같은 지출이라도 난임시술비에서 먼저 빼면 세액공제가 <strong>22만 5,000원</strong> 줄어듭니다.</li>
 <li>실손보험금·본인부담상한제 사후환급금은 받은 금액만큼 의료비에서 뺍니다. 700만 원을 쓰고 실손보험금 300만 원을 받으면 <strong>37만 5,000원</strong>(지방세 포함 41만 2,500원)입니다.</li>
@@ -674,7 +853,7 @@
 <div style="background:#f2f9f6;border-radius:12px;padding:16px 10px"><div style="font-size:26px;font-weight:900;color:#0f766e">50만 원</div><div style="font-size:13px;color:#0a6b4a;margin-top:4px">안경·콘택트렌즈<br>1명당 연 한도</div></div>
 </div>
 
-<figure style="margin:0 0 10px 0"><img decoding="async" height="1080" src="https://owen-yc.github.io/assets/images/01_thumb-medical-20261222.webp" alt="병원비 500만 원 써도 돌려받는 돈은 52만 5,000원이라고 적은 표지. 총급여 5,000만 원, 3% 문턱 150만 원 차감 후 15%" loading="lazy" width="1080" style="width:100%;height:auto"><figcaption style="font-size:13px;color:#8a8a8a;line-height:1.6;margin-top:2px">총급여 5,000만 원, 본인 병원비 500만 원 → 52만 5,000원 (표지: 직접 제작)</figcaption></figure>
+<figure style="margin:0 0 10px 0"><img decoding="async" height="1080" src="https://owen-yc.github.io/assets/images/01_thumb-medical-20261222.webp" alt="본인 병원비 500만 원, 실손보험금 미수령 52만 5,000원 vs 300만 원 수령 7만 5,000원. 총급여 5,000만 원, 본인 의료비만 있는 경우의 세액공제 예시" loading="lazy" width="1080" style="width:100%;height:auto"><figcaption style="font-size:13px;color:#8a8a8a;line-height:1.6;margin-top:2px">총급여 5,000만 원, 본인 의료비 500만 원만 지출: 보험금 미수령 52만 5,000원 vs 300만 원 수령 7만 5,000원(세액공제 예시, 충분한 산출세액 가정, 표지: 직접 제작)</figcaption></figure>
 
 <h2 id="sec-1" style="margin:46px 0 18px 0">총급여 5,000만 원이면 병원비 150만 원은 왜 0원인가요?</h2>
 <div style="background:#eef4fc;border-radius:12px;padding:14px 18px;margin:0 0 18px 0"><span style="background:#1c4e8c;color:#fff;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:800">쉽게 말하면</span> <span style="font-size:15px;color:#0f172a">1월부터 12월까지 쓴 병원비를 다 더한 뒤, 총급여의 3%를 넘는 금액부터 계산합니다. 총급여 5,000만 원이면 150만 원까지는 공제액이 0원이에요.</span></div>
@@ -699,9 +878,10 @@
 <p style="margin:0 0 18px 0;line-height:1.85">1호는 일반 기본공제대상자 의료비입니다. 총급여 3%를 넘는 금액의 15%를 공제하고, 그 금액은 <strong>합산 연 700만 원</strong>이 한도입니다. 배우자·자녀·부모 등 일반 부양가족 의료비를 모두 더한 금액에 한 번 적용합니다.</p>
 <p style="margin:0 0 18px 0;line-height:1.85">2호는 본인, 과세기간 개시일인 2026년 1월 1일 현재 6세 이하, 과세기간 종료일인 12월 31일 현재 65세 이상, 장애인, 중증질환자·희귀난치성질환자·결핵환자(건강보험 산정특례) 의료비입니다. 공제율 15%에 금액 한도가 없습니다.</p>
 <p style="margin:0 0 18px 0;line-height:1.85">3호는 미숙아·선천성이상아 의료비로 20%, 4호는 난임시술비와 관련 처방 의약품으로 30%입니다. 두 칸 모두 한도가 없습니다.</p>
-<p style="margin:0 0 18px 0;line-height:1.85">한도가 있는 항목도 있습니다. 시력보정용 안경·콘택트렌즈는 1명당 연 50만 원, 산후조리원은 출산 1회당 200만 원까지입니다. 두 항목은 일반 의료비에 합산되므로 3% 문턱과 연 700만 원 한도를 함께 받습니다 [시행령 제118조의5].</p>
+<p style="margin:0 0 18px 0;line-height:1.85">한도가 있는 항목도 있습니다. 시력보정용 안경·콘택트렌즈는 1명당 연 50만 원, 산후조리원은 출산 1회당 200만 원까지입니다. 두 항목은 각 항목별 한도 안에서 해당 의료비의 대상자 구분에 합산합니다. 본인 등 제2호 대상자는 일반 부양가족 연 700만 원 한도가 적용되지 않지만, 총급여 3% 문턱은 적용됩니다 [시행령 제118조의5].</p>
 
 <figure style="margin:0 0 10px 0"><img decoding="async" height="699" src="https://owen-yc.github.io/assets/images/04_table-category-medical-20261222.webp" alt="의료비 세액공제 네 칸 표. 일반 기본공제대상자 합산 연 700만 원 15%, 본인·6세 이하·65세 이상·장애인 한도 없음 15%, 미숙아·선천성이상아 20%, 난임시술비 30%, 안경·콘택트렌즈 1명당 50만 원, 산후조리원 출산 1회당 200만 원" loading="lazy" width="1240" style="width:100%;height:auto"><figcaption style="font-size:13px;color:#8a8a8a;line-height:1.6;margin-top:2px">네 칸 공제율·한도와 안경 50만 원·산후조리원 200만 원 (자료: 소득세법 제59조의4 제2항, 시행령 제118조의5, 국세청)</figcaption></figure>
+<div style="overflow-x:auto;margin:10px 0 18px"><table style="width:100%;border-collapse:collapse;font-size:14px"><caption style="text-align:left;font-weight:700;margin:8px 0">의료비 구분별 공제율과 한도</caption><thead><tr><th style="text-align:left;padding:8px;border-bottom:1px solid #aab7c6" scope="col">구분</th><th style="padding:8px;border-bottom:1px solid #aab7c6" scope="col">한도</th><th style="padding:8px;border-bottom:1px solid #aab7c6" scope="col">공제율</th></tr></thead><tbody><tr><th scope="row">일반 부양가족</th><td>합산 연 700만 원</td><td>15%</td></tr><tr><th scope="row">본인·6세 이하·65세 이상·장애인·법정 중증질환자 등</th><td>일반 한도 없음</td><td>15%</td></tr><tr><th scope="row">미숙아·선천성이상아</th><td>일반 한도 없음</td><td>20%</td></tr><tr><th scope="row">난임시술비</th><td>일반 한도 없음</td><td>30%</td></tr><tr><th scope="row">시력보정용 안경·콘택트렌즈</th><td>1명당 연 50만 원</td><td>15%</td></tr><tr><th scope="row">산후조리원</th><td>출산 1회당 200만 원</td><td>15%</td></tr></tbody></table><p style="font-size:13px;color:#475569">안경·산후조리원은 항목별 한도 내에서 대상자별 의료비에 합산합니다. 본인 등 제2호 대상자에게 일반 부양가족 700만 원 한도를 적용하지 않습니다. 총급여 3% 문턱은 적용합니다.</p></div>
 
 <figure style="margin:0 0 10px 0"><img decoding="async" height="786" src="https://owen-yc.github.io/assets/images/06_screen-nts-medical-20261222.webp" alt="국세청 맞춤형 안내 화면. 일반 기본공제대상자 연 700만 원 한도 15%, 본인·6세 이하·65세 이상·장애인 한도 없음 15%, 미숙아 20%, 난임시술비 30%, 산후조리원 200만 원 한도" loading="lazy" width="1240" style="width:100%;height:auto"><figcaption style="font-size:13px;color:#8a8a8a;line-height:1.6;margin-top:2px">국세청이 적은 의료비 세액공제 한도와 공제율 (자료: 국세청 연말정산 맞춤형 안내, 2026-12-22)</figcaption></figure>
 
@@ -764,7 +944,7 @@
 
 <div style="background:#0f2137;color:#fff;border-radius:14px;padding:20px 22px;margin:26px 0">
 <p style="margin:0 0 8px;color:#e9c46a;font-size:13px;font-weight:800;letter-spacing:.04em">계산</p>
-<p style="margin:0;font-size:16px;line-height:1.8">순서는 정해져 있습니다. 실손보험금 차감 → 총급여 3% 문턱 → 칸별 공제율 → 일반 부양가족 700만 원 한도. 이 순서를 바꾸면 금액이 달라집니다.</p>
+<p style="margin:0;font-size:16px;line-height:1.8">순서는 정해져 있습니다. 실손보험금 차감 → 총급여 3% 문턱 → 일반 부양가족 700만 원 한도 → 칸별 공제율. 이 순서를 바꾸면 금액이 달라집니다.</p>
 </div>
 
 <h2 id="sec-6" style="margin:46px 0 18px 0">12월 31일 전에 확인할 다섯 가지, 결제일부터 보세요</h2>
@@ -791,8 +971,8 @@
 
 <div class="keybox" style="background:#f7f9fc;border:1px solid #e3e8ef;border-radius:14px;padding:20px 22px;margin:30px 0 10px 0">
 <p style="font-weight:800;margin:0 0 10px;color:#0f172a">30초 핵심 결론</p>
-<p style="margin:0 0 12px;line-height:1.9">솔직히 저도 처음엔 병원비에 15%만 곱하면 되는 줄 알았습니다. 그런데 실제 계산은 실손보험금 차감, 총급여 3% 문턱, 칸별 공제율, 700만 원 한도 순서로 네 번에 걸쳐 바뀝니다.</p>
-<p style="margin:0;line-height:1.9">총급여 5,000만 원이면 문턱이 150만 원이고, 본인 병원비 500만 원의 세액공제는 52만 5,000원입니다. 실손보험금 300만 원을 받으면 37만 5,000원으로 줄어듭니다. 12월 31일 전에 결제한 영수증부터 확인하세요.</p>
+<p style="margin:0 0 12px;line-height:1.9">솔직히 저도 처음엔 병원비에 15%만 곱하면 되는 줄 알았습니다. 그런데 실제 계산은 실손보험금 차감, 총급여 3% 문턱, 일반 의료비 700만 원 한도, 칸별 공제율 순서로 네 번에 걸쳐 바뀝니다.</p>
+<p style="margin:0;line-height:1.9">총급여 5,000만 원이면 문턱이 150만 원이고, 본인 병원비 500만 원(보험금 미수령)은 52만 5,000원, 같은 500만 원에 실손보험금 300만 원을 받으면 7만 5,000원입니다. 별도로 병원비 700만 원에 실손보험금 300만 원을 받는 경우는 37만 5,000원입니다. 12월 31일 전에 결제한 영수증부터 확인하세요.</p>
 </div>
 
 <div style="border:1px solid #e3e8ef;border-radius:14px;padding:18px 20px;margin:26px 0;background:#fff">

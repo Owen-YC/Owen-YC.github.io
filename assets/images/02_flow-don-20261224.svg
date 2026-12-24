@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 760" width="1240" height="760" font-family="Pretendard, Noto Sans KR, sans-serif">
+<rect width="1240" height="760" fill="#F8F9FC"/>
+<text x="40" y="52" font-size="33" font-weight="800" fill="#14213A">기부금 세액공제, 기부처와 한도부터 계산합니다</text>
+<text x="40" y="88" font-size="20" fill="#64748B">2026년 귀속 · 소득세법 제59조의4 제4항 · 총급여 5,000만 원 → 근로소득금액 3,775만 원 · 2026-12-24 기준</text>
+<line x1="40" y1="112" x2="1200" y2="112" stroke="#E2E8F0" stroke-width="2"/>
+<rect x="40" y="136" width="260" height="250" rx="14" fill="#EEF4FC"/>
+<text x="64" y="176" font-size="18" font-weight="800" fill="#0F766E">1단계 · 기부처</text>
+<text x="64" y="232" font-size="40" font-weight="900" fill="#14213A">12월 31일</text>
+<text x="64" y="278" font-size="17" fill="#263244">2026년에 지급한 기부금</text>
+<text x="64" y="304" font-size="17" fill="#263244">1월에 내면 2027년 몫</text>
+<text x="64" y="346" font-size="15" fill="#64748B">정치자금·특례·일반·고향사랑</text>
+<text x="306" y="262" font-size="32" font-weight="900" fill="#0F766E">→</text>
+<rect x="330" y="136" width="260" height="250" rx="14" fill="#EEF4FC"/>
+<text x="354" y="176" font-size="18" font-weight="800" fill="#0F766E">2단계 · 한도</text>
+<text x="354" y="232" font-size="40" font-weight="900" fill="#14213A">3,775만 원</text>
+<text x="354" y="278" font-size="17" fill="#263244">총급여 5,000만 원의</text>
+<text x="354" y="304" font-size="17" fill="#263244">근로소득금액</text>
+<text x="354" y="346" font-size="15" fill="#64748B">총급여 30%면 1,500만 원(오답)</text>
+<text x="596" y="262" font-size="32" font-weight="900" fill="#0F766E">→</text>
+<rect x="620" y="136" width="260" height="250" rx="14" fill="#FEF7DC"/>
+<text x="644" y="176" font-size="18" font-weight="800" fill="#B45309">3단계 · 공제율</text>
+<text x="644" y="232" font-size="40" font-weight="900" fill="#14213A">15%·30%</text>
+<text x="644" y="278" font-size="17" fill="#263244">1,000만 원 이하 15%</text>
+<text x="644" y="304" font-size="17" fill="#263244">초과분은 30%</text>
+<text x="644" y="346" font-size="15" fill="#64748B">지방세 포함 16.5%·33%</text>
+<text x="886" y="262" font-size="32" font-weight="900" fill="#0F766E">→</text>
+<rect x="910" y="136" width="260" height="250" rx="14" fill="#0F2137"/>
+<text x="934" y="176" font-size="16" font-weight="800" fill="#E9C46A">4단계 · 한도 적용</text>
+<text x="934" y="230" font-size="38" font-weight="900" fill="#FFFFFF">1,132만</text>
+<text x="934" y="276" font-size="38" font-weight="900" fill="#FFFFFF">5,000원</text>
+<text x="934" y="312" font-size="17" fill="#C7D2DE">3,775만 원 × 30%</text>
+<text x="934" y="336" font-size="15" fill="#C7D2DE">종교단체만이면 377만 5,000원</text>
+<text x="934" y="360" font-size="15" fill="#A0AEBE">넘은 금액은 10년 이월</text>
+<rect x="40" y="410" width="1160" height="222" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="64" y="450" font-size="21" font-weight="800" fill="#14213A">기부처별 공제율·한도와 같은 100만 원의 결과</text>
+<rect x="64" y="470" width="268" height="140" rx="10" fill="#EEF4FC"/>
+<text x="82" y="500" font-size="16" font-weight="800" fill="#0F766E">정치자금기부금</text>
+<text x="82" y="536" font-size="26" font-weight="900" fill="#14213A">22만 5,909원</text>
+<text x="82" y="566" font-size="14" fill="#64748B">10만 원까지 100/110</text>
+<text x="82" y="592" font-size="14" fill="#64748B">초과분 15% · 3,000만 원 초과 25%</text>
+<rect x="348" y="470" width="268" height="140" rx="10" fill="#F2F9F6"/>
+<text x="366" y="500" font-size="16" font-weight="800" fill="#0F766E">일반기부금 100만 원</text>
+<text x="366" y="536" font-size="26" font-weight="900" fill="#14213A">15만 원</text>
+<text x="366" y="566" font-size="14" fill="#64748B">1,000만 원까지 15%</text>
+<text x="366" y="592" font-size="14" fill="#64748B">한도는 근로소득금액 30%</text>
+<rect x="632" y="470" width="268" height="140" rx="10" fill="#FEF7DC"/>
+<text x="650" y="500" font-size="16" font-weight="800" fill="#B45309">교회 500만 원</text>
+<text x="650" y="536" font-size="26" font-weight="900" fill="#B45309">56만 6,250원</text>
+<text x="650" y="566" font-size="14" fill="#64748B">한도 377만 5,000원</text>
+<text x="650" y="592" font-size="14" fill="#64748B">122만 5,000원은 이월</text>
+<rect x="916" y="470" width="284" height="140" rx="10" fill="#F2F9F6"/>
+<text x="934" y="500" font-size="16" font-weight="800" fill="#0F766E">정치자금·고향사랑</text>
+<text x="934" y="536" font-size="24" font-weight="900" fill="#14213A">이월 없음</text>
+<text x="934" y="566" font-size="14" fill="#64748B">특례·일반은 10년 이월</text>
+<text x="934" y="592" font-size="14" fill="#64748B">한도 초과분은 소멸</text>
+<rect x="40" y="654" width="1160" height="62" rx="12" fill="#0F2137"/>
+<text x="64" y="692" font-size="20" font-weight="800" fill="#FFFFFF">한도 = 근로소득금액 × 30%(종교단체만 10%) · 공제율은 합계 1,000만 원까지 15%, 초과분 30%</text>
+<text x="40" y="744" font-size="17" fill="#475569">자료: 소득세법 제59조의4 제4항, 제47조, 제61조 제2항, 조세특례제한법 제76조, 국세청 연말정산 종합 안내 · 2026-12-24 확인</text>
+</svg>
