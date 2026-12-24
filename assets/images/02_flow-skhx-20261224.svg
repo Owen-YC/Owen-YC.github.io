@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 760" width="1240" height="760" font-family="Pretendard, Noto Sans KR, sans-serif">
+<rect width="1240" height="760" fill="#F8F9FC"/>
+<text x="40" y="52" font-size="32" font-weight="800" fill="#14213A">13조 4,000억은 2027년 한 해에 분기별로 나갑니다</text>
+<text x="40" y="88" font-size="19" fill="#64748B">DART 20261224800001 (2026-12-24) · 100억 달러 × 1,337.2원/USD = 13조 3,720억 원(공시 표기 13조 4,000억) · 2026-12-24 기준</text>
+<line x1="40" y1="112" x2="1200" y2="112" stroke="#E2E8F0" stroke-width="2"/>
+<rect x="40" y="136" width="260" height="250" rx="14" fill="#EEF4FC"/>
+<text x="64" y="176" font-size="18" font-weight="800" fill="#0F766E">1단계 · 재원</text>
+<text x="64" y="232" font-size="36" font-weight="900" fill="#14213A">순현금</text>
+<text x="64" y="276" font-size="36" font-weight="900" fill="#14213A">98.7조</text>
+<text x="64" y="292" font-size="16" fill="#263244">현금성자산 114.5조</text>
+<text x="64" y="318" font-size="16" fill="#263244">차입금 15.8조</text>
+<text x="64" y="356" font-size="15" fill="#64748B">출자액은 순현금의 13.6%</text>
+<text x="304" y="262" font-size="32" font-weight="900" fill="#0F766E">→</text>
+<rect x="330" y="136" width="260" height="250" rx="14" fill="#EEF4FC"/>
+<text x="354" y="176" font-size="18" font-weight="800" fill="#0F766E">2단계 · 납입</text>
+<text x="354" y="232" font-size="36" font-weight="900" fill="#14213A">3조</text>
+<text x="354" y="276" font-size="36" font-weight="900" fill="#14213A">3,430억</text>
+<text x="354" y="292" font-size="16" fill="#263244">분기 25억 달러(균등 가정)</text>
+<text x="354" y="318" font-size="16" fill="#263244">2027년 1월 ~ 12월</text>
+<text x="354" y="356" font-size="15" fill="#64748B">균등 납입은 공시에 없음</text>
+<text x="594" y="262" font-size="32" font-weight="900" fill="#0F766E">→</text>
+<rect x="620" y="136" width="260" height="250" rx="14" fill="#FEF7DC"/>
+<text x="644" y="176" font-size="18" font-weight="800" fill="#B45309">3단계 · 구조</text>
+<text x="644" y="232" font-size="36" font-weight="900" fill="#14213A">외부 펀드</text>
+<text x="644" y="290" font-size="17" fill="#263244">운용사·대상·수수료</text>
+<text x="644" y="316" font-size="17" fill="#263244">공시에 없음</text>
+<text x="644" y="356" font-size="15" fill="#64748B">운용사가 대상 선정(보도)</text>
+<text x="884" y="262" font-size="32" font-weight="900" fill="#0F766E">→</text>
+<rect x="910" y="136" width="260" height="250" rx="14" fill="#0F2137"/>
+<text x="934" y="176" font-size="16" font-weight="800" fill="#E9C46A">4단계 · 회계</text>
+<text x="934" y="230" font-size="38" font-weight="900" fill="#FFFFFF">영업이익</text>
+<text x="934" y="278" font-size="38" font-weight="900" fill="#FFFFFF">밖</text>
+<text x="934" y="316" font-size="17" fill="#C7D2DE">금융자산 평가손익</text>
+<text x="934" y="342" font-size="17" fill="#C7D2DE">3분기 영업외 -32.6조</text>
+<text x="934" y="368" font-size="15" fill="#A0AEBE">손익 변동성만 커짐</text>
+<rect x="40" y="410" width="1160" height="222" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="64" y="450" font-size="21" font-weight="800" fill="#14213A">같은 13조 4,000억 원을 다른 숫자와 비교하면</text>
+<rect x="64" y="470" width="268" height="140" rx="10" fill="#EEF4FC"/>
+<text x="82" y="500" font-size="16" font-weight="800" fill="#0F766E">2025년 잉여현금흐름</text>
+<text x="82" y="540" font-size="34" font-weight="900" fill="#14213A">51.8%</text>
+<text x="82" y="574" font-size="14" fill="#64748B">25조 8,542억 중</text>
+<rect x="348" y="470" width="268" height="140" rx="10" fill="#FEF7DC"/>
+<text x="366" y="500" font-size="16" font-weight="800" fill="#B45309">2차 자사주 매입</text>
+<text x="366" y="540" font-size="34" font-weight="900" fill="#B45309">67.0%</text>
+<text x="366" y="574" font-size="14" fill="#64748B">20조 77억 중</text>
+<rect x="632" y="470" width="268" height="140" rx="10" fill="#F2F9F6"/>
+<text x="650" y="500" font-size="16" font-weight="800" fill="#0F766E">2026년 주주환원</text>
+<text x="650" y="540" font-size="34" font-weight="900" fill="#14213A">13.4%</text>
+<text x="650" y="574" font-size="14" fill="#64748B">약 100조 중</text>
+<rect x="916" y="470" width="284" height="140" rx="10" fill="#F2F9F6"/>
+<text x="934" y="500" font-size="16" font-weight="800" fill="#0F766E">같은 돈으로 자사주 매입</text>
+<text x="934" y="540" font-size="32" font-weight="900" fill="#14213A">1,137만 5,212주</text>
+<text x="934" y="574" font-size="14" fill="#64748B">상장주식의 1.6% · 1,178,000원</text>
+<rect x="40" y="654" width="1160" height="62" rx="12" fill="#0F2137"/>
+<text x="64" y="692" font-size="20" font-weight="800" fill="#FFFFFF">100억 달러는 지출 완료액이 아니라 2027년 납입 약정의 상한 · 펀드 이름·운용사·투자 대상은 공시에 없음</text>
+<text x="40" y="744" font-size="17" fill="#475569">자료: DART 20261224800001, SK하이닉스 3Q26 실적발표(2026-10-28), 연합뉴스 2026-12-17 · 자체 계산(2026-12-24)</text>
+</svg>
