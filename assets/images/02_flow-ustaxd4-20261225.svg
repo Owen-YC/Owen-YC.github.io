@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 760" width="1240" height="760" font-family="Pretendard, Noto Sans KR, sans-serif">
+<rect width="1240" height="760" fill="#F8F9FC"/>
+<text x="40" y="52" font-size="31" font-weight="800" fill="#14213A">12월 25일 밤 기준, 2026년으로 남은 미국장은 두 번입니다</text>
+<text x="40" y="88" font-size="20" fill="#64748B">2026년 귀속 미국주식 양도소득세 · 한국시간 기준 · 2026-12-25</text>
+<line x1="40" y1="112" x2="1200" y2="112" stroke="#E2E8F0" stroke-width="2"/>
+<rect x="40" y="136" width="260" height="250" rx="14" fill="#EEF4FC"/>
+<text x="64" y="176" font-size="18" font-weight="800" fill="#0F766E">1단계 · 남은 미국장</text>
+<text x="64" y="232" font-size="44" font-weight="900" fill="#14213A">2회</text>
+<text x="64" y="278" font-size="17" fill="#263244">12/28(월) · 12/29(화)</text>
+<text x="64" y="304" font-size="17" fill="#263244">정규장 23:30~06:00 KST</text>
+<text x="64" y="346" font-size="15" fill="#64748B">12/29 주간거래 10:30~</text>
+<text x="306" y="262" font-size="32" font-weight="900" fill="#0F766E">→</text>
+<rect x="330" y="136" width="260" height="250" rx="14" fill="#EEF4FC"/>
+<text x="354" y="176" font-size="18" font-weight="800" fill="#0F766E">2단계 · 마지막 매도</text>
+<text x="354" y="232" font-size="36" font-weight="900" fill="#14213A">12/30 09:50</text>
+<text x="354" y="278" font-size="17" fill="#263244">토스 09:50 · 키움·iM 10:00</text>
+<text x="354" y="304" font-size="17" fill="#263244">현지 12/29 애프터마켓</text>
+<text x="354" y="346" font-size="15" fill="#64748B">한국시간 기준</text>
+<text x="596" y="262" font-size="32" font-weight="900" fill="#0F766E">→</text>
+<rect x="620" y="136" width="260" height="250" rx="14" fill="#FEF7DC"/>
+<text x="644" y="176" font-size="18" font-weight="800" fill="#B45309">3단계 · 국내 결제</text>
+<text x="644" y="232" font-size="40" font-weight="900" fill="#14213A">12/31</text>
+<text x="644" y="278" font-size="17" fill="#263244">2026년 마지막 결제일</text>
+<text x="644" y="304" font-size="17" fill="#263244">12/30 매도 → 1/4 결제</text>
+<text x="644" y="346" font-size="15" fill="#64748B">2027년 귀속</text>
+<text x="886" y="262" font-size="32" font-weight="900" fill="#0F766E">→</text>
+<rect x="910" y="136" width="260" height="250" rx="14" fill="#0F2137"/>
+<text x="934" y="176" font-size="16" font-weight="800" fill="#E9C46A">4단계 · 절세 계산</text>
+<text x="934" y="230" font-size="44" font-weight="900" fill="#FFFFFF">22%</text>
+<text x="934" y="278" font-size="17" fill="#C7D2DE">손익통산 → 250만 공제</text>
+<text x="934" y="304" font-size="17" fill="#C7D2DE">절세액 = 22% × 손실</text>
+<text x="934" y="346" font-size="15" fill="#A0AEBE">재매수면 손익분기 1.10~6.37%</text>
+<rect x="40" y="410" width="1160" height="222" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="64" y="450" font-size="21" font-weight="800" fill="#14213A">팩트체크 네 가지</text>
+<rect x="64" y="470" width="268" height="140" rx="10" fill="#FEF7DC"/>
+<text x="82" y="500" font-size="16" font-weight="800" fill="#B45309">결제 주기</text>
+<text x="82" y="536" font-size="24" font-weight="900" fill="#14213A">T+1 vs T+2</text>
+<text x="82" y="566" font-size="14" fill="#64748B">미국 현지 T+1, 국내 계좌 T+2</text>
+<text x="82" y="592" font-size="14" fill="#64748B">12/29 매도 → 국내 12/31 결제</text>
+<rect x="348" y="470" width="268" height="140" rx="10" fill="#EEF4FC"/>
+<text x="366" y="500" font-size="16" font-weight="800" fill="#0F766E">한국 증시</text>
+<text x="366" y="536" font-size="26" font-weight="900" fill="#14213A">12/31 휴장</text>
+<text x="366" y="566" font-size="14" fill="#64748B">12/30 폐장 · 1/4 개장 10:00</text>
+<text x="366" y="592" font-size="14" fill="#64748B">해외주식 결제일은 그대로</text>
+<rect x="632" y="470" width="268" height="140" rx="10" fill="#F2F9F6"/>
+<text x="650" y="500" font-size="16" font-weight="800" fill="#0F766E">12/31 미국장</text>
+<text x="650" y="536" font-size="24" font-weight="900" fill="#14213A">정상 개장</text>
+<text x="650" y="566" font-size="14" fill="#64748B">국내 결제 2027-01-05</text>
+<text x="650" y="592" font-size="14" fill="#64748B">2026년 세금과 무관</text>
+<rect x="916" y="470" width="284" height="140" rx="10" fill="#FEF7DC"/>
+<text x="934" y="500" font-size="16" font-weight="800" fill="#B45309">손실 통산</text>
+<text x="934" y="536" font-size="26" font-weight="900" fill="#B45309">이월 없음</text>
+<text x="934" y="566" font-size="14" fill="#64748B">같은 해 결제분 안에서만</text>
+<text x="934" y="592" font-size="14" fill="#64748B">수익 − 250만 원까지</text>
+<rect x="40" y="654" width="1160" height="62" rx="12" fill="#0F2137"/>
+<text x="64" y="692" font-size="19" font-weight="800" fill="#FFFFFF">남은 미국장 2회 · 마지막 매도 12/29(화) 현지 · 마감 12/30 09:50~10:00 · 국내 결제 12/31</text>
+<text x="40" y="744" font-size="16" fill="#475569">자료: 토스·키움·iM·교보·유진투자증권 공지, NYSE 휴장 캘린더, 한국거래소 기타시장안내 · 2026-12-25</text>
+</svg>

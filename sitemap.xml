@@ -74,6 +74,13 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://owen-yc.github.io/posts/us-stock-tax-d4-20261225/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image><image:loc>https://owen-yc.github.io/assets/images/og-ustaxd4-20261225.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://owen-yc.github.io/posts/penirp-20261225/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
