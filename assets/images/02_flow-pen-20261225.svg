@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 760" width="1240" height="760" font-family="Pretendard, Noto Sans KR, sans-serif">
+<rect width="1240" height="760" fill="#F8F9FC"/>
+<text x="40" y="52" font-size="33" font-weight="800" fill="#14213A">연금저축·IRP 세액공제, 12월 31일 전에 이 순서로 확인합니다</text>
+<text x="40" y="88" font-size="20" fill="#64748B">2026년 귀속 · 소득세법 제59조의3 · 총급여 5,500만 원 기준 · 2026-12-25</text>
+<line x1="40" y1="112" x2="1200" y2="112" stroke="#E2E8F0" stroke-width="2"/>
+<rect x="40" y="136" width="260" height="250" rx="14" fill="#EEF4FC"/>
+<text x="64" y="176" font-size="18" font-weight="800" fill="#0F766E">1단계 · 입금</text>
+<text x="64" y="232" font-size="40" font-weight="900" fill="#14213A">12월 31일</text>
+<text x="64" y="278" font-size="17" fill="#263244">IRP 16:00~16:30 마감</text>
+<text x="64" y="304" font-size="17" fill="#263244">연금저축 23:00~23:40</text>
+<text x="64" y="346" font-size="15" fill="#64748B">증권사 기준 · 계좌 입금 시각</text>
+<text x="306" y="262" font-size="32" font-weight="900" fill="#0F766E">→</text>
+<rect x="330" y="136" width="260" height="250" rx="14" fill="#EEF4FC"/>
+<text x="354" y="176" font-size="18" font-weight="800" fill="#0F766E">2단계 · 한도</text>
+<text x="354" y="232" font-size="40" font-weight="900" fill="#14213A">900만 원</text>
+<text x="354" y="278" font-size="17" fill="#263244">연금저축 600만 원</text>
+<text x="354" y="304" font-size="17" fill="#263244">IRP 300만 원</text>
+<text x="354" y="346" font-size="15" fill="#64748B">연금저축만이면 600만 원</text>
+<text x="596" y="262" font-size="32" font-weight="900" fill="#0F766E">→</text>
+<rect x="620" y="136" width="260" height="250" rx="14" fill="#FEF7DC"/>
+<text x="644" y="176" font-size="18" font-weight="800" fill="#B45309">3단계 · 공제율</text>
+<text x="644" y="232" font-size="34" font-weight="900" fill="#14213A">16.5%·13.2%</text>
+<text x="644" y="278" font-size="17" fill="#263244">총급여 5,500만 원 이하</text>
+<text x="644" y="304" font-size="17" fill="#263244">초과는 13.2%</text>
+<text x="644" y="346" font-size="15" fill="#64748B">소득세 15%·12% + 지방세 10%</text>
+<text x="886" y="262" font-size="32" font-weight="900" fill="#0F766E">→</text>
+<rect x="910" y="136" width="260" height="250" rx="14" fill="#0F2137"/>
+<text x="934" y="176" font-size="16" font-weight="800" fill="#E9C46A">4단계 · 공제액</text>
+<text x="934" y="230" font-size="40" font-weight="900" fill="#FFFFFF">148만</text>
+<text x="934" y="278" font-size="40" font-weight="900" fill="#FFFFFF">5,000원</text>
+<text x="934" y="318" font-size="17" fill="#C7D2DE">5,500만 원 초과</text>
+<text x="934" y="342" font-size="17" fill="#C7D2DE">118만 8,000원</text>
+<text x="934" y="366" font-size="15" fill="#A0AEBE">결정세액 안에서만</text>
+<rect x="40" y="410" width="1160" height="222" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="64" y="450" font-size="21" font-weight="800" fill="#14213A">같은 900만 원, 갈리는 지점 네 가지</text>
+<rect x="64" y="470" width="268" height="140" rx="10" fill="#FEF7DC"/>
+<text x="82" y="500" font-size="16" font-weight="800" fill="#B45309">중도해지</text>
+<text x="82" y="536" font-size="28" font-weight="900" fill="#14213A">16.5%</text>
+<text x="82" y="566" font-size="14" fill="#64748B">900만 원이면 148만 5,000원</text>
+<text x="82" y="592" font-size="14" fill="#64748B">13.2% 구간은 29만 7,000원 손해</text>
+<rect x="348" y="470" width="268" height="140" rx="10" fill="#EEF4FC"/>
+<text x="366" y="500" font-size="16" font-weight="800" fill="#0F766E">2027년 1월</text>
+<text x="366" y="536" font-size="28" font-weight="900" fill="#14213A">청년 IRP 16.5%</text>
+<text x="366" y="566" font-size="14" fill="#64748B">2027-01-01 시행</text>
+<text x="366" y="592" font-size="14" fill="#64748B">2026년 12월은 13.2%</text>
+<rect x="632" y="470" width="268" height="140" rx="10" fill="#F2F9F6"/>
+<text x="650" y="500" font-size="16" font-weight="800" fill="#0F766E">12월 31일</text>
+<text x="650" y="536" font-size="28" font-weight="900" fill="#14213A">증시 휴장</text>
+<text x="650" y="566" font-size="14" fill="#64748B">마지막 매매일 12월 30일</text>
+<text x="650" y="592" font-size="14" fill="#64748B">ETF 매수는 15:30 전</text>
+<rect x="916" y="470" width="284" height="140" rx="10" fill="#FEF7DC"/>
+<text x="934" y="500" font-size="16" font-weight="800" fill="#B45309">마감 뒤 입금</text>
+<text x="934" y="536" font-size="28" font-weight="900" fill="#B45309">2027년 귀속</text>
+<text x="934" y="566" font-size="14" fill="#64748B">1월 4일(월) 처리</text>
+<text x="934" y="592" font-size="14" fill="#64748B">2026년 한도는 사라짐</text>
+<rect x="40" y="654" width="1160" height="62" rx="12" fill="#0F2137"/>
+<text x="64" y="692" font-size="20" font-weight="800" fill="#FFFFFF">한도 = 연금저축 600만 원 + IRP 300만 원 = 900만 원 · 공제율은 16.5% / 13.2%</text>
+<text x="40" y="744" font-size="17" fill="#475569">자료: 소득세법 제59조의3 제1항, 제21조 제1항 제21호, 국세청 연말정산 종합 안내, 한국투자증권 FAQ · 2026-12-25 확인</text>
+</svg>
