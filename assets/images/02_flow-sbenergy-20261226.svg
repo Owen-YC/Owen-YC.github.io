@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 760" width="1240" height="760" font-family="Pretendard, Noto Sans KR, sans-serif">
+<rect width="1240" height="760" fill="#F8F9FC"/>
+<text x="40" y="50" font-size="30" font-weight="800" fill="#14213A">SB에너지 1,760억 달러는 어디서 오고, 무엇이 먼저 막히나</text>
+<text x="40" y="86" font-size="19" fill="#64748B">SB에너지 S-1/A(2026-11-19) · 블룸버그(2026-12-25) · 환율 1,338.2원/USD · 2026-12-26</text>
+<line x1="40" y1="110" x2="1200" y2="110" stroke="#E2E8F0" stroke-width="2"/>
+<rect x="40" y="134" width="260" height="262" rx="14" fill="#EEF4FC"/>
+<text x="64" y="172" font-size="18" font-weight="800" fill="#0F766E">1단계 · 6년 공사비</text>
+<text x="64" y="228" font-size="46" font-weight="900" fill="#14213A">$176B</text>
+<text x="64" y="272" font-size="17" fill="#263244">31%가 0~2년: $54.56B</text>
+<text x="64" y="300" font-size="17" fill="#263244">연 $27.28B</text>
+<text x="64" y="344" font-size="15" fill="#64748B">235조 5,232억 원</text>
+<text x="64" y="372" font-size="15" fill="#64748B">계약된 프로젝트만</text>
+<text x="306" y="268" font-size="32" font-weight="900" fill="#0F766E">→</text>
+<rect x="330" y="134" width="260" height="262" rx="14" fill="#EEF4FC"/>
+<text x="354" y="172" font-size="18" font-weight="800" fill="#0F766E">2단계 · 자기자본</text>
+<text x="354" y="228" font-size="46" font-weight="900" fill="#14213A">10%</text>
+<text x="354" y="272" font-size="17" fill="#263244">1동 $8~9B × 17동</text>
+<text x="354" y="300" font-size="17" fill="#263244">$136~153B의 10%</text>
+<text x="354" y="344" font-size="15" fill="#64748B">자기자본 $13.6~15.3B</text>
+<text x="354" y="372" font-size="15" fill="#64748B">90%는 빌려야 함</text>
+<text x="596" y="268" font-size="32" font-weight="900" fill="#0F766E">→</text>
+<rect x="620" y="134" width="260" height="262" rx="14" fill="#FEF7DC"/>
+<text x="644" y="172" font-size="18" font-weight="800" fill="#B45309">3단계 · 상장</text>
+<text x="644" y="228" font-size="44" font-weight="900" fill="#14213A">$5~7B</text>
+<text x="644" y="272" font-size="17" fill="#263244">IPO 보류(12-25)</text>
+<text x="644" y="300" font-size="17" fill="#263244">전체의 2.8~4.0%</text>
+<text x="644" y="344" font-size="15" fill="#64748B">자기자본의 32.7~51.5%</text>
+<text x="644" y="372" font-size="15" fill="#64748B">엔비디아 15억은 상장 조건</text>
+<text x="886" y="268" font-size="32" font-weight="900" fill="#0F766E">→</text>
+<rect x="910" y="134" width="260" height="262" rx="14" fill="#0F2137"/>
+<text x="934" y="172" font-size="16" font-weight="800" fill="#E9C46A">4단계 · 엔비디아</text>
+<text x="934" y="226" font-size="44" font-weight="900" fill="#FFFFFF">$105B</text>
+<text x="934" y="272" font-size="17" fill="#C7D2DE">4.25GW 53.1%만 보증</text>
+<text x="934" y="300" font-size="17" fill="#C7D2DE">완공·임대 시작 뒤 효력</text>
+<text x="934" y="344" font-size="15" fill="#A0AEBE">3.78GW(47.3%)는 옵션</text>
+<text x="934" y="372" font-size="15" fill="#A0AEBE">최대 1,050억 달러</text>
+<rect x="40" y="418" width="1160" height="222" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="64" y="456" font-size="21" font-weight="800" fill="#14213A">팩트체크 네 가지</text>
+<rect x="64" y="474" width="268" height="142" rx="10" fill="#FEF7DC"/>
+<text x="82" y="504" font-size="16" font-weight="800" fill="#B45309">현금 ÷ 6년 공사비</text>
+<text x="82" y="540" font-size="28" font-weight="900" fill="#14213A">0.57%</text>
+<text x="82" y="570" font-size="14" fill="#64748B">$996.7M ÷ $176B</text>
+<text x="82" y="596" font-size="14" fill="#64748B">현금 1조 3,338억 원</text>
+<rect x="348" y="474" width="268" height="142" rx="10" fill="#EEF4FC"/>
+<text x="366" y="504" font-size="16" font-weight="800" fill="#0F766E">0~2년 부족분</text>
+<text x="366" y="540" font-size="28" font-weight="900" fill="#14213A">$51.7B</text>
+<text x="366" y="570" font-size="14" fill="#64748B">유동성 $2.9B은 5.3%</text>
+<text x="366" y="596" font-size="14" fill="#64748B">69조 1,358억 원</text>
+<rect x="632" y="474" width="268" height="142" rx="10" fill="#F2F9F6"/>
+<text x="650" y="504" font-size="16" font-weight="800" fill="#0F766E">24개월 안 임대 매출</text>
+<text x="650" y="540" font-size="28" font-weight="900" fill="#14213A">$1B</text>
+<text x="650" y="570" font-size="14" fill="#64748B">DC 백로그 $430B의 0.2%</text>
+<text x="650" y="596" font-size="14" fill="#64748B">20년 평균 $21.5B/년</text>
+<rect x="916" y="474" width="284" height="142" rx="10" fill="#FEF7DC"/>
+<text x="934" y="504" font-size="16" font-weight="800" fill="#B45309">소프트뱅크 금융비용</text>
+<text x="934" y="540" font-size="26" font-weight="900" fill="#B45309">2.3배</text>
+<text x="934" y="570" font-size="14" fill="#64748B">4~9월 7,907억 엔(+132.5%)</text>
+<text x="934" y="596" font-size="14" fill="#64748B">전력 설비 손실 5,972억 엔</text>
+<rect x="40" y="662" width="1160" height="58" rx="12" fill="#0F2137"/>
+<text x="64" y="698" font-size="19" font-weight="800" fill="#FFFFFF">현금+미인출 약정 $2.9B은 0~2년 공사비 $54.6B의 5.3%, 엔비디아 보증은 완공이 조건입니다</text>
+<text x="40" y="744" font-size="16" fill="#475569">자료: SEC EDGAR SB Energy S-1/A No.3(2026-11-19), 블룸버그(2026-12-25), 소프트뱅크그룹 반기보고서(2026-11-10) · 2026-12-26</text>
+</svg>

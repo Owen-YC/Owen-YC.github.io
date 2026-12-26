@@ -5,8 +5,17 @@
   <link href="https://owen-yc.github.io/feed.xml" rel="self"/>
   <link href="https://owen-yc.github.io/"/>
   <id>https://owen-yc.github.io/</id>
-  <updated>2026-12-26T14:53:00+09:00</updated>
+  <updated>2026-12-26T20:43:00+09:00</updated>
   <author><name>Owen</name><uri>https://owen-yc.github.io/about/</uri></author>
+  <entry>
+    <title>SB에너지 상장 보류, 235조 원 공사에 현금은 1조 3,338억 원</title>
+    <link href="https://owen-yc.github.io/posts/sb-energy-ipo-hold-20261226/"/>
+    <id>https://owen-yc.github.io/posts/sb-energy-ipo-hold-20261226/</id>
+    <updated>2026-12-26T20:43:00+09:00</updated>
+    <published>2026-12-26T20:43:00+09:00</published>
+    <summary>소프트뱅크가 2026년 12월 25일 SB에너지의 나스닥 상장을 보류했습니다. SB에너지가 11월 19일 미국 증권거래위원회에 낸 수정 등록서(Form S-1/A)에는 계약된 프로젝트만 짓는 데 6년간 1,760억 달러(235조 5,232억 원)가 필요하다고 적혀 있습니다. 그런데 9월 30일 비제한 현금은 9억 9,670만 달러로, 이 공사비의 0.57%입니다. 엔비디아의 최대 1,050억 달러 보증은 공사비를 대주는 돈이 아니라, 건물을 다 짓고 임차인이 부도 날 때만 움직이는 조건부 장치입니다.</summary>
+    <category term="AI·SEMICON"/>
+  </entry>
   <entry>
     <title>신용카드 1,600만 원은 52만 5,000원, 체크카드면 105만 원입니다</title>
     <link href="https://owen-yc.github.io/posts/card-deduction-20261226/"/>
