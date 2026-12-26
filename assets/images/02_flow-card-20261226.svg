@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 760" width="1240" height="760" font-family="Pretendard, Noto Sans KR, sans-serif">
+<rect width="1240" height="760" fill="#F8F9FC"/>
+<text x="40" y="52" font-size="31" font-weight="800" fill="#14213A">문턱 25%를 넘긴 뒤, 결제수단과 사용처가 공제율을 가릅니다</text>
+<text x="40" y="88" font-size="20" fill="#64748B">2026년 귀속 신용카드 등 소득공제 · 조세특례제한법 제126조의2 · 2026-12-26</text>
+<line x1="40" y1="112" x2="1200" y2="112" stroke="#E2E8F0" stroke-width="2"/>
+<rect x="40" y="136" width="260" height="250" rx="14" fill="#EEF4FC"/>
+<text x="64" y="176" font-size="18" font-weight="800" fill="#0F766E">1단계 · 문턱</text>
+<text x="64" y="232" font-size="44" font-weight="900" fill="#14213A">25%</text>
+<text x="64" y="278" font-size="17" fill="#263244">총급여 × 25%</text>
+<text x="64" y="304" font-size="17" fill="#263244">5,000만 → 1,250만 원</text>
+<text x="64" y="346" font-size="15" fill="#64748B">이 금액까지는 0원</text>
+<text x="306" y="262" font-size="32" font-weight="900" fill="#0F766E">→</text>
+<rect x="330" y="136" width="260" height="250" rx="14" fill="#EEF4FC"/>
+<text x="354" y="176" font-size="18" font-weight="800" fill="#0F766E">2단계 · 공제율</text>
+<text x="354" y="232" font-size="40" font-weight="900" fill="#14213A">15~40%</text>
+<text x="354" y="278" font-size="17" fill="#263244">신용 15 · 체크·현금 30</text>
+<text x="354" y="304" font-size="17" fill="#263244">전통시장·대중교통 40</text>
+<text x="354" y="346" font-size="15" fill="#64748B">문화체육 30(7천만 이하)</text>
+<text x="596" y="262" font-size="32" font-weight="900" fill="#0F766E">→</text>
+<rect x="620" y="136" width="260" height="250" rx="14" fill="#FEF7DC"/>
+<text x="644" y="176" font-size="18" font-weight="800" fill="#B45309">3단계 · 기본한도</text>
+<text x="644" y="232" font-size="40" font-weight="900" fill="#14213A">300만</text>
+<text x="644" y="278" font-size="17" fill="#263244">7천만 이하 · 자녀 2명 400</text>
+<text x="644" y="304" font-size="17" fill="#263244">7천만 초과 250만</text>
+<text x="644" y="346" font-size="15" fill="#64748B">2026년 자녀 수별 상향</text>
+<text x="886" y="262" font-size="32" font-weight="900" fill="#0F766E">→</text>
+<rect x="910" y="136" width="260" height="250" rx="14" fill="#0F2137"/>
+<text x="934" y="176" font-size="16" font-weight="800" fill="#E9C46A">4단계 · 추가한도</text>
+<text x="934" y="230" font-size="44" font-weight="900" fill="#FFFFFF">300만</text>
+<text x="934" y="278" font-size="17" fill="#C7D2DE">전통시장·대중교통·문화체육</text>
+<text x="934" y="304" font-size="17" fill="#C7D2DE">7천만 초과 200만</text>
+<text x="934" y="346" font-size="15" fill="#A0AEBE">넘는 금액과 추가공제액 중 작은 값</text>
+<rect x="40" y="410" width="1160" height="222" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="64" y="450" font-size="21" font-weight="800" fill="#14213A">팩트체크 네 가지</text>
+<rect x="64" y="470" width="268" height="140" rx="10" fill="#FEF7DC"/>
+<text x="82" y="500" font-size="16" font-weight="800" fill="#B45309">2026년 신설</text>
+<text x="82" y="536" font-size="24" font-weight="900" fill="#14213A">자녀 350·400</text>
+<text x="82" y="566" font-size="14" fill="#64748B">총급여 7천만 이하 기준</text>
+<text x="82" y="592" font-size="14" fill="#64748B">초과는 275·300만</text>
+<rect x="348" y="470" width="268" height="140" rx="10" fill="#EEF4FC"/>
+<text x="366" y="500" font-size="16" font-weight="800" fill="#0F766E">기준 시점</text>
+<text x="366" y="536" font-size="26" font-weight="900" fill="#14213A">사용일</text>
+<text x="366" y="566" font-size="14" fill="#64748B">12월 31일 승인분까지</text>
+<text x="366" y="592" font-size="14" fill="#64748B">1월 청구도 2026년 몫</text>
+<rect x="632" y="470" width="268" height="140" rx="10" fill="#F2F9F6"/>
+<text x="650" y="500" font-size="16" font-weight="800" fill="#0F766E">할부 결제</text>
+<text x="650" y="536" font-size="22" font-weight="900" fill="#14213A">구입 시점 전액</text>
+<text x="650" y="566" font-size="14" fill="#64748B">할부금을 해마다 나누지 않음</text>
+<text x="650" y="592" font-size="14" fill="#64748B">승인일이 속한 해에 반영</text>
+<rect x="916" y="470" width="284" height="140" rx="10" fill="#FEF7DC"/>
+<text x="934" y="500" font-size="16" font-weight="800" fill="#B45309">2027년 변경</text>
+<text x="934" y="536" font-size="24" font-weight="900" fill="#B45309">대중교통 40% 폐지</text>
+<text x="934" y="566" font-size="14" fill="#64748B">신용 15%·체크 30%로 흡수</text>
+<text x="934" y="592" font-size="14" fill="#64748B">추가한도 200·100만</text>
+<rect x="40" y="654" width="1160" height="62" rx="12" fill="#0F2137"/>
+<text x="64" y="692" font-size="19" font-weight="800" fill="#FFFFFF">문턱 25%를 넘기면 체크카드 30% · 전통시장·대중교통 40% · 12월 31일 승인분까지 2026년</text>
+<text x="40" y="744" font-size="16" fill="#475569">자료: 조세특례제한법 제126조의2, 국세청 연말정산 종합 안내 · 2026-12-26</text>
+</svg>
