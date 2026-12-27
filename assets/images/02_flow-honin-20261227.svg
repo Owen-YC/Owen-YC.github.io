@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 760" width="1240" height="760" font-family="Pretendard, Noto Sans KR, sans-serif">
+<rect width="1240" height="760" fill="#F8F9FC"/>
+<text x="40" y="52" font-size="31" font-weight="800" fill="#14213A">12월 31일 혼인신고 하나로 세액공제 세 갈래가 갈립니다</text>
+<text x="40" y="88" font-size="20" fill="#64748B">2026년 귀속 혼인세액공제 · 출산·입양 세액공제 · 자녀세액공제 · 2026-12-27</text>
+<line x1="40" y1="112" x2="1200" y2="112" stroke="#E2E8F0" stroke-width="2"/>
+<rect x="40" y="136" width="260" height="250" rx="14" fill="#EEF4FC"/>
+<text x="64" y="176" font-size="18" font-weight="800" fill="#0F766E">1단계 · 혼인</text>
+<text x="64" y="232" font-size="44" font-weight="900" fill="#14213A">50만</text>
+<text x="64" y="278" font-size="17" fill="#263244">1인 50만 · 부부 100만</text>
+<text x="64" y="304" font-size="17" fill="#263244">1회 · 2024~2026년 신고분</text>
+<text x="64" y="346" font-size="15" fill="#64748B">혼인신고일 속한 과세기간</text>
+<text x="306" y="262" font-size="32" font-weight="900" fill="#0F766E">→</text>
+<rect x="330" y="136" width="260" height="250" rx="14" fill="#EEF4FC"/>
+<text x="354" y="176" font-size="18" font-weight="800" fill="#0F766E">2단계 · 출산·입양</text>
+<text x="354" y="232" font-size="38" font-weight="900" fill="#14213A">30~70만</text>
+<text x="354" y="278" font-size="17" fill="#263244">첫째 30 · 둘째 50</text>
+<text x="354" y="304" font-size="17" fill="#263244">셋째 이상 70만 원</text>
+<text x="354" y="346" font-size="15" fill="#64748B">2026년 출산이 마지막</text>
+<text x="596" y="262" font-size="32" font-weight="900" fill="#0F766E">→</text>
+<rect x="620" y="136" width="260" height="250" rx="14" fill="#FEF7DC"/>
+<text x="644" y="176" font-size="18" font-weight="800" fill="#B45309">3단계 · 자녀 기본</text>
+<text x="644" y="232" font-size="36" font-weight="900" fill="#14213A">25~175만</text>
+<text x="644" y="278" font-size="17" fill="#263244">1명 25 · 2명 55</text>
+<text x="644" y="304" font-size="17" fill="#263244">3명 95 · 4명 135만</text>
+<text x="644" y="346" font-size="15" fill="#64748B">2026년은 2016년생부터</text>
+<text x="886" y="262" font-size="32" font-weight="900" fill="#0F766E">→</text>
+<rect x="910" y="136" width="260" height="250" rx="14" fill="#0F2137"/>
+<text x="934" y="176" font-size="16" font-weight="800" fill="#E9C46A">4단계 · 2027년</text>
+<text x="934" y="230" font-size="44" font-weight="900" fill="#FFFFFF">0원</text>
+<text x="934" y="278" font-size="17" fill="#C7D2DE">출산·입양 세액공제 삭제</text>
+<text x="934" y="304" font-size="17" fill="#C7D2DE">2027년 혼인신고분도 0원</text>
+<text x="934" y="346" font-size="15" fill="#A0AEBE">대신 혼인지원금·아이맞이지원금</text>
+<rect x="40" y="410" width="1160" height="222" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="64" y="450" font-size="21" font-weight="800" fill="#14213A">팩트체크 네 가지</text>
+<rect x="64" y="470" width="268" height="140" rx="10" fill="#FEF7DC"/>
+<text x="82" y="500" font-size="16" font-weight="800" fill="#B45309">마감</text>
+<text x="82" y="536" font-size="26" font-weight="900" fill="#14213A">12월 31일</text>
+<text x="82" y="566" font-size="14" fill="#64748B">2026년 혼인신고 마지막 날</text>
+<text x="82" y="592" font-size="14" fill="#64748B">결혼식 날이 아니라 신고일</text>
+<rect x="348" y="470" width="268" height="140" rx="10" fill="#EEF4FC"/>
+<text x="366" y="500" font-size="16" font-weight="800" fill="#0F766E">함정</text>
+<text x="366" y="536" font-size="26" font-weight="900" fill="#14213A">2017년생</text>
+<text x="366" y="566" font-size="14" fill="#64748B">9세 이상이어도 기본공제 제외</text>
+<text x="366" y="592" font-size="14" fill="#64748B">아동수당 지급 기간</text>
+<rect x="632" y="470" width="268" height="140" rx="10" fill="#F2F9F6"/>
+<text x="650" y="500" font-size="16" font-weight="800" fill="#0F766E">지방세 포함</text>
+<text x="650" y="536" font-size="24" font-weight="900" fill="#14213A">50만 → 55만</text>
+<text x="650" y="566" font-size="14" fill="#64748B">부부면 100만 → 110만 원</text>
+<text x="650" y="592" font-size="14" fill="#64748B">지방소득세 10% 포함</text>
+<rect x="916" y="470" width="284" height="140" rx="10" fill="#FEF7DC"/>
+<text x="934" y="500" font-size="16" font-weight="800" fill="#B45309">하루 차이</text>
+<text x="934" y="536" font-size="24" font-weight="900" fill="#B45309">970만 원</text>
+<text x="934" y="566" font-size="14" fill="#64748B">12/31 출생 30만 vs 1/1 출생 0</text>
+<text x="934" y="592" font-size="14" fill="#64748B">아이맞이지원금 첫째 1,000만</text>
+<rect x="40" y="654" width="1160" height="62" rx="12" fill="#0F2137"/>
+<text x="64" y="692" font-size="19" font-weight="800" fill="#FFFFFF">혼인 1인 50만 · 출산 첫째 30만 · 자녀 기본 25만 · 12월 31일 혼인신고가 마지막</text>
+<text x="40" y="744" font-size="16" fill="#475569">자료: 조세특례제한법 제92조, 소득세법 제59조의2, 국세청 연말정산 종합 안내 · 2026-12-27</text>
+</svg>
