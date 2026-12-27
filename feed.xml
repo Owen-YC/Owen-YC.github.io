@@ -5,8 +5,17 @@
   <link href="https://owen-yc.github.io/feed.xml" rel="self"/>
   <link href="https://owen-yc.github.io/"/>
   <id>https://owen-yc.github.io/</id>
-  <updated>2026-12-27T12:15:00+09:00</updated>
+  <updated>2026-12-27T19:36:00+09:00</updated>
   <author><name>Owen</name><uri>https://owen-yc.github.io/about/</uri></author>
+  <entry>
+    <title>SK하이닉스 HBM4E 8단 양산, 같은 다이로 큐브가 50% 더 나옵니다</title>
+    <link href="https://owen-yc.github.io/posts/sk-hynix-hbm4e-8-high-20261227/"/>
+    <id>https://owen-yc.github.io/posts/sk-hynix-hbm4e-8-high-20261227/</id>
+    <updated>2026-12-27T19:36:00+09:00</updated>
+    <published>2026-12-27T19:36:00+09:00</published>
+    <summary>SK하이닉스가 2026년 12월 27일 HBM4E 8단 32GB 개발을 마치고 조기 양산을 시작했습니다. 핀당 16Gbps 이상, 전력 효율은 HBM4보다 20% 이상 높습니다. 12단 48GB가 아니라 8단을 먼저 양산한 이유는 같은 다이로 HBM 큐브를 1.5배(50%) 더 만들 수 있기 때문입니다. 다만 회사가 밝힌 것은 양산 제품을 여러 고객의 검증(qualification)에 공급한다는 데까지이고, 옴디아는 대량 출하가 아닌 상용 샘플 성격으로 봤습니다.</summary>
+    <category term="AI·SEMICON"/>
+  </entry>
   <entry>
     <title>혼인세액공제 부부 100만 원, 12월 31일 혼인신고가 마지막입니다</title>
     <link href="https://owen-yc.github.io/posts/honin-birth-credit-20261227/"/>

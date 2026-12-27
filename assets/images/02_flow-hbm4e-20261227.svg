@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 760" width="1240" height="760" font-family="Pretendard, Noto Sans KR, sans-serif">
+<rect width="1240" height="760" fill="#F8F9FC"/>
+<text x="40" y="52" font-size="31" font-weight="800" fill="#14213A">HBM4E 8단 32GB는 이렇게 만들어집니다</text>
+<text x="40" y="88" font-size="20" fill="#64748B">1c 32Gb 다이 → 8단 적층 → 12nm 베이스 다이·Advanced MR-MUF → 32GB 큐브 · 2026-12-27</text>
+<line x1="40" y1="112" x2="1200" y2="112" stroke="#E2E8F0" stroke-width="2"/>
+<rect x="40" y="136" width="260" height="250" rx="14" fill="#EEF4FC"/>
+<text x="64" y="176" font-size="18" font-weight="800" fill="#0F766E">1단계 · D램 다이</text>
+<text x="64" y="232" font-size="44" font-weight="900" fill="#14213A">32Gb</text>
+<text x="64" y="278" font-size="17" fill="#263244">1c 6세대 10nm급</text>
+<text x="64" y="304" font-size="17" fill="#263244">다이 1개 = 4GB</text>
+<text x="64" y="346" font-size="15" fill="#64748B">HBM4는 1b 24Gb</text>
+<text x="306" y="262" font-size="32" font-weight="900" fill="#0F766E">→</text>
+<rect x="330" y="136" width="260" height="250" rx="14" fill="#EEF4FC"/>
+<text x="354" y="176" font-size="18" font-weight="800" fill="#0F766E">2단계 · 8단 적층</text>
+<text x="354" y="232" font-size="40" font-weight="900" fill="#14213A">256Gb</text>
+<text x="354" y="278" font-size="17" fill="#263244">32Gb × 8 = 256Gb</text>
+<text x="354" y="304" font-size="17" fill="#263244">= 32GB 큐브 1개</text>
+<text x="354" y="346" font-size="15" fill="#64748B">12단 384Gb·48GB 대비 −33%</text>
+<text x="596" y="262" font-size="32" font-weight="900" fill="#0F766E">→</text>
+<rect x="620" y="136" width="260" height="250" rx="14" fill="#FEF7DC"/>
+<text x="644" y="176" font-size="18" font-weight="800" fill="#B45309">3단계 · 연결과 패키징</text>
+<text x="644" y="232" font-size="38" font-weight="900" fill="#14213A">12nm</text>
+<text x="644" y="278" font-size="17" fill="#263244">베이스 다이 · Advanced MR-MUF</text>
+<text x="644" y="304" font-size="17" fill="#263244">검증된 12nm 공정 선택</text>
+<text x="644" y="346" font-size="15" fill="#64748B">성능·품질·공급 안정성 [회사]</text>
+<text x="886" y="262" font-size="32" font-weight="900" fill="#0F766E">→</text>
+<rect x="910" y="136" width="260" height="250" rx="14" fill="#0F2137"/>
+<text x="934" y="176" font-size="16" font-weight="800" fill="#E9C46A">4단계 · 완성된 큐브</text>
+<text x="934" y="228" font-size="40" font-weight="900" fill="#FFFFFF">4.096</text>
+<text x="934" y="262" font-size="16" fill="#C7D2DE">TB/s (16Gbps × 2,048비트)</text>
+<text x="934" y="296" font-size="16" fill="#C7D2DE">전력 효율 HBM4 대비 +20%</text>
+<text x="934" y="330" font-size="16" fill="#C7D2DE">8단 32GB · 2026-12-27 양산</text>
+<text x="934" y="360" font-size="14" fill="#A0AEBE">고객 검증(qualification)용 공급</text>
+<rect x="40" y="410" width="1160" height="222" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="64" y="450" font-size="21" font-weight="800" fill="#14213A">팩트체크 네 가지</text>
+<rect x="64" y="470" width="268" height="140" rx="10" fill="#EEF4FC"/>
+<text x="82" y="500" font-size="16" font-weight="800" fill="#0F766E">대역폭</text>
+<text x="82" y="536" font-size="24" font-weight="900" fill="#14213A">4.096 TB/s</text>
+<text x="82" y="566" font-size="14" fill="#64748B">16Gbps × 2,048비트 ÷ 8</text>
+<text x="82" y="592" font-size="14" fill="#64748B">JEDEC 8Gbps 기준의 2배</text>
+<rect x="348" y="470" width="268" height="140" rx="10" fill="#FEF7DC"/>
+<text x="366" y="500" font-size="16" font-weight="800" fill="#B45309">전력</text>
+<text x="366" y="536" font-size="24" font-weight="900" fill="#14213A">−16.7%</text>
+<text x="366" y="566" font-size="14" fill="#64748B">같은 일에 에너지 1/1.2</text>
+<text x="366" y="592" font-size="14" fill="#64748B">전력 효율 20% 개선 [회사]</text>
+<rect x="632" y="470" width="268" height="140" rx="10" fill="#F2F9F6"/>
+<text x="650" y="500" font-size="16" font-weight="800" fill="#0F766E">큐브 수</text>
+<text x="650" y="536" font-size="24" font-weight="900" fill="#14213A">+50%</text>
+<text x="650" y="566" font-size="14" fill="#64748B">같은 다이로 8단 1.5배</text>
+<text x="650" y="592" font-size="14" fill="#64748B">1,200개 → 150개 vs 100개</text>
+<rect x="916" y="470" width="284" height="140" rx="10" fill="#FEF7DC"/>
+<text x="934" y="500" font-size="16" font-weight="800" fill="#B45309">시점</text>
+<text x="934" y="536" font-size="24" font-weight="900" fill="#B45309">2H 2027</text>
+<text x="934" y="566" font-size="14" fill="#64748B">옴디아 "실제 물량은 루빈 울트라"</text>
+<text x="934" y="592" font-size="14" fill="#64748B">12단 48GB는 6월 샘플</text>
+<rect x="40" y="654" width="1160" height="62" rx="12" fill="#0F2137"/>
+<text x="64" y="692" font-size="19" font-weight="800" fill="#FFFFFF">8단 32GB · 핀당 16Gbps 이상 · 전력 효율 20% 이상 개선 · 12nm 베이스 다이</text>
+<text x="40" y="744" font-size="16" fill="#475569">자료: SK하이닉스 뉴스룸(2026-12-27), JEDEC JESD270-4, 로이터(2026-12-27) · 자체 계산</text>
+</svg>
