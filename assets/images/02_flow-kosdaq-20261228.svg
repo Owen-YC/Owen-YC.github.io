@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 760" width="1240" height="760" font-family="Pretendard, Noto Sans KR, sans-serif">
+<rect width="1240" height="760" fill="#F8F9FC"/>
+<text x="40" y="52" font-size="31" font-weight="800" fill="#14213A">12월 31일이 아니라 12월 30일 오후 3시 30분이 기준가 마감입니다</text>
+<text x="40" y="88" font-size="20" fill="#64748B">코스닥벤처펀드 소득공제 · 2026년 투자분 · 2026-12-28</text>
+<line x1="40" y1="112" x2="1200" y2="112" stroke="#E2E8F0" stroke-width="2"/>
+<rect x="40" y="136" width="260" height="250" rx="14" fill="#EEF4FC"/>
+<text x="64" y="176" font-size="18" font-weight="800" fill="#0F766E">1단계 · 오늘</text>
+<text x="64" y="232" font-size="40" font-weight="900" fill="#14213A">12.28</text>
+<text x="64" y="278" font-size="17" fill="#263244">월요일 · D-2</text>
+<text x="64" y="304" font-size="17" fill="#263244">판매사에 기준일 확인</text>
+<text x="64" y="346" font-size="15" fill="#64748B">매수일인지 결제일인지</text>
+<text x="306" y="262" font-size="32" font-weight="900" fill="#0F766E">→</text>
+<rect x="330" y="136" width="260" height="250" rx="14" fill="#FEF7DC"/>
+<text x="354" y="176" font-size="18" font-weight="800" fill="#B45309">2단계 · 기준가 마감</text>
+<text x="354" y="232" font-size="32" font-weight="900" fill="#14213A">12.30 15:30</text>
+<text x="354" y="278" font-size="17" fill="#263244">이 시각 전 신청 → 12/31 기준가</text>
+<text x="354" y="304" font-size="17" fill="#263244">2026년 투자분 마지막 구간</text>
+<text x="354" y="346" font-size="15" fill="#64748B">그 뒤는 2027년 1월 4일 기준가</text>
+<text x="596" y="262" font-size="32" font-weight="900" fill="#0F766E">→</text>
+<rect x="620" y="136" width="260" height="250" rx="14" fill="#EEF4FC"/>
+<text x="644" y="176" font-size="18" font-weight="800" fill="#0F766E">3단계 · 연말 휴장</text>
+<text x="644" y="232" font-size="40" font-weight="900" fill="#14213A">12.31</text>
+<text x="644" y="278" font-size="17" fill="#263244">증시 휴장 · 결제일 제외</text>
+<text x="644" y="304" font-size="17" fill="#263244">12/30이 연말 폐장일</text>
+<text x="644" y="346" font-size="15" fill="#64748B">창구는 정상 운영</text>
+<text x="886" y="262" font-size="32" font-weight="900" fill="#0F766E">→</text>
+<rect x="910" y="136" width="260" height="250" rx="14" fill="#0F2137"/>
+<text x="934" y="176" font-size="16" font-weight="800" fill="#E9C46A">4단계 · 2027년</text>
+<text x="934" y="230" font-size="40" font-weight="900" fill="#FFFFFF">1.4 10:00</text>
+<text x="934" y="278" font-size="17" fill="#C7D2DE">2027년 첫 거래일</text>
+<text x="934" y="304" font-size="17" fill="#C7D2DE">개장 1시간 연기</text>
+<text x="934" y="346" font-size="15" fill="#A0AEBE">30일 15:30 이후 신청분 기준가</text>
+<rect x="40" y="410" width="1160" height="222" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="64" y="450" font-size="21" font-weight="800" fill="#14213A">팩트체크 네 가지</text>
+<rect x="64" y="470" width="268" height="140" rx="10" fill="#F2F9F6"/>
+<text x="82" y="500" font-size="16" font-weight="800" fill="#0F766E">소득공제</text>
+<text x="82" y="536" font-size="26" font-weight="900" fill="#14213A">200만 원</text>
+<text x="82" y="566" font-size="14" fill="#64748B">2,000만 원 × 10% (세액공제 아님)</text>
+<text x="82" y="592" font-size="14" fill="#64748B">과세표준을 200만 원 낮춥니다</text>
+<rect x="348" y="470" width="268" height="140" rx="10" fill="#EEF4FC"/>
+<text x="366" y="500" font-size="16" font-weight="800" fill="#0F766E">세율별 절세</text>
+<text x="366" y="536" font-size="26" font-weight="900" fill="#14213A">33~77만 원</text>
+<text x="366" y="566" font-size="14" fill="#64748B">15% 구간 33만 · 35% 구간 77만</text>
+<text x="366" y="592" font-size="14" fill="#64748B">지방소득세 10% 포함</text>
+<rect x="632" y="470" width="268" height="140" rx="10" fill="#FEF7DC"/>
+<text x="650" y="500" font-size="16" font-weight="800" fill="#B45309">3년 보유</text>
+<text x="650" y="536" font-size="24" font-weight="900" fill="#14213A">환매 3.5%</text>
+<text x="650" y="566" font-size="14" fill="#64748B">3년 안에 환매하면 환매액의 3.5%</text>
+<text x="650" y="592" font-size="14" fill="#64748B">연 200만 원 한도 추징</text>
+<rect x="916" y="470" width="284" height="140" rx="10" fill="#FEF7DC"/>
+<text x="934" y="500" font-size="16" font-weight="800" fill="#B45309">2026년 확대</text>
+<text x="934" y="536" font-size="24" font-weight="900" fill="#B45309">연 2,000만</text>
+<text x="934" y="566" font-size="14" fill="#64748B">평생 누적 3,000만 → 매년 2,000만</text>
+<text x="934" y="592" font-size="14" fill="#64748B">2026년 투자분부터 적용</text>
+<rect x="40" y="654" width="1160" height="62" rx="12" fill="#0F2137"/>
+<text x="64" y="692" font-size="19" font-weight="800" fill="#FFFFFF">2,000만 원 → 200만 원 · 12월 30일 15:30 마감 · 3년 보유 · 3년 안에 환매하면 3.5% 추징</text>
+<text x="40" y="744" font-size="16" fill="#475569">자료: 조세특례제한법 제16조, 시행령 제14조, 금융투자협회(2026-12-21), 한국거래소(2026-12-17) · 2026-12-28</text>
+</svg>
