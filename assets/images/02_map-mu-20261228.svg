@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 860" width="1240" height="860" font-family="Pretendard, Noto Sans KR, sans-serif">
+<rect width="1240" height="860" fill="#F8F9FC"/>
+<text x="40" y="52" font-size="31" font-weight="800" fill="#14213A">한눈에 보는 마이크론 FY27 1분기: 636억 달러가 어디서 왔고, 어디서 남았나</text>
+<text x="40" y="88" font-size="20" fill="#64748B">매출 636억 1,300만 달러 · 영업이익률 82.9% · 2026-12-17 발표 · 2026-12-28 정리</text>
+<line x1="40" y1="112" x2="1200" y2="112" stroke="#E2E8F0" stroke-width="2"/>
+
+<rect x="40" y="130" width="580" height="318" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="64" y="170" font-size="21" font-weight="800" fill="#0F766E">① 매출 구성 (FQ1-27)</text>
+<text x="64" y="204" font-size="17" fill="#64748B">매출 636.1억 달러 · 단위:억 달러</text>
+<rect x="64" y="226" width="366" height="44" rx="6" fill="#0F766E"/>
+<text x="80" y="255" font-size="18" font-weight="800" fill="#FFFFFF">D램 465.0 (73.1%)</text>
+<rect x="430" y="226" width="142" height="44" rx="6" fill="#14213A"/>
+<text x="444" y="255" font-size="15" font-weight="800" fill="#FFFFFF">낸드 166.0</text>
+<text x="64" y="296" font-size="15" fill="#64748B">기타(주로 NOR) 5.2억 달러 · 0.8%</text>
+<text x="64" y="326" font-size="17" fill="#263244">D램 매출 +16.9% QoQ · 낸드 +17.7% QoQ</text>
+<text x="64" y="352" font-size="17" fill="#263244">데이터센터 두 사업부 418억 달러, 65.7%</text>
+<text x="64" y="378" font-size="17" fill="#263244">데이터센터 SSD 매출 거의 130억, 낸드의 3/4 이상</text>
+<text x="64" y="422" font-size="15" fill="#64748B">출처: 8-K 전시 99.1 · 10-Q · 실적 슬라이드 22쪽</text>
+
+<rect x="620" y="130" width="580" height="318" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="644" y="170" font-size="21" font-weight="800" fill="#0F766E">② 성장의 원천: 값이 만든 17%</text>
+<text x="644" y="204" font-size="17" fill="#64748B">물량(비트) × 평균판매가(ASP) · QoQ</text>
+<rect x="644" y="222" width="532" height="82" rx="10" fill="#EEF4FC"/>
+<text x="662" y="254" font-size="18" font-weight="800" fill="#14213A">D램: 물량 한 자릿수 중반 × 값 약 +10%</text>
+<text x="662" y="286" font-size="17" fill="#263244">→ 매출 +16.9% (물량 4~6% 가정 시 14.4~16.6%)</text>
+<rect x="644" y="312" width="532" height="82" rx="10" fill="#FEF7DC"/>
+<text x="662" y="344" font-size="18" font-weight="800" fill="#14213A">낸드: 물량 한 자릿수 초반 감소 × 값 20%대 초반</text>
+<text x="662" y="376" font-size="17" fill="#263244">→ 매출 +17.7% (팔린 양은 줄고 값으로 만든 성장)</text>
+<text x="644" y="418" font-size="15" fill="#64748B">원가가 매출의 13.3%뿐 · 값이 10% 내리면 영업이익 -12%</text>
+
+<rect x="40" y="468" width="580" height="318" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="64" y="508" font-size="21" font-weight="800" fill="#0F766E">③ HBM 웨이퍼 배수 (trade ratio)</text>
+<text x="64" y="542" font-size="17" fill="#64748B">같은 비트를 만드는 데 필요한 웨이퍼 수</text>
+<text x="64" y="592" font-size="18" font-weight="700" fill="#14213A">HBM3E</text>
+<rect x="196" y="572" width="180" height="30" rx="6" fill="#94A3B8"/>
+<text x="388" y="594" font-size="18" font-weight="800" fill="#14213A">3 : 1</text>
+<text x="64" y="650" font-size="18" font-weight="700" fill="#14213A">HBM4E</text>
+<rect x="196" y="630" width="240" height="30" rx="6" fill="#0F766E"/>
+<text x="448" y="652" font-size="18" font-weight="800" fill="#0F766E">약 4 : 1</text>
+<text x="64" y="708" font-size="18" font-weight="700" fill="#14213A">HBM5</text>
+<rect x="196" y="688" width="300" height="30" rx="6" fill="#B45309"/>
+<text x="508" y="710" font-size="18" font-weight="800" fill="#B45309">5 : 1 이상</text>
+<text x="64" y="758" font-size="16" fill="#64748B">HBM이 늘수록 범용 D램 비트 공급이 줄어드는 구조</text>
+
+<rect x="620" y="468" width="580" height="318" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="644" y="508" font-size="21" font-weight="800" fill="#0F766E">④ 4개 사업부 총이익률</text>
+<text x="644" y="542" font-size="17" fill="#64748B">FQ1-27 · HBM은 CMBU에 포함</text>
+<text x="644" y="592" font-size="18" font-weight="700" fill="#B45309">CMBU · HBM</text>
+<rect x="820" y="572" width="250" height="30" rx="6" fill="#B45309"/>
+<text x="1080" y="594" font-size="19" font-weight="900" fill="#B45309">83%</text>
+<text x="644" y="650" font-size="18" font-weight="700" fill="#14213A">CDBU</text>
+<rect x="820" y="630" width="270" height="30" rx="6" fill="#0F766E"/>
+<text x="1100" y="652" font-size="19" font-weight="800" fill="#14213A">90%</text>
+<text x="644" y="708" font-size="18" font-weight="700" fill="#14213A">MCBU</text>
+<rect x="820" y="688" width="270" height="30" rx="6" fill="#0F766E"/>
+<text x="1100" y="710" font-size="19" font-weight="800" fill="#14213A">90%</text>
+<text x="644" y="758" font-size="16" fill="#64748B">AEBU 85% · CMBU만 7%포인트 낮음</text>
+
+<rect x="40" y="806" width="1160" height="40" rx="10" fill="#0F2137"/>
+<text x="60" y="833" font-size="17" font-weight="800" fill="#FFFFFF">매출은 값이 만들었고, 가장 기대받는 HBM이 가장 덜 남습니다 · 2027년 완판, 그래도 1월 리셋 뒤 범용 D램보다 낮음</text>
+</svg>
