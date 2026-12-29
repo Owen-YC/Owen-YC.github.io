@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 760" width="1240" height="760" font-family="Pretendard, Noto Sans KR, sans-serif">
+<rect width="1240" height="760" fill="#F8F9FC"/>
+<text x="40" y="52" font-size="31" font-weight="800" fill="#14213A">12월 31일 판정, 나이·소득·생계를 그날 현재로 봅니다</text>
+<text x="40" y="88" font-size="20" fill="#64748B">2026년 귀속 부양가족 기본공제 150만 원 · 소득세법 제50조·제53조 · 2026-12-29</text>
+<line x1="40" y1="112" x2="1200" y2="112" stroke="#E2E8F0" stroke-width="2"/>
+<rect x="40" y="136" width="360" height="330" rx="14" fill="#EEF4FC"/>
+<text x="64" y="176" font-size="18" font-weight="800" fill="#0F766E">1단계 · 나이</text>
+<text x="64" y="222" font-size="30" font-weight="900" fill="#14213A">60세 / 20세</text>
+<text x="64" y="262" font-size="17" fill="#263244">직계존속 60세 이상</text>
+<text x="64" y="288" font-size="17" fill="#263244">1966.12.31 이전 출생</text>
+<text x="64" y="326" font-size="17" fill="#263244">직계비속 20세 이하</text>
+<text x="64" y="352" font-size="17" fill="#263244">2006.1.1 이후 출생</text>
+<text x="64" y="398" font-size="17" fill="#263244">형제자매 20세 이하 또는 60세 이상</text>
+<text x="64" y="436" font-size="15" fill="#64748B">그해 그 나이가 되는 날이 하루라도 있으면</text>
+<text x="432" y="292" font-size="32" font-weight="900" fill="#0F766E">→</text>
+<rect x="455" y="136" width="360" height="330" rx="14" fill="#FEF7DC"/>
+<text x="479" y="176" font-size="18" font-weight="800" fill="#B45309">2단계 · 소득</text>
+<text x="479" y="222" font-size="30" font-weight="900" fill="#14213A">100만 원 이하</text>
+<text x="479" y="262" font-size="17" fill="#263244">연간 소득금액 합계액</text>
+<text x="479" y="288" font-size="17" fill="#263244">근로소득만 있으면 총급여 500만 원</text>
+<text x="479" y="326" font-size="17" fill="#263244">공적연금 연 516만 6,666원</text>
+<text x="479" y="352" font-size="17" fill="#263244">(연금소득금액 100만 원)</text>
+<text x="479" y="398" font-size="17" fill="#263244">기타소득 300만 원 이하 분리과세</text>
+<text x="479" y="436" font-size="15" fill="#64748B">이자·배당 2,000만 원 초과하면 종합과세</text>
+<text x="847" y="292" font-size="32" font-weight="900" fill="#0F766E">→</text>
+<rect x="870" y="136" width="330" height="330" rx="14" fill="#EEF4FC"/>
+<text x="894" y="176" font-size="18" font-weight="800" fill="#0F766E">3단계 · 생계</text>
+<text x="894" y="222" font-size="30" font-weight="900" fill="#14213A">동거가족</text>
+<text x="894" y="262" font-size="17" fill="#263244">주민등록표의 동거가족으로서</text>
+<text x="894" y="288" font-size="17" fill="#263244">현실적으로 생계를 같이 하는 사람</text>
+<text x="894" y="326" font-size="17" fill="#263244">직계존속 주거형편 별거 허용</text>
+<text x="894" y="352" font-size="17" fill="#263244">직계비속 주소와 관계없이 인정</text>
+<text x="894" y="398" font-size="17" fill="#263244">별거면 실제 부양 증빙</text>
+<text x="894" y="436" font-size="15" fill="#64748B">생활비 송금 영수증 등</text>
+<rect x="40" y="490" width="1160" height="112" rx="14" fill="#0F2137"/>
+<text x="64" y="528" font-size="21" font-weight="800" fill="#E9C46A">판정일 12월 31일 · 결과</text>
+<text x="64" y="570" font-size="25" font-weight="900" fill="#FFFFFF">1명당 기본공제 150만 원 · 경로우대(70세 이상) +100만 원 · 장애인 +200만 원 · 형제 중 한 명만</text>
+<rect x="40" y="618" width="1160" height="76" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="64" y="648" font-size="17" fill="#263244">사망 또는 장애 치유: 전날 기준 · 1월 1일 사망도 전날 기준(서면-2021-법령해석소득-1643)</text>
+<text x="64" y="676" font-size="17" fill="#263244">12월 31일 별거 사유 불문 · 나이 요건은 과세기간 중 해당 나이가 되는 날이 하루라도 있으면 충족</text>
+<text x="40" y="736" font-size="16" fill="#475569">자료: 소득세법 제50조·제51조·제53조, 국세청 2026년 귀속 연말정산 신고안내 pp.94~101 · 2026-12-29</text>
+</svg>
