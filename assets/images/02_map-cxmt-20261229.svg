@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 880" width="1240" height="880" font-family="Pretendard, Noto Sans KR, sans-serif">
+<rect width="1240" height="880" fill="#F8F9FC"/>
+<text x="40" y="46" font-size="29" font-weight="800" fill="#14213A">CXMT 1260H 제외: 풀린 관문 하나와 그대로 남은 세 관문</text>
+<text x="40" y="79" font-size="18" fill="#64748B">2026-12-29 연방관보(FD 2026-26493) · CXMT 3Q26 매출 176.1억 달러 · D램 점유율 9.1% · 2026-12-29 정리</text>
+<line x1="40" y1="102" x2="1200" y2="102" stroke="#E2E8F0" stroke-width="2"/>
+
+<rect x="40" y="118" width="580" height="330" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="64" y="155" font-size="21" font-weight="800" fill="#0F766E">① 네 개의 관문과 2026-12-29 현재</text>
+<rect x="64" y="178" width="532" height="58" rx="10" fill="#EEF4FC"/>
+<circle cx="89" cy="207" r="13" fill="#0F766E"/><text x="85" y="212" font-size="16" font-weight="800" fill="#FFFFFF">1</text>
+<text x="112" y="195" font-size="18" font-weight="700" fill="#14213A">1260H 명단</text>
+<text x="112" y="220" font-size="14" fill="#263244">12/29 제외 (재지정 권리 유보)</text>
+<text x="586" y="212" font-size="16" font-weight="800" fill="#0F766E" text-anchor="end">해제</text>
+<rect x="64" y="244" width="532" height="58" rx="10" fill="#EEF4FC"/>
+<circle cx="89" cy="273" r="13" fill="#0F766E"/><text x="85" y="278" font-size="16" font-weight="800" fill="#FFFFFF">2</text>
+<text x="112" y="261" font-size="18" font-weight="700" fill="#14213A">805조 국방부 조달</text>
+<text x="112" y="286" font-size="14" fill="#263244">직접계약 6/30·포함제품 27/6/30</text>
+<text x="586" y="278" font-size="16" font-weight="800" fill="#0F766E" text-anchor="end">사라짐</text>
+<rect x="64" y="310" width="532" height="58" rx="10" fill="#FEF7DC"/>
+<circle cx="89" cy="339" r="13" fill="#B45309"/><text x="85" y="344" font-size="16" font-weight="800" fill="#FFFFFF">3</text>
+<text x="112" y="327" font-size="18" font-weight="700" fill="#14213A">5949조 연방 조달</text>
+<text x="112" y="352" font-size="14" fill="#263244">CXMT 이름을 법 조문에 명시</text>
+<text x="586" y="344" font-size="16" font-weight="800" fill="#B45309" text-anchor="end">그대로</text>
+<rect x="64" y="376" width="532" height="58" rx="10" fill="#FEF7DC"/>
+<circle cx="89" cy="405" r="13" fill="#B45309"/><text x="85" y="410" font-size="16" font-weight="800" fill="#FFFFFF">4</text>
+<text x="112" y="393" font-size="18" font-weight="700" fill="#14213A">수출통제 현대화법</text>
+<text x="112" y="418" font-size="14" fill="#263244">장비·유지보수, 2027-01-01</text>
+<text x="586" y="410" font-size="16" font-weight="800" fill="#B45309" text-anchor="end">2027-01-01</text>
+
+<rect x="620" y="118" width="580" height="330" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="644" y="155" font-size="21" font-weight="800" fill="#0F766E">② 2026년 3분기 D램 매출 점유율</text>
+<text x="644" y="185" font-size="15" fill="#64748B">시장 1,926억 달러(+24.5% QoQ) · 단위:% · TrendForce</text>
+<text x="644" y="232" font-size="17" font-weight="700" fill="#14213A">삼성전자</text>
+<rect x="766" y="216" width="151" height="24" rx="5" fill="#14213A"/>
+<text x="925" y="234" font-size="17" font-weight="700" fill="#14213A">37.8%</text>
+<text x="644" y="280" font-size="17" font-weight="700" fill="#14213A">SK하이닉스</text>
+<rect x="766" y="264" width="115" height="24" rx="5" fill="#0F766E"/>
+<text x="889" y="282" font-size="17" font-weight="700" fill="#14213A">28.7%</text>
+<text x="644" y="328" font-size="17" font-weight="700" fill="#14213A">마이크론</text>
+<rect x="766" y="312" width="82" height="24" rx="5" fill="#475569"/>
+<text x="856" y="330" font-size="17" font-weight="700" fill="#14213A">20.6%</text>
+<text x="644" y="376" font-size="17" font-weight="700" fill="#B45309">CXMT</text>
+<rect x="766" y="360" width="36" height="24" rx="5" fill="#B45309"/>
+<text x="810" y="378" font-size="17" font-weight="800" fill="#B45309">9.1%</text>
+<text x="644" y="424" font-size="15" fill="#64748B">상위 3사 87.1% · CXMT는 4위, 마이크론과 11.5%포인트 차이</text>
+
+<rect x="40" y="468" width="580" height="318" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="64" y="505" font-size="21" font-weight="800" fill="#0F766E">③ CXMT 3분기: 1,187억 위안이 544억 위안으로</text>
+<text x="64" y="547" font-size="16" fill="#64748B">매출</text><text x="216" y="547" font-size="17" font-weight="800" fill="#14213A">1,187.14억 위안</text>
+<text x="64" y="585" font-size="16" fill="#64748B">매출총이익률</text><text x="216" y="585" font-size="17" font-weight="800" fill="#0F766E">89.53% (마이크론 86.7%)</text>
+<text x="64" y="623" font-size="16" fill="#64748B">영업이익률</text><text x="216" y="623" font-size="17" font-weight="800" fill="#0F766E">83.4% (SK하이닉스 80.0%)</text>
+<text x="64" y="661" font-size="16" fill="#64748B">그룹 순이익</text><text x="216" y="661" font-size="17" font-weight="800" fill="#14213A">889.83억 위안</text>
+<text x="64" y="699" font-size="16" fill="#64748B">소수주주 몫</text><text x="216" y="699" font-size="17" font-weight="800" fill="#B45309">345.48억 (38.8%)</text>
+<text x="64" y="737" font-size="16" fill="#64748B">지배주주 순이익</text><text x="216" y="737" font-size="17" font-weight="800" fill="#14213A">544.35억 위안 (45.85%)</text>
+
+<rect x="620" y="468" width="580" height="318" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="644" y="505" font-size="21" font-weight="800" fill="#0F766E">④ 성장률·밸류에이션·HBM</text>
+<text x="644" y="543" font-size="16" fill="#64748B">매출 QoQ</text>
+<text x="644" y="569" font-size="18" font-weight="800" fill="#14213A">1Q→2Q 95.9% → 2Q→3Q 19.3%</text>
+<text x="644" y="609" font-size="16" fill="#64748B">점유율</text>
+<text x="644" y="635" font-size="18" font-weight="800" fill="#14213A">1Q 7.6% → 2Q 9.5% → 3Q 9.1%</text>
+<text x="644" y="675" font-size="16" fill="#64748B">P/E (TTM)</text>
+<text x="644" y="701" font-size="18" font-weight="800" fill="#B45309">CXMT 15.7배 vs 마이크론 6.74배</text>
+<text x="644" y="741" font-size="16" fill="#64748B">HBM</text>
+<text x="644" y="767" font-size="17" font-weight="800" fill="#14213A">3Q26 매출 176.1억 달러 · 2027년 HBM 공급 2%</text>
+
+<rect x="40" y="806" width="1160" height="40" rx="10" fill="#0F2137"/>
+<text x="60" y="832" font-size="16" font-weight="800" fill="#FFFFFF">명단에서 빠진 건 규제가 아니라 전제입니다 · 2027년 12월 23일 5949조는 CXMT 이름 그대로 남아 있습니다</text>
+</svg>
