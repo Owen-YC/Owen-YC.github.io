@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 770" width="1240" height="770" font-family="Pretendard, Noto Sans KR, sans-serif">
+<rect width="1240" height="770" fill="#F8F9FC"/>
+<text x="40" y="52" font-size="31" font-weight="800" fill="#14213A">DSR 소득, 세 갈래로 갈립니다: 20%와 30%가 기준선입니다</text>
+<text x="40" y="88" font-size="20" fill="#64748B">금감원 은행업감독업무시행세칙 개정 사전예고(안) · 2026-12-11 · 의견 12-31 · 시행 예정 2027-01-25</text>
+<line x1="40" y1="112" x2="1200" y2="112" stroke="#E2E8F0" stroke-width="2"/>
+<rect x="40" y="136" width="360" height="330" rx="14" fill="#EEF4FC"/>
+<text x="64" y="176" font-size="18" font-weight="800" fill="#0F766E">1단계 · 소득 확인</text>
+<text x="64" y="222" font-size="30" font-weight="900" fill="#14213A">최근 3년</text>
+<text x="64" y="262" font-size="17" fill="#263244">2년 전 · 직전 연도 · 최근 1년</text>
+<text x="64" y="288" font-size="17" fill="#263244">증빙소득으로 확인</text>
+<text x="64" y="326" font-size="17" fill="#263244">근로소득원천징수영수증</text>
+<text x="64" y="352" font-size="17" fill="#263244">소득금액증명원</text>
+<text x="64" y="398" font-size="17" fill="#263244">현행은 최근 2년 확인</text>
+<text x="64" y="436" font-size="15" fill="#64748B">예고안이 확인 범위를 1년 늘렸습니다</text>
+<text x="432" y="292" font-size="32" font-weight="900" fill="#0F766E">→</text>
+<rect x="455" y="136" width="360" height="330" rx="14" fill="#FEF7DC"/>
+<text x="479" y="176" font-size="18" font-weight="800" fill="#B45309">2단계 · 상승률</text>
+<text x="479" y="222" font-size="30" font-weight="900" fill="#14213A">20% / 30%</text>
+<text x="479" y="262" font-size="17" fill="#263244">(최근 1년 − 직전 연도) ÷ 직전 연도</text>
+<text x="479" y="288" font-size="17" fill="#263244">× 100</text>
+<text x="479" y="326" font-size="17" fill="#263244">"초과"가 기준 (딱 20.0%·30.0%는</text>
+<text x="479" y="352" font-size="17" fill="#263244">한 단계 낮은 기준)</text>
+<text x="479" y="398" font-size="17" fill="#263244">소득이 줄면 최근 1년 소득</text>
+<text x="479" y="436" font-size="15" fill="#64748B">직전 연도와만 비교합니다</text>
+<text x="847" y="292" font-size="32" font-weight="900" fill="#0F766E">→</text>
+<rect x="870" y="136" width="330" height="330" rx="14" fill="#EEF4FC"/>
+<text x="894" y="176" font-size="18" font-weight="800" fill="#0F766E">3단계 · 인정 소득</text>
+<text x="894" y="222" font-size="27" font-weight="900" fill="#14213A">2년 평균 / 3년 평균</text>
+<text x="894" y="262" font-size="17" fill="#263244">20% 이하 → 최근 1년 그대로</text>
+<text x="894" y="288" font-size="17" fill="#263244">20% 초과 → 최근 2년 평균</text>
+<text x="894" y="314" font-size="17" fill="#263244">30% 초과 → 2년·3년 평균 중</text>
+<text x="894" y="340" font-size="17" fill="#263244">작은 값</text>
+<text x="894" y="398" font-size="17" fill="#263244">예: 5,000 → 6,100 (22.0%)</text>
+<text x="894" y="436" font-size="15" fill="#64748B">인정 소득 5,550만 원</text>
+<rect x="40" y="490" width="1160" height="112" rx="14" fill="#0F2137"/>
+<text x="64" y="528" font-size="21" font-weight="800" fill="#E9C46A">결과 · 5,550만 원이면</text>
+<text x="64" y="570" font-size="25" font-weight="900" fill="#FFFFFF">연 원리금 상한 2,220만 원 · 월 185만 원 · 30년 한도 2억 4,928만 원 (DSR 40%, 심사금리 8.12%)</text>
+<rect x="40" y="618" width="1160" height="76" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="64" y="648" font-size="17" fill="#263244">현행: 근로소득은 변동률과 무관하게 최근 1년 · 예고안: 소득 종류 구분 없음, 상시소득 예외 삭제</text>
+<text x="64" y="676" font-size="17" fill="#263244">휴직·복직은 보금자리론 소득산정 기준 준용 · 2027-01-24까지 접수·계약금·입주자모집공고면 종전 기준</text>
+<text x="40" y="742" font-size="16" fill="#475569">자료: 금융감독원 사전예고(안)(2026-12-11), 금융위원회 8·13 대책 p.13, 정부입법(옴부즈만) 요약 · 2026-12-30</text>
+</svg>
