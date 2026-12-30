@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 820" width="1240" height="820" font-family="Pretendard, Noto Sans KR, sans-serif">
+<rect width="1240" height="820" fill="#F8F9FC"/>
+<text x="40" y="50" font-size="31" font-weight="800" fill="#14213A">12월 의사록은 3주 전 회의록, 결정은 28일 뒤입니다</text>
+<text x="40" y="86" font-size="19" fill="#64748B">FRB FOMC 결정 2026-12-09 · 의사록 2026-12-31 04:00 KST · 기준금리 4.00~4.25% · 점도표 중앙값 2027년 말 4.6%</text>
+<line x1="40" y1="110" x2="1200" y2="110" stroke="#E2E8F0" stroke-width="2"/>
+<rect x="40" y="140" width="208" height="360" rx="14" fill="#EEF4FC"/>
+<circle cx="70" cy="172" r="17" fill="#0F766E"/>
+<text x="70" y="178" font-size="18" font-weight="900" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="96" y="179" font-size="20" font-weight="800" fill="#0F766E">12/09 결정</text>
+<text x="58" y="232" font-size="23" font-weight="900" fill="#14213A">4.00~4.25%</text>
+<text x="58" y="266" font-size="16" font-weight="500" fill="#263244">12대 0 · +25bp</text>
+<text x="58" y="297" font-size="16" font-weight="500" fill="#263244">2026년 두 번째 인상</text>
+<text x="58" y="328" font-size="16" font-weight="500" fill="#263244">점도표 중앙값 2027년 말 4.6%</text>
+<text x="251" y="326" font-size="24" font-weight="900" fill="#0F766E">→</text>
+<rect x="272" y="140" width="208" height="360" rx="14" fill="#FEF7DC"/>
+<circle cx="302" cy="172" r="17" fill="#B45309"/>
+<text x="302" y="178" font-size="18" font-weight="900" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="328" y="179" font-size="20" font-weight="800" fill="#B45309">12/31 04:00 KST</text>
+<text x="290" y="232" font-size="23" font-weight="900" fill="#14213A">12월 의사록 공개</text>
+<text x="290" y="266" font-size="16" font-weight="500" fill="#263244">결정 21일 뒤 = 3주 전</text>
+<text x="290" y="297" font-size="16" font-weight="500" fill="#263244">이름 없이 수량 표현만</text>
+<text x="290" y="328" font-size="16" font-weight="500" fill="#263244">50bp·일시 중지 조건을 본다</text>
+<text x="483" y="326" font-size="24" font-weight="900" fill="#0F766E">→</text>
+<rect x="504" y="140" width="208" height="360" rx="14" fill="#EEF4FC"/>
+<circle cx="534" cy="172" r="17" fill="#0F766E"/>
+<text x="534" y="178" font-size="18" font-weight="900" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="560" y="179" font-size="20" font-weight="800" fill="#0F766E">01/08 · 01/13</text>
+<text x="522" y="232" font-size="23" font-weight="900" fill="#14213A">12월 고용 · CPI</text>
+<text x="522" y="266" font-size="16" font-weight="500" fill="#263244">의사록 뒤 새 데이터</text>
+<text x="522" y="297" font-size="16" font-weight="500" fill="#263244">11월 코어 PCE 3.4%</text>
+<text x="522" y="328" font-size="16" font-weight="500" fill="#263244">11월 고용 −6,000</text>
+<text x="715" y="326" font-size="24" font-weight="900" fill="#0F766E">→</text>
+<rect x="736" y="140" width="208" height="360" rx="14" fill="#FEF7DC"/>
+<circle cx="766" cy="172" r="17" fill="#B45309"/>
+<text x="766" y="178" font-size="18" font-weight="900" fill="#FFFFFF" text-anchor="middle">4</text>
+<text x="792" y="179" font-size="20" font-weight="800" fill="#B45309">01/27 결정</text>
+<text x="754" y="232" font-size="23" font-weight="900" fill="#14213A">1월 인상 확률 82.7%</text>
+<text x="754" y="266" font-size="16" font-weight="500" fill="#263244">3월까지 50bp 62.4%</text>
+<text x="754" y="297" font-size="16" font-weight="500" fill="#263244">연속 인상이면 4.50~4.75%</text>
+<text x="754" y="328" font-size="16" font-weight="500" fill="#263244">중앙값 4.625%에 먼저 도달</text>
+<text x="947" y="326" font-size="24" font-weight="900" fill="#0F766E">→</text>
+<rect x="968" y="140" width="208" height="360" rx="14" fill="#EEF4FC"/>
+<circle cx="998" cy="172" r="17" fill="#0F766E"/>
+<text x="998" y="178" font-size="18" font-weight="900" fill="#FFFFFF" text-anchor="middle">5</text>
+<text x="1024" y="179" font-size="20" font-weight="800" fill="#0F766E">03/17 SEP</text>
+<text x="986" y="232" font-size="23" font-weight="900" fill="#14213A">점도표 갱신</text>
+<text x="986" y="266" font-size="16" font-weight="500" fill="#263244">9명 2회 vs 8명 3회</text>
+<text x="986" y="297" font-size="16" font-weight="500" fill="#263244">평균 4.68%</text>
+<text x="986" y="328" font-size="16" font-weight="500" fill="#263244">장기 중립금리 3.4%</text>
+<rect x="40" y="524" width="1160" height="108" rx="14" fill="#0F2137"/>
+<text x="64" y="558" font-size="18" font-weight="800" fill="#E9C46A">점도표 9대 8 (2027년 말)</text>
+<text x="64" y="596" font-size="24" font-weight="900" fill="#FFFFFF">4.625% 9명(2회 인상) · 4.875% 8명(3회 인상) · 3.625% 1명(2회 인하)</text>
+<text x="64" y="620" font-size="16" fill="#CBD5E1">중앙값 4.625%(인쇄 4.6%) · 산술평균 4.68%(+55.6bp) · 17명 전원이 9월 최고점 4.375% 위</text>
+<rect x="40" y="646" width="1160" height="84" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="64" y="678" font-size="17" fill="#263244">시장: 1월 25bp 인상 82.7%(12-29 FedWatch) · 3월까지 누적 50bp 62.4% · 1월 인상 뒤 3월 인상 73~76%</text>
+<text x="64" y="706" font-size="17" fill="#263244">리스크: 10년물 5.07% · 2s10s 22bp · 코어 PCE 3.4% · 코어위브 5년 CDS 1,140bp · 소프트뱅크 543bp</text>
+<text x="40" y="766" font-size="16" fill="#475569">자료: FRB FOMC 성명·SEP(2026-12-09), FRB 2027 일정, U.S. Treasury, CME FedWatch 보도, investinglive · 2026-12-30</text>
+</svg>
