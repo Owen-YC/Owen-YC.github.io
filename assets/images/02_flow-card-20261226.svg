@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 760" width="1240" height="760" font-family="Pretendard, Noto Sans KR, sans-serif">
 <rect width="1240" height="760" fill="#F8F9FC"/>
-<text x="40" y="52" font-size="31" font-weight="800" fill="#14213A">문턱 25%를 넘긴 뒤, 결제수단과 사용처가 공제율을 가릅니다</text>
+<text x="40" y="52" font-size="31" font-weight="800" fill="#14213A">연간 적격 사용액과 법정 차감 순서로 소득공제를 계산합니다</text>
 <text x="40" y="88" font-size="20" fill="#64748B">2026년 귀속 신용카드 등 소득공제 · 조세특례제한법 제126조의2 · 2026-12-26</text>
 <line x1="40" y1="112" x2="1200" y2="112" stroke="#E2E8F0" stroke-width="2"/>
 <rect x="40" y="136" width="260" height="250" rx="14" fill="#EEF4FC"/>
@@ -53,6 +53,6 @@
 <text x="934" y="566" font-size="14" fill="#64748B">신용 15%·체크 30%로 흡수</text>
 <text x="934" y="592" font-size="14" fill="#64748B">추가한도 200·100만</text>
 <rect x="40" y="654" width="1160" height="62" rx="12" fill="#0F2137"/>
-<text x="64" y="692" font-size="19" font-weight="800" fill="#FFFFFF">문턱 25%를 넘기면 체크카드 30% · 전통시장·대중교통 40% · 12월 31일 승인분까지 2026년</text>
+<text x="64" y="692" font-size="19" font-weight="800" fill="#FFFFFF">소득공제액 ≠ 환급액 · 연간 결제수단별 사용액으로 계산 · 불필요한 소비 금지</text>
 <text x="40" y="744" font-size="16" fill="#475569">자료: 조세특례제한법 제126조의2, 국세청 연말정산 종합 안내 · 2026-12-26</text>
 </svg>
