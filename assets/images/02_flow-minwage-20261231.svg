@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 800" width="1240" height="800" font-family="Pretendard, Noto Sans KR, sans-serif">
+<rect width="1240" height="800" fill="#F8F9FC"/>
+<text x="40" y="52" font-size="31" font-weight="800" fill="#14213A">시급 10,700원이 월급 1,980,980원이 되기까지</text>
+<text x="40" y="88" font-size="20" fill="#64748B">2027년 최저임금 · 고용노동부 고시 제2026-60호 · 시행 2027-01-01 · 주 40시간·209시간·부양가족 1명·비과세 없음</text>
+<line x1="40" y1="112" x2="1200" y2="112" stroke="#E2E8F0" stroke-width="2"/>
+<rect x="40" y="136" width="212" height="300" rx="14" fill="#EEF4FC"/>
+<text x="58" y="172" font-size="17" font-weight="800" fill="#0F766E">1단계 · 시간급</text>
+<text x="58" y="216" font-size="34" font-weight="900" fill="#14213A">10,700원</text>
+<text x="58" y="256" font-size="16" fill="#263244">2026년 10,320원</text>
+<text x="58" y="282" font-size="16" fill="#263244">+380원 (+3.7%)</text>
+<text x="58" y="322" font-size="16" fill="#263244">일급 85,600원</text>
+<text x="58" y="348" font-size="16" fill="#263244">주급 513,600원</text>
+<text x="58" y="400" font-size="14" fill="#64748B">전 업종 동일 적용</text>
+<text x="262" y="292" font-size="28" font-weight="900" fill="#0F766E">→</text>
+<rect x="296" y="136" width="212" height="300" rx="14" fill="#FEF7DC"/>
+<text x="314" y="172" font-size="17" font-weight="800" fill="#B45309">2단계 · 209시간</text>
+<text x="314" y="216" font-size="34" font-weight="900" fill="#14213A">48 × 4.345</text>
+<text x="314" y="256" font-size="16" fill="#263244">주 40시간 + 주휴 8시간</text>
+<text x="314" y="282" font-size="16" fill="#263244">= 월 209시간</text>
+<text x="314" y="322" font-size="16" fill="#263244">실근로 174시간</text>
+<text x="314" y="348" font-size="16" fill="#263244">주휴 35시간</text>
+<text x="314" y="400" font-size="14" fill="#64748B">4.345주 = 365 ÷ 7 ÷ 12</text>
+<text x="518" y="292" font-size="28" font-weight="900" fill="#0F766E">→</text>
+<rect x="552" y="136" width="212" height="300" rx="14" fill="#EEF4FC"/>
+<text x="570" y="172" font-size="17" font-weight="800" fill="#0F766E">3단계 · 월급</text>
+<text x="570" y="216" font-size="30" font-weight="900" fill="#14213A">2,236,300원</text>
+<text x="570" y="256" font-size="16" fill="#263244">209시간 × 10,700원</text>
+<text x="570" y="282" font-size="16" fill="#263244">2026년 2,156,880원</text>
+<text x="570" y="322" font-size="16" fill="#263244">+79,420원</text>
+<text x="570" y="348" font-size="16" fill="#263244">연 26,835,600원</text>
+<text x="570" y="400" font-size="14" fill="#64748B">실효 시급 12,852원</text>
+<text x="774" y="292" font-size="28" font-weight="900" fill="#0F766E">→</text>
+<rect x="808" y="136" width="180" height="300" rx="14" fill="#FEF7DC"/>
+<text x="826" y="172" font-size="17" font-weight="800" fill="#B45309">4단계 · 공제</text>
+<text x="826" y="216" font-size="30" font-weight="900" fill="#14213A">255,320원</text>
+<text x="826" y="256" font-size="16" fill="#263244">4대보험 225,720</text>
+<text x="826" y="282" font-size="16" fill="#263244">소득세 26,910</text>
+<text x="826" y="308" font-size="16" fill="#263244">지방세 2,690</text>
+<text x="826" y="356" font-size="16" fill="#263244">요율 합 10.0947%</text>
+<text x="826" y="400" font-size="14" fill="#64748B">2026년 236,300원</text>
+<text x="996" y="292" font-size="28" font-weight="900" fill="#0F766E">→</text>
+<rect x="1030" y="136" width="170" height="300" rx="14" fill="#0F766E"/>
+<text x="1048" y="172" font-size="17" font-weight="800" fill="#C7F0EA">5단계 · 통장</text>
+<text x="1048" y="216" font-size="30" font-weight="900" fill="#FFFFFF">1,980,980원</text>
+<text x="1048" y="256" font-size="16" fill="#D7F5EF">2026년</text>
+<text x="1048" y="282" font-size="16" fill="#D7F5EF">1,920,580원</text>
+<text x="1048" y="322" font-size="16" fill="#D7F5EF">+60,400원</text>
+<text x="1048" y="400" font-size="14" fill="#C7F0EA">세전 인상 79,420원</text>
+<rect x="40" y="460" width="1160" height="104" rx="14" fill="#0F2137"/>
+<text x="64" y="494" font-size="20" font-weight="800" fill="#E9C46A">같이 바뀌는 세 숫자</text>
+<text x="64" y="534" font-size="23" font-weight="900" fill="#FFFFFF">미달 판정 2,150,000원 → 10,287원(86,300원 부족) · 수습 9,630원 · 고용보험 월 80만 원(75시간)</text>
+<rect x="40" y="578" width="1160" height="96" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="64" y="608" font-size="17" fill="#263244">구직급여 하한 66,048원 → 68,480원 (2027년 1월 1일 이후 이직) · 상한 68,100원 → 70,568원</text>
+<text x="64" y="636" font-size="17" fill="#263244">고용보험 가입 기준 월 60시간(주 15시간) → 월 보수 80만 원 · 실업급여 보험료율 1.8% → 2.0%</text>
+<text x="64" y="660" font-size="15" fill="#64748B">최저임금법 제6조 산입 임금 ÷ 209시간 ≥ 10,700원 · 2024년부터 매월 상여·현금성 복리후생 전액 산입</text>
+<text x="40" y="716" font-size="16" fill="#475569">자료: 고용노동부 고시 제2026-60호(2026-08-05), 고용보험법 시행령(대통령령 제37052호, 2026-12-31 공포), 소득세법 시행령 별표2 · 2026-12-31</text>
+<text x="40" y="752" font-size="16" fill="#475569">소득세는 간이세액표 2,230~2,240천 구간 1명 칸(26,910원). 각 보험료 10원 미만 절사, 국민연금은 기준소득월액(천 원 미만 절사) 2,236,000원 기준.</text>
+</svg>
