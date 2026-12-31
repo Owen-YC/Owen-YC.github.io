@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 820" width="1240" height="820" font-family="Pretendard, Noto Sans KR, sans-serif">
+<rect width="1240" height="820" fill="#F8F9FC"/>
+<text x="40" y="52" font-size="31" font-weight="800" fill="#14213A">12월 의사록이 10년물 5.13%가 되기까지</text>
+<text x="40" y="88" font-size="20" fill="#64748B">FRB FOMC 의사록(2026-12-30 14:00 ET 공개) · 미 10년물 2026-12-31 17:00 KST 5.134%</text>
+<line x1="40" y1="112" x2="1200" y2="112" stroke="#E2E8F0" stroke-width="2"/>
+<rect x="40" y="136" width="212" height="320" rx="14" fill="#EEF4FC"/>
+<text x="58" y="172" font-size="17" font-weight="800" fill="#0F766E">1단계 · 12-09 결정</text>
+<text x="58" y="216" font-size="31" font-weight="900" fill="#14213A">4.00~4.25%</text>
+<text x="58" y="256" font-size="16" fill="#263244">25bp 인상 · 12대 0</text>
+<text x="58" y="282" font-size="16" fill="#263244">2026년 두 번째 인상</text>
+<text x="58" y="308" font-size="16" fill="#263244">누적 50bp</text>
+<text x="58" y="348" font-size="16" fill="#263244">중간값 4.125%</text>
+<text x="58" y="404" font-size="14" fill="#64748B">회의 12-08~09</text>
+<text x="262" y="300" font-size="28" font-weight="900" fill="#0F766E">→</text>
+<rect x="296" y="136" width="212" height="320" rx="14" fill="#FEF7DC"/>
+<text x="314" y="172" font-size="17" font-weight="800" fill="#B45309">2단계 · 12-30 14:00 ET</text>
+<text x="314" y="216" font-size="31" font-weight="900" fill="#14213A">의사록 공개</text>
+<text x="314" y="256" font-size="16" fill="#263244">12-31 04:00 KST</text>
+<text x="314" y="282" font-size="16" fill="#263244">결정 21일(3주) 뒤</text>
+<text x="314" y="308" font-size="16" fill="#263244">표결 12대 0 재확인</text>
+<text x="314" y="348" font-size="16" fill="#263244">이름 없는 수량 표현</text>
+<text x="314" y="404" font-size="14" fill="#64748B">다음 회의 1/26~27</text>
+<text x="518" y="300" font-size="28" font-weight="900" fill="#0F766E">→</text>
+<rect x="552" y="136" width="212" height="320" rx="14" fill="#EEF4FC"/>
+<text x="570" y="172" font-size="17" font-weight="800" fill="#0F766E">3단계 · 원문 46회</text>
+<text x="570" y="216" font-size="31" font-weight="900" fill="#14213A">a couple 11회</text>
+<text x="570" y="256" font-size="16" fill="#263244">50bp도 '약간의 가치'</text>
+<text x="570" y="282" font-size="16" fill="#263244">almost all 3회</text>
+<text x="570" y="308" font-size="16" fill="#263244">추가 인상이 적절</text>
+<text x="570" y="348" font-size="16" fill="#263244">several 10회</text>
+<text x="570" y="404" font-size="14" fill="#64748B">10월은 a couple 5회</text>
+<text x="774" y="300" font-size="28" font-weight="900" fill="#0F766E">→</text>
+<rect x="808" y="136" width="180" height="320" rx="14" fill="#FEF7DC"/>
+<text x="826" y="172" font-size="17" font-weight="800" fill="#B45309">4단계 · 12-30</text>
+<text x="826" y="216" font-size="30" font-weight="900" fill="#14213A">85.0%</text>
+<text x="826" y="256" font-size="16" fill="#263244">1월 25bp 확률</text>
+<text x="826" y="282" font-size="16" fill="#263244">동결 15.0%</text>
+<text x="826" y="308" font-size="16" fill="#263244">3월까지 50bp</text>
+<text x="826" y="334" font-size="16" fill="#263244">60.8%</text>
+<text x="826" y="404" font-size="14" fill="#64748B">조건부 71.5%</text>
+<text x="996" y="300" font-size="28" font-weight="900" fill="#0F766E">→</text>
+<rect x="1030" y="136" width="170" height="320" rx="14" fill="#0F766E"/>
+<text x="1048" y="172" font-size="17" font-weight="800" fill="#C7F0EA">5단계 · 12-31</text>
+<text x="1048" y="216" font-size="30" font-weight="900" fill="#FFFFFF">5.13%</text>
+<text x="1048" y="256" font-size="16" fill="#D7F5EF">미 10년물</text>
+<text x="1048" y="282" font-size="16" fill="#D7F5EF">12-30 5.06%</text>
+<text x="1048" y="308" font-size="16" fill="#D7F5EF">2s10s 29bp</text>
+<text x="1048" y="348" font-size="16" fill="#D7F5EF">기간프리미엄</text>
+<text x="1048" y="374" font-size="16" fill="#D7F5EF">0.91%p</text>
+<text x="1048" y="404" font-size="14" fill="#C7F0EA">2001년 이후 첫 5%</text>
+<rect x="40" y="480" width="1160" height="104" rx="14" fill="#0F2137"/>
+<text x="64" y="514" font-size="20" font-weight="800" fill="#E9C46A">의사록이 적은 세 문장</text>
+<text x="64" y="554" font-size="21" font-weight="900" fill="#FFFFFF">a couple: 50bp에 약간의 가치 · several: 중립금리 상향 · many: 금융여건은 총수요를 제약하지 않음</text>
+<rect x="40" y="598" width="1160" height="118" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="64" y="630" font-size="17" fill="#263244">다음 관문: 1월 8일 22:30 KST 12월 고용 · 1월 13일 22:30 KST 12월 CPI · 1월 26~27일 FOMC(결정 1/28 04:00 KST)</text>
+<text x="64" y="660" font-size="17" fill="#263244">중립금리 장기 3.4%(9월 3.2%) · 10년물 − 정책금리 중간값 100.9bp · 2s10s 21.30bp(12-30 3시) · 30년물 5.47%</text>
+<text x="64" y="688" font-size="15" fill="#64748B">2026년 10년물 고점 5.31%(10/5), 저점 3.97%(2/27) · 2027년 FOMC SEP 동반 회의 3/16~17, 6/8~9, 9/14~15, 11/16~17</text>
+<text x="40" y="742" font-size="16" fill="#475569">자료: FRB 「Minutes of the FOMC, December 8-9, 2026」(2026-12-30), U.S. Treasury Daily Par Yield Curve, CME FedWatch(연합인포맥스 인용) · 2026-12-31</text>
+<text x="40" y="778" font-size="16" fill="#475569">주달(judal.co.kr) 12-31 17:00 KST 미 10년물 5.134%. 확률과 수익률은 시장 가격이며 연준의 예측이 아닙니다.</text>
+</svg>
