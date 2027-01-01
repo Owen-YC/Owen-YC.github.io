@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 800" width="1240" height="800" font-family="Pretendard, Noto Sans KR, sans-serif">
+<rect width="1240" height="800" fill="#F8F9FC"/>
+<text x="40" y="52" font-size="31" font-weight="800" fill="#14213A">스트레스 금리 1.50%가 한도 2억 6,949만 원이 되기까지</text>
+<text x="40" y="88" font-size="19" fill="#64748B">2027년 상반기 · 은행연합회 공시 2026-12-31 · 적용 2027-01-01~06-30 · 연봉 6,000만 원 · 30년 만기 · DSR 40%</text>
+<line x1="40" y1="112" x2="1200" y2="112" stroke="#E2E8F0" stroke-width="2"/>
+<rect x="40" y="136" width="216" height="310" rx="14" fill="#EEF4FC"/>
+<text x="58" y="172" font-size="16" font-weight="800" fill="#0F766E">1단계 · 기본 스트레스 금리</text>
+<text x="58" y="216" font-size="36" font-weight="900" fill="#14213A">1.50%</text>
+<text x="58" y="256" font-size="15" fill="#263244">5년 최고 5.64%</text>
+<text x="58" y="282" font-size="15" fill="#263244">− 2026.11 5.11%</text>
+<text x="58" y="308" font-size="15" fill="#263244">= 0.53% → 하한 1.50%</text>
+<text x="58" y="348" font-size="15" fill="#263244">6월·12월 연 2회 공시</text>
+<text x="58" y="410" font-size="13" fill="#64748B">실제 이자에 안 붙음</text>
+<text x="268" y="296" font-size="26" font-weight="900" fill="#0F766E">→</text>
+<rect x="302" y="136" width="216" height="310" rx="14" fill="#FEF7DC"/>
+<text x="320" y="172" font-size="16" font-weight="800" fill="#B45309">2단계 · 지역</text>
+<text x="320" y="214" font-size="30" font-weight="900" fill="#14213A">3.0% vs 0.75%</text>
+<text x="320" y="256" font-size="15" fill="#263244">수도권·규제지역 3.0%p</text>
+<text x="320" y="282" font-size="15" fill="#263244">지방 비규제 0.75%p</text>
+<text x="320" y="308" font-size="15" fill="#263244">= 1.5% × 50%</text>
+<text x="320" y="348" font-size="15" fill="#263244">2027.6.30까지</text>
+<text x="320" y="410" font-size="13" fill="#64748B">공고 제2026-848호</text>
+<text x="530" y="296" font-size="26" font-weight="900" fill="#0F766E">→</text>
+<rect x="564" y="136" width="216" height="310" rx="14" fill="#EEF4FC"/>
+<text x="582" y="172" font-size="16" font-weight="800" fill="#0F766E">3단계 · 금리 유형</text>
+<text x="582" y="214" font-size="30" font-weight="900" fill="#14213A">100 · 80 · 40 · 0%</text>
+<text x="582" y="256" font-size="15" fill="#263244">변동형 100%</text>
+<text x="582" y="282" font-size="15" fill="#263244">5년 고정 혼합 80%</text>
+<text x="582" y="308" font-size="15" fill="#263244">5년 주기 40%</text>
+<text x="582" y="348" font-size="15" fill="#263244">21년+ 고정 0%</text>
+<text x="582" y="410" font-size="13" fill="#64748B">30년 만기 기준</text>
+<text x="792" y="296" font-size="26" font-weight="900" fill="#0F766E">→</text>
+<rect x="826" y="136" width="168" height="310" rx="14" fill="#FEF7DC"/>
+<text x="844" y="172" font-size="16" font-weight="800" fill="#B45309">4단계 · 심사금리</text>
+<text x="844" y="214" font-size="32" font-weight="900" fill="#14213A">8.12%</text>
+<text x="844" y="256" font-size="15" fill="#263244">약정 5.116%</text>
+<text x="844" y="282" font-size="15" fill="#263244">+ 3.00%p</text>
+<text x="844" y="308" font-size="15" fill="#263244">5년 고정 7.52%</text>
+<text x="844" y="348" font-size="15" fill="#263244">5년 주기 6.32%</text>
+<text x="844" y="410" font-size="13" fill="#64748B">기존 대출 없음</text>
+<text x="1004" y="296" font-size="26" font-weight="900" fill="#0F766E">→</text>
+<rect x="1038" y="136" width="162" height="310" rx="14" fill="#0F766E"/>
+<text x="1054" y="172" font-size="16" font-weight="800" fill="#C7F0EA">5단계 · 한도</text>
+<text x="1054" y="214" font-size="23" font-weight="900" fill="#FFFFFF">2억 6,949만 원</text>
+<text x="1054" y="256" font-size="15" fill="#D7F5EF">변동형 8.12%</text>
+<text x="1054" y="282" font-size="15" fill="#D7F5EF">5년 고정</text>
+<text x="1054" y="308" font-size="15" fill="#D7F5EF">2억 8,548만</text>
+<text x="1054" y="348" font-size="15" fill="#D7F5EF">+1,599만 원</text>
+<text x="1054" y="410" font-size="13" fill="#C7F0EA">연봉 6,000만</text>
+<rect x="40" y="468" width="1160" height="104" rx="14" fill="#0F2137"/>
+<text x="64" y="500" font-size="19" font-weight="800" fill="#E9C46A">같은 연봉 6,000만 원, 지역과 금리 유형이 바꾸는 한도</text>
+<text x="64" y="540" font-size="22" font-weight="900" fill="#FFFFFF">지방 변동형 3억 3,828만 원(+6,879만) · 5년 주기형 3억 2,244만 원(+5,295만) · 21년+ 고정 3억 6,753만 원(+9,804만)</text>
+<rect x="40" y="586" width="1160" height="96" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="64" y="616" font-size="17" fill="#263244">토지거래허가구역 6개월 연장: 서울 25개 구 + 경기 12개 시군구, 1,106.2㎢</text>
+<text x="64" y="644" font-size="17" fill="#263244">2027-01-01 ~ 06-30 · 국토교통부공고 제2026-1691호(2026-12-24) · 아파트·연립·다세대(붙임2)</text>
+<text x="64" y="668" font-size="15" fill="#64748B">연장 지역은 모두 수도권이라 스트레스 DSR 3.0%p · 규제지역 유지와 겹칩니다</text>
+<text x="40" y="722" font-size="15" fill="#475569">자료: 은행연합회 스트레스금리 공시(2026-12-31), 금융위원회 보도자료(2026-12-10)·공고 제2026-848호, 국토교통부공고 제2026-1691호 · 2027-01-01</text>
+<text x="40" y="756" font-size="15" fill="#475569">한도는 은행 DSR 40% · 30년 원리금균등 · 약정금리 5.116% · 기존 대출 없음 가정의 자체 계산입니다.</text>
+</svg>
