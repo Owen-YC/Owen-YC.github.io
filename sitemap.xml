@@ -74,6 +74,13 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://owen-yc.github.io/posts/sp500-earnings-preview-20270102/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image><image:loc>https://owen-yc.github.io/assets/images/og-sp500earn-20270102.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://owen-yc.github.io/posts/first-home-acquisition-tax-20270102/</loc>
     <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
